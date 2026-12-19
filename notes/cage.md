@@ -32,6 +32,28 @@ Generators were mostly short Python programs plus a small C program, and aren't 
 - **(16,8) 8032:** Bamberg, Bishnoi and Royle's Theorem 4.1 with a Baer subplane of the plane P^perp of W(3,16), built from the paper as read: 353 points and 353 lines are deleted.
 - Gács-Héger 2008, Theorem 5.2, gives 2(k^3 - 2k) vertices for (k,8); the paper wasn't read, so those graphs for k = 7, 11, 13, 19 weren't built. The survey's n(7,8) <= 672 (Exoo's web page) is above Gács-Héger's 658.
 
+### Girth 9: class cycles on the split Cayley hexagon
+
+- **The base:** take Van Maldeghem's coordinates (Generalized Polygons, 1998, Section 3.5, in the form of De Kaey, Offer and Van Maldeghem, Innov. Incidence Geom. 4, 2006).
+  - The points opposite a point p and the lines opposite a line L through p form a q-regular subgraph of H(q), of girth 12 on `2q^5` vertices. The girth-9 certificates' notes give the equations.
+  - Each point `(a, l, a', l', x)` has lost the line `[a, l, a', l']`, and the q points that shared it form a class. Lines form classes dually.
+- **Class cycles:** add a 2-regular structure inside every class.
+  - Replace each run of class edges by the 2-path through the deleted element. This shows that the only cycles of length at most 8 are 8-cycles alternating point-class, hexagon and line-class edges.
+  - These 8-cycles fall into two families, solved from one point by computer algebra. Family A is `(d, e, -d, -e)` with equal a and equal k. Family B is `(d, e, d, e)` with `e = alpha^2 d / 2`, and is empty in characteristic 2.
+  - Translations `x ~ x +- c` always close family A, so they give girth 8. So does any structure invariant under a group regular on the points.
+- **What works:**
+  - q = 13 and 17: `x ~ x +- 1` on point classes and `y ~ y +- D(b)` on line classes, with D nonsquare and properly colouring `b -> b + 1`.
+  - q = 11: shift tables from an exact count of both families.
+  - q = 16: point classes run through `a^-2 SIGMA + l/a^2 + a'/a` and line classes through TAU, for Hamiltonian cycles SIGMA and TAU of GF(16)'s additive group.
+    - Keeping only a, k != 0 gives degree 17 on `2 * 15 * 16^4` vertices.
+    - Also dropping a = k = 1 gives degree 16 on `2 * 14 * 16^4` vertices.
+- **Dead ends:**
+  - Point-line pairs through classmates close cycles of length at most 8.
+  - For q <= 8, a class is too small to hold a cycle of length 9.
+  - "Secondary" class cycles on further deleted elements, of degree `q + 2 + s` on `2q^4(q - s)` vertices, give girth 7 with simple rules at q = 16.
+  - Taghiyev's (9,9) matching on B(8) has a trivial stabilizer, and translation matchings give girth 4 or 6.
+  - No 2-factor of far pairs on B(q) is invariant under the unipotent group of order q^4, for q = 4, 5 and 7 (exhaustive search).
+
 ### Girth 10 and 11: excision and splicing
 
 - **(3,11) from the Tutte 12-cage:** delete an edge with the four other neighbours of its ends, and suppress the 8 vertices left with degree 2 (112 vertices). Deleting a subtree with t vertices leaves t + 2 vertices of degree 2, so t = 6 is the size that leaves 112. Of the four trees on 6 vertices with maximum degree 3, only this one works: no subtree that is a path, or a path of 5 vertices with one more leaf, keeps girth 11 (all 6-vertex subtrees were tried).
