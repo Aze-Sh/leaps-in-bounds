@@ -12115,3 +12115,20 @@ varfolomeev-2026-book-ramsey:
   doi: "https://doi.org/10.5281/zenodo.25073636"
   notes: "Not peer reviewed. Proves R(B4, B7) <= 22 (closing [22, 23] with the 21-vertex coloring of Lidicky, McKinley and Pfender) via a computer-assisted census of 199,424 cases plus histogram-tree, degree-7, and 9-regular checks (Python + C, reproducible via code/run.sh). Independently confirmed on 2026-12-19 by C. Hamilton (DOI 10.5281/zenodo.25435254, Hexagon 2612.04608) via a separate dual-encoder CaDiCaL LRAT + cake_lpr proof across 6,247 neighborhood cubes and a 15-case Second Petersen Neighborhood lemma."
   added_by: hamiltoneyeinc
+
+hamilton-2026-ramsey-top3:
+  string: "C. Hamilton, Three Machine-Checked Ramsey Results: R(B6, B12) <= 37, R(B3, B15) = 34 and R(3, 20) >= 113, Zenodo preprint and Hexagon 2612.05195 (2026)."
+  date: "2026-12-20"
+  doi: "https://doi.org/10.5281/zenodo.25467818"
+  notes: >-
+    Proves R(B3, B15) <= 34, closing the open interval [34, 35] (both endpoints from laserbear,
+    Dec 18, 2026: 33-vertex 194-edge tabu-search lower bound 34 and Lean 4 upper bound 35)
+    to exact R(B3, B15) = 34. Combines a 17-file pure-kernel Lean 4 (v4.33.1) formalization of
+    degree bounds, 9 outright root eliminations, exact pinned-matrix reductions (C6..C10,
+    TwoZeroP2, TwoZeroP2Refine), and a global degree-12 rerooting proof (Global6P2Kill) with
+    exhaustive dual zero-shared-code CaDiCaL LRAT + cake_lpr refutation across all 2,836
+    non-isomorphic roots (d0 in 12..19, recounted independently by nauty and bliss; 13,152
+    cake_lpr-verified proofs total: 6,949 on Lane 1 and 6,203 on Lane 2, with checked cover
+    proofs on all splits and 30/30 supplemental tautology receipts). Also proves R(B6, B12) <= 37
+    purely in Lean 4 and R(3, 20) >= 113 via three 112-vertex triangle-free witnesses.
+  added_by: hamiltoneyeinc
