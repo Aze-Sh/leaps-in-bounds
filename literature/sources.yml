@@ -12216,3 +12216,16 @@ barak-2026:
   doi: "https://doi.org/10.5281/zenodo.25423323"
   added_by: moshe48372
   notes: "Independently confirmed by Robert Foster by a different exhaustive-search method: https://github.com/capnrob97/zarankiewicz-14x14/tree/2c72b28be4df579899f87761ebc2192569f3e96d"
+
+quantavane-2026-binary-covering-codes:
+  string: "A. Canli (Quantavane), Binary covering codes: 21 improved upper bounds on K(n, R), GitHub repository arhancanli/quantavane-lean-records, commit a183e13 (2026-12-12)."
+  date: "2026-12-12"
+  url: "https://github.com/arhancanli/quantavane-lean-records/tree/a183e136d172d017d8b95d249343856c652f30c0/covering-codes"
+  notes: >-
+    Not peer reviewed. Also summarized at https://quantavane.com/results/binary-covering-codes/.
+    Gives 21 explicit binary covering codes with Lean 4 kernel proofs and an independent checker;
+    nine cells fall within the n <= 22 range tracked here: K_2(15,3) <= 104, K_2(16,3) <= 180,
+    K_2(17,3) <= 316, K_2(17,4) <= 104, K_2(18,4) <= 160, K_2(20,6) <= 54, K_2(21,4) <= 768,
+    K_2(22,4) <= 1408, and K_2(22,7) <= 48. The remaining 12 cells are for n >= 24 (outside
+    the q^n <= 3^14 range). Searches were run by an AI agent.
+  added_by: pinetail-a
