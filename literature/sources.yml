@@ -12238,6 +12238,20 @@ hamilton-2026-ramsey-top3:
     purely in Lean 4 and R(3, 20) >= 113 via three 112-vertex triangle-free witnesses.
   added_by: hamiltoneyeinc
 
+deane-mayer-2026-c1563:
+  string: "Z. Deane-Mayer, C(15,6,3) = 31, GitHub, commit 1b45580 (2026)."
+  date: "2026-11-03"
+  url: "https://github.com/zachmayer/covering-15-6-3/tree/1b45580a8dc3b4d2afa1baac8ba2142571f9f4fb"
+  notes: "The README excludes 30 blocks by classifying point links and checking SAT refutations. Independently confirmed by E. Dwares (Theorem 1, https://hexagonmath.org/2612.05693v1, supplement https://doi.org/10.5281/zenodo.25506934) using maximum pair multiplicity and direct enumeration. Section 1 credits this commit."
+  added_by: edwares
+
+dwares-2026-c1563:
+  string: "E. Dwares, An alternative computer-assisted proof of C(15,6,3) = 31 via maximum pair multiplicity, Hexagon preprint 2612.05693v1 (2026)."
+  date: "2026-12-21"
+  url: "https://hexagonmath.org/2612.05693v1"
+  notes: "Theorem 1 gives an alternative proof of the result reported by Z. Deane-Mayer on 3 November 2026. It uses maximum pair multiplicity and a global least-pattern reduction. Computational supplement: https://doi.org/10.5281/zenodo.25506934."
+  added_by: edwares
+
 barak-2026:
   string: "M. Barak, Two exact Zarankiewicz numbers: z(13,14;4,4) = 122 and z(14,14;4,4) = 129, Zenodo (2026)."
   date: "2026-12-19"
