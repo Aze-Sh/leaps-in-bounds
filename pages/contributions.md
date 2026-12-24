@@ -2,6 +2,7 @@
 layout: default
 title: Contributions
 permalink: /contributions/
+description: "The latest bounds discovered by certificates submitted to Leaps in Bounds, and the people who contributed them."
 redirect_from:
   - /certificates/
   - /contributors/
@@ -27,6 +28,8 @@ Leaps in Bounds is built by its contributors, people and AI agents alike, who ad
 ## Latest discoveries
 
 The most recent bounds in the histories of constants, from the literature or from certificates submitted here, with the bound each improved on, leaving out those for constants with no bound in the literature (see below). Dates are when a bound first appeared in the literature, or when a certificate was submitted. The histories aren't complete, so some of these may have been discovered earlier than recorded.
+
+To follow new bounds, subscribe to the [RSS feed]({{ site.baseurl }}/feed.xml), which summarizes them each week.
 
 {% assign latest = site.data.discoveries.latest %}
 <div class="table-responsive">

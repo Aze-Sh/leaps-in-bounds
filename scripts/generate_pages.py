@@ -9,27 +9,28 @@ import yaml
 from html import escape
 from typing import Any, Mapping
 
+from plain_text import plain_description, plain_text
+
 def html_for_value(value: Mapping[str, Any] | None) -> str:
     """Generate HTML for a value (details like alt_display are in its card)."""
     if value is None:
         return '$?$'
     return f'${value["latex"]}$'
 
-SUPERSCRIPTS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
-SUBSCRIPTS = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
-SYMBOLS = {r"\mathbb{R}": "ℝ", r"\mathbb{F}": "𝔽", r"\overline{\mathrm{cr}}": "cr", r"\Sigma": "Σ",
-           r"\chi": "χ", r"\Lambda": "Λ", r"\times": "×"}
-
-def plain_text(latex: str) -> str:
-    """A name with LaTeX in it as plain text, for page titles: R_{3}(3) as
-    R₃(3), and \\mathbb{R}^{2} as ℝ²."""
-    text = latex.replace("$", "")
-    for macro, symbol in SYMBOLS.items():
-        text = text.replace(macro, symbol)
-    text = re.sub(r"\^\{(\d+)\}", lambda m: m.group(1).translate(SUPERSCRIPTS), text)
-    text = re.sub(r"_\{(\d+)\}", lambda m: m.group(1).translate(SUBSCRIPTS), text)
-    text = re.sub(r"\s+", " ", text.replace("{", "").replace("}", ""))
-    return text.strip()
+def preview_description(const: Mapping[str, Any]) -> str:
+    """A constant's description for search results and link previews: its
+    current bounds, then the first sentence of its description. Any of these
+    with LaTeX that can't be written as plain text is left out."""
+    parts = []
+    exact = const["exact_value"] is not None
+    for label, key in [("Value", "exact_value")] if exact else [("Lower bound", "lower_bound"), ("Upper bound", "upper_bound")]:
+        value = const[key]
+        text = "unknown" if value is None else plain_description(value.get("alt_display") or value["latex"])
+        if text:
+            parts.append(f"{label}: {text}.")
+    first_sentence = re.split(r"(?<=\.)\s+(?=[A-Z$])", const["description"].strip())[0]
+    parts.append(plain_description(first_sentence))
+    return " ".join(part for part in parts if part)
 
 def last_event(const: Mapping[str, Any], side: str) -> Mapping[str, Any] | None:
     """The latest bound on one side of a constant's history, if any."""
@@ -314,6 +315,7 @@ for id, constant in constants.items():
         file.write("layout: constant\n")
         file.write(f"title: {constant['name']}\n")
         file.write(f"plain_title: {json.dumps(plain_text(constant['name']), ensure_ascii=False)}\n")
+        file.write(f"description: {json.dumps(preview_description(constant), ensure_ascii=False)}\n")
         file.write(f"permalink: /constants/{id}/\n")
         file.write(f"id: {id}\n")
         if id in former_ids:
@@ -476,6 +478,7 @@ def generate_contributor_page(contributor: Mapping[str, Any], items: Mapping[str
         sections.append(("families", "Families", len(items["families"]), "\n".join(html)))
 
     out = ["---", "layout: default", f"title: {json.dumps(contributor['contributor'], ensure_ascii=False)}",
+           "description: " + json.dumps(f"What {contributor['contributor']} has contributed to Leaps in Bounds.", ensure_ascii=False),
            f"permalink: /contributors/{contributor['slug']}/", "sidebar: section_nav.html", "sections:"]
     for section_id, title, _, _ in sections:
         out.extend([f"  - id: {section_id}", f"    title: {title}"])
