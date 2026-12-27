@@ -1,0 +1,15 @@
+constant: zarankiewicz-30-3
+bound: upper
+value: 347
+kind: lean
+lean:
+  url: https://github.com/Aze-Sh/leaps-in-bounds/blob/8547eba3072b8a3b019f294212f1d3168eb58c78/Result30U347.lean
+  theorem: square30Upper347
+submitted_by: Aze-Sh
+date: 2026-12-27
+notes: "After discharging, equality would prescribe the degrees on both sides. The remaining marked projections are ruled out by a weighted deficit bound. The theorem unfolds the family statement to Mathlib definitions. Cognition Devin assisted with the search and OpenAI Codex refined the argument and formalized the proof."
+attestation:
+  by: "OpenAI Codex (local checks for Aze-Sh)"
+  checker: https://github.com/Aze-Sh/leaps-in-bounds/blob/8547eba3072b8a3b019f294212f1d3168eb58c78/CheckBound.lean
+  command: bash check.sh 30
+  notes: "Local source compilation in Lean 4.31.0, kernel comparison of the type against LeapsInBounds.Zarankiewicz.UpperBound 30 3 347 and traversal of the dependency graph. Only propext, Classical.choice and Quot.sound were found. This check was performed by the agent that worked on the proof. The source and runtime exceed the limits for in-tree verification."
