@@ -1,0 +1,1 @@
+uncaught exception: Kernel type comparison failed for square28Upper310 against LeapsInBounds.Zarankiewicz.UpperBound 28 3 309
