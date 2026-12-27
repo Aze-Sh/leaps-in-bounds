@@ -58,3 +58,9 @@ Fix a row and mark its k neighbours. Project every other row onto these k column
 A useful test at orders 27 to 30 was to list only supports larger than a baseline b. If the projection has weight W and the matrix has order n and target weight M, the sum of the positive excesses must reach M - k - W - b(n - k). A conflict colouring can bound this sum. A higher baseline shrinks the list but can miss an obstruction to filling the remaining positions. For borderline cases a second pass at a lower baseline can resolve the obstruction. Blocks of size below three may repeat and are kept indexed.
 
 A separate equality test at order 30 used the forced split into degree-eleven and degree-twelve lines. At a degree-twelve centre, six marked points are low. A projected set B has cost its size plus the number of low points it uses. Twelve low lines have total cost 60, forcing at least 12 units of positive shortfall from six. Keeping the common-neighbour restriction on each marked pair is important in this last test.
+
+### Two thresholds for order 28
+
+At total weight 311, a degree-twelve row whose projection weighs 119 leaves 180 ones in sixteen outside columns. Gains above eleven must sum to at least four. Gains above ten must sum to at least twenty. The first test makes the candidate set small, while the second can settle cases that pass the first test.
+
+For a fixed projection, sort the outside supports by size and use the gains as weights. A set of mutually conflicting supports contributes at most its largest weight. A pair of chosen supports also excludes every further support that would share three positions with both. Retaining these triple conflicts tightens the bound obtained from pairwise conflicts alone. The kernel checks can be split by projection, keeping the tables of possible supports separate from the bounds on compatible subsets.

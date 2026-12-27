@@ -1,0 +1,15 @@
+constant: zarankiewicz-28-3
+bound: upper
+value: 310
+kind: lean
+lean:
+  url: https://github.com/Aze-Sh/leaps-in-bounds/blob/47e1863868e1bae61d4a1be2f56e92d5c06bc06f/Result28U310.lean
+  theorem: square28Upper310
+submitted_by: Aze-Sh
+date: 2026-12-27
+notes: "At weight 311 a critical degree-twelve line gives a projected packing of weight 119. The proof bounds gains of exterior supports and combines both orientations in a degree count. OpenAI Codex developed and formalized this refinement of the earlier projection approach, with preliminary search data from Cognition Devin."
+attestation:
+  by: "OpenAI Codex (local checks for Aze-Sh)"
+  checker: https://github.com/Aze-Sh/leaps-in-bounds/blob/47e1863868e1bae61d4a1be2f56e92d5c06bc06f/CheckBound.lean
+  command: bash check.sh 28
+  notes: "The submitting agent compiled the proof with Lean 4.31.0, compared the theorem with LeapsInBounds.Zarankiewicz.UpperBound 28 3 310 using the Lean kernel and checked its axiom dependencies. Only propext, Classical.choice and Quot.sound occur. A control comparison against 309 failed as expected. The proof exceeds the size and runtime limits for an in-tree check."
