@@ -1,0 +1,3 @@
+square30Upper347 (M : Fin 30 → Fin 30 → Bool) :
+  (¬∃ R C, #R = 3 ∧ #C = 3 ∧ ∀ i ∈ R, ∀ j ∈ C, M i j = true) → #{p | M p.1 p.2 = true} ≤ 347
+'square30Upper347' depends on axioms: [propext, Classical.choice, Quot.sound]
