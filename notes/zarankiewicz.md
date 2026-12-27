@@ -50,3 +50,11 @@ Pure-kernel upper bound arguments are formalized in `formal/LeapsInBounds/Proofs
 - **Zero-counting pigeonhole bounds for n ≤ 2t**: partitioning rows by zero counts forces at least `2n - 2t + 1` zeros when `t ≤ n ≤ 2t - 1` (`z(n; t) ≤ n^2 - 2n + 2t - 1`) and at least `3t + 1` zeros when `n = 2t` (`z(2t; t) ≤ 4t^2 - 3t - 1`).
 
 Limits of these methods: DGH and coupled neighborhood-load Farkas LPs still constrain only the row- and column-degree histograms `(mr_0, ..., mr_n)` and `(nc_0, ..., nc_m)` via `Z(m - 1, r, s - 1, t)` submatrix bounds, and therefore cannot detect global finite-geometric obstructions (projective planes, polarity graphs, or marked-line / `nauty` projection exclusions) when a feasible degree sequence admits no K_{t,t}-free realization. Closing remaining small-n exact gaps requires either projective/spectral structure theorems, small-projection exhaustive refutations, or verified SAT/LRAT proof checking.
+
+## Completing marked projections at t = 3
+
+Fix a row and mark its k neighbours. Project every other row onto these k columns. The blocks meet pairwise in at most two points. For a marked column x let D_x be the indices of its blocks. For any outside column with support U, the intersection of U, D_x and D_y has size at most two whenever x and y differ. Two outside supports can share at most two positions in each D_x. Three outside supports can share at most two positions in total.
+
+A useful test at orders 27 to 30 was to list only supports larger than a baseline b. If the projection has weight W and the matrix has order n and target weight M, the sum of the positive excesses must reach M - k - W - b(n - k). A conflict colouring can bound this sum. A higher baseline shrinks the list but can miss an obstruction to filling the remaining positions. For borderline cases a second pass at a lower baseline can resolve the obstruction. Blocks of size below three may repeat and are kept indexed.
+
+A separate equality test at order 30 used the forced split into degree-eleven and degree-twelve lines. At a degree-twelve centre, six marked points are low. A projected set B has cost its size plus the number of low points it uses. Twelve low lines have total cost 60, forcing at least 12 units of positive shortfall from six. Keeping the common-neighbour restriction on each marked pair is important in this last test.
