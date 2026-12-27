@@ -1,0 +1,36 @@
+import Context329x672
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t672p2145 : Closed data672 1222 11734 z672p2145 := Closed.checked 10 0x10000001501fa000008000000a80fc8000040000005407a0000020000002a03ce000010000001501e5000008000000a80f200000400000054078c000020000002a03c4000010000001501e1 (by decide +kernel)
+theorem t672p2148 : Closed data672 1222 11734 z672p2148 := Closed.checked 1 0x20600002112fa0004220001 (by decide +kernel)
+theorem t672p2150 : Closed data672 1222 11734 z672p2150 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2152 : Closed data672 1222 11734 z672p2152 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2154 : Closed data672 1222 11734 z672p2154 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2156 : Closed data672 1222 11734 z672p2156 := Closed.checked 1 0x7100004210001 (by decide +kernel)
+theorem t672p2158 : Closed data672 1222 11734 z672p2158 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2160 : Closed data672 1222 11734 z672p2160 := Closed.checked 1 0x20600002112fa0004220001 (by decide +kernel)
+theorem t672p2162 : Closed data672 1222 11734 z672p2162 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2164 : Closed data672 1222 11734 z672p2164 := Closed.checked 1 0x20600002112fa0004220001 (by decide +kernel)
+theorem t672p2166 : Closed data672 1222 11734 z672p2166 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2168 : Closed data672 1222 11734 z672p2168 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2170 : Closed data672 1222 11734 z672p2170 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2172 : Closed data672 1222 11734 z672p2172 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2174 : Closed data672 1222 11734 z672p2174 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2176 : Closed data672 1222 11734 z672p2176 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2178 : Closed data672 1222 11734 z672p2178 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2180 : Closed data672 1222 11734 z672p2180 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2182 : Closed data672 1222 11734 z672p2182 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2184 : Closed data672 1222 11734 z672p2184 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2185 : Closed data672 1222 11734 z672p2185 := Closed.checked 10 0x10000001501fa000008000000a80fc8000040000005407a0000020000002a03ca000010000001501e4000008000000a80f1800004000000540788000020000002a03c2000010000001501e0 (by decide +kernel)
+theorem t672p2188 : Closed data672 1222 11734 z672p2188 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2190 : Closed data672 1222 11734 z672p2190 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2192 : Closed data672 1222 11734 z672p2192 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2194 : Closed data672 1222 11734 z672p2194 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2196 : Closed data672 1222 11734 z672p2196 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2198 : Closed data672 1222 11734 z672p2198 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2200 : Closed data672 1222 11734 z672p2200 := Closed.checked 1 0x31140004210001 (by decide +kernel)
+theorem t672p2202 : Closed data672 1222 11734 z672p2202 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t672p2204 : Closed data672 1222 11734 z672p2204 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t672p2204
+end M329

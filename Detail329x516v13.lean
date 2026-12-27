@@ -1,0 +1,35 @@
+import Context329x516
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t516p1561 : Closed data516 3348 18538 z516p1561 := Closed.checked 1 0xce4167617dc2fb05e60b4e1224244047301960028210000 (by decide +kernel)
+theorem t516p1563 : Closed data516 3348 18538 z516p1563 := Closed.checked 1 0xcb011120a3c12f825e04b4096411b01f101060028210000 (by decide +kernel)
+theorem t516p1565 : Closed data516 3348 18538 z516p1565 := Closed.checked 1 0xcaf11b60db01b50366063a0c6c133021a00be0028210000 (by decide +kernel)
+theorem t516p1567 : Closed data516 3348 18538 z516p1567 := Closed.checked 1 0x14c0297852e8a4e1498292c4fc09f1136a0024210000 (by decide +kernel)
+theorem t516p1569 : Closed data516 3348 18538 z516p1569 := Closed.checked 1 0x14c0297852e8a381444288050f8a0c11680024210000 (by decide +kernel)
+theorem t516p1571 : Closed data516 3348 18538 z516p1571 := Closed.checked 1 0x186830c86188bea15a223f847e08fb10260024210000 (by decide +kernel)
+theorem t516p1573 : Closed data516 3348 18538 z516p1573 := Closed.checked 1 0x186830c86188c2216942d205a387910e780024210000 (by decide +kernel)
+theorem t516p1575 : Closed data516 3348 18538 z516p1575 := Closed.checked 1 0x18102e083bd07500bec178020083ed07640024210000 (by decide +kernel)
+theorem t516p1577 : Closed data516 3348 18538 z516p1577 := Closed.checked 1 0x1588183c2b7856e0a7414d41e883cd074c0024210000 (by decide +kernel)
+theorem t516p1579 : Closed data516 3348 18538 z516p1579 := Closed.checked 1 0x17162e085620a9206d40cd817d82e903c20024210000 (by decide +kernel)
+theorem t516p1581 : Closed data516 3348 18538 z516p1581 := Closed.checked 1 0xea00cec0cc819302b0050c09c013401f80024210000 (by decide +kernel)
+theorem t516p1583 : Closed data516 3348 18538 z516p1583 := Closed.checked 1 0x170417981b3033d01dc038406580c300b00024210000 (by decide +kernel)
+theorem t516p1585 : Closed data516 3348 18538 z516p1585 := Closed.checked 1 0x170418402f3036601da03a0062805f00b60024210000 (by decide +kernel)
+theorem t516p1587 : Closed data516 3348 18538 z516p1587 := Closed.checked 1 0x15242a442f3030206020bc017780ee01960024210000 (by decide +kernel)
+theorem t516p1589 : Closed data516 3348 18538 z516p1589 := Closed.checked 1 0x1292252027684ec09b2136011b009401060024210000 (by decide +kernel)
+theorem t516p1591 : Closed data516 3348 18538 z516p1591 := Closed.checked 1 0x16802c10581873c0e7617d82cd03ed01860024210000 (by decide +kernel)
+theorem t516p1593 : Closed data516 3348 18538 z516p1593 := Closed.checked 1 0x148627c44f786e30dc211301e303c1000c0024210000 (by decide +kernel)
+theorem t516p1595 : Closed data516 3348 18538 z516p1595 := Closed.checked 1 0x14302830505895312a40978117022c00ca0024210000 (by decide +kernel)
+theorem t516p1597 : Closed data516 3348 18538 z516p1597 := Closed.checked 1 0x11e623a8474081310220da810a81e100b60024210000 (by decide +kernel)
+theorem t516p1599 : Closed data516 3348 18538 z516p1599 := Closed.checked 1 0x27904ec09c10b6a0b58067807c006a0020210000 (by decide +kernel)
+theorem t516p1601 : Closed data516 3348 18538 z516p1601 := Closed.checked 1 0x2a4454705f60a740cf018082ef047c0020210000 (by decide +kernel)
+theorem t516p1603 : Closed data516 3348 18538 z516p1603 := Closed.checked 1 0x27904ec09c10b6a0b5804c807c00dc0020210000 (by decide +kernel)
+theorem t516p1605 : Closed data516 3348 18538 z516p1605 := Closed.checked 1 0x27984f289de09be12b813f811700f80020210000 (by decide +kernel)
+theorem t516p1607 : Closed data516 3348 18538 z516p1607 := Closed.checked 1 0x25204a284ec09b012e8258027c04bc0020210000 (by decide +kernel)
+theorem t516p1609 : Closed data516 3348 18538 z516p1609 := Closed.checked 1 0x1c6c37f865c077a0bc8017002a004a0020210000 (by decide +kernel)
+theorem t516p1611 : Closed data516 3348 18538 z516p1611 := Closed.checked 1 0x1c6c37f865c077a0bc8015802a00520020210000 (by decide +kernel)
+theorem t516p1613 : Closed data516 3348 18538 z516p1613 := Closed.checked 1 0x1c84390071607bc0f700bf816f00540020210000 (by decide +kernel)
+theorem t516p1615 : Closed data516 3348 18538 z516p1615 := Closed.checked 1 0x1c5437e865a081a0ee418082ef00540020210000 (by decide +kernel)
+theorem t516p1617 : Closed data516 3348 18538 z516p1617 := Closed.checked 1 0x5a40b34149823f847e08fb10ae001c210000 (by decide +kernel)
+#print axioms t516p1617
+end M329

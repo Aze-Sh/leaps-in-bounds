@@ -1,0 +1,20 @@
+import Context329x1612
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1612p1096 : Closed data1612 2161 16750 z1612p1096 := Closed.checked 1 0x2022403e8064fde9fbcbf787eecfdd1fb8bf6e7ec8fd85fafbf3c7e74003c210001 (by decide +kernel)
+theorem t1612p1097 : Closed data1612 2161 16750 z1612p1097 := Closed.checked 8 0x1fbb00010bf74000217ee200042300010000007e08547eec00042fdd000085fb8800108c0004000001f8214dfbb00010bf74000217ee200042300010000007e08527f6200042fdd800085fba00010bf710002120000800000508427bf827ef4fde5fbc3f767ee8fdc5fb73f647ec2fd7df9f3f3c7e740038210001000000fb084e7eec00042fdd000085fb8800108c0004000001f82131fbb00010bf74000217ee200042300010000007e081a (by decide +kernel)
+theorem t1612p1100 : Closed data1612 2161 16750 z1612p1100 := Closed.checked 1 0x75360004210001 (by decide +kernel)
+theorem t1612p1102 : Closed data1612 2161 16750 z1612p1102 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1612p1104 : Closed data1612 2161 16750 z1612p1104 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1612p1106 : Closed data1612 2161 16750 z1612p1106 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1612p1107 : Closed data1612 2161 16750 z1612p1107 := Closed.checked 8 0x1d4d80010840004000000e02190000020000002a0d86000010000001506c2000008000000a835f000004000000541ae0000020000002a0d060000100000015067f (by decide +kernel)
+theorem t1612p1110 : Closed data1612 2161 16750 z1612p1110 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1612p1112 : Closed data1612 2161 16750 z1612p1112 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1612p1114 : Closed data1612 2161 16750 z1612p1114 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1612p1116 : Closed data1612 2161 16750 z1612p1116 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1612p1117 : Closed data1612 2161 16750 z1612p1117 := Closed.checked 8 0x4000000542190000020000002a0d86000010000001506c2000008000000a835f000004000000541ae0000020000002a0d060000100000015067f (by decide +kernel)
+theorem t1612p1120 : Closed data1612 2161 16750 z1612p1120 := Closed.checked 1 0x4ba20004210001 (by decide +kernel)
+theorem t1612p1122 : Closed data1612 2161 16750 z1612p1122 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t1612p1122
+end M329

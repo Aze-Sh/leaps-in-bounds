@@ -1,0 +1,6 @@
+.lake/
+build/
+__pycache__/
+lake-manifest.json
+*.olean
+*.olean.*

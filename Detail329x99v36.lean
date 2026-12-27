@@ -1,0 +1,38 @@
+import Context329x99
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t99p1218 : Closed data99 1856 15703 z99p1218 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1220 : Closed data99 1856 15703 z99p1220 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1222 : Closed data99 1856 15703 z99p1222 := Closed.checked 1 0x99bc0008531a80010a5fb000214bea0004240001 (by decide +kernel)
+theorem t99p1224 : Closed data99 1856 15703 z99p1224 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1226 : Closed data99 1856 15703 z99p1226 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1228 : Closed data99 1856 15703 z99p1228 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1230 : Closed data99 1856 15703 z99p1230 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1232 : Closed data99 1856 15703 z99p1232 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1234 : Closed data99 1856 15703 z99p1234 := Closed.checked 1 0x14d300010a9a30002153300004230001 (by decide +kernel)
+theorem t99p1236 : Closed data99 1856 15703 z99p1236 := Closed.checked 1 0x146380010a8c40002151740004230001 (by decide +kernel)
+theorem t99p1238 : Closed data99 1856 15703 z99p1238 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1240 : Closed data99 1856 15703 z99p1240 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1242 : Closed data99 1856 15703 z99p1242 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1244 : Closed data99 1856 15703 z99p1244 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1246 : Closed data99 1856 15703 z99p1246 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1248 : Closed data99 1856 15703 z99p1248 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1250 : Closed data99 1856 15703 z99p1250 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1252 : Closed data99 1856 15703 z99p1252 := Closed.checked 1 0x14d300010a8c7000210a0c0004230001 (by decide +kernel)
+theorem t99p1254 : Closed data99 1856 15703 z99p1254 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1256 : Closed data99 1856 15703 z99p1256 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1258 : Closed data99 1856 15703 z99p1258 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1260 : Closed data99 1856 15703 z99p1260 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1262 : Closed data99 1856 15703 z99p1262 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1264 : Closed data99 1856 15703 z99p1264 := Closed.checked 1 0x53460004210001 (by decide +kernel)
+theorem t99p1266 : Closed data99 1856 15703 z99p1266 := Closed.checked 1 0x51880004210001 (by decide +kernel)
+theorem t99p1268 : Closed data99 1856 15703 z99p1268 := Closed.checked 1 0x51880004210001 (by decide +kernel)
+theorem t99p1270 : Closed data99 1856 15703 z99p1270 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1272 : Closed data99 1856 15703 z99p1272 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1274 : Closed data99 1856 15703 z99p1274 := Closed.checked 1 0x14d300010a8ed00021518e0004230001 (by decide +kernel)
+theorem t99p1276 : Closed data99 1856 15703 z99p1276 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1278 : Closed data99 1856 15703 z99p1278 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t99p1280 : Closed data99 1856 15703 z99p1280 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t99p1280
+end M329

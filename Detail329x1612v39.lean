@@ -1,0 +1,37 @@
+import Context329x1612
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1612p1412 : Closed data1612 2161 16750 z1612p1412 := Closed.checked 1 0x41e08231026204440804420882001c210000 (by decide +kernel)
+theorem t1612p1414 : Closed data1612 2161 16750 z1612p1414 := Closed.checked 1 0x41e08231026204440804420882001c210000 (by decide +kernel)
+theorem t1612p1416 : Closed data1612 2161 16750 z1612p1416 := Closed.checked 1 0x8640d7c1a90337866e075e0018210000 (by decide +kernel)
+theorem t1612p1418 : Closed data1612 2161 16750 z1612p1418 := Closed.checked 1 0x8670172028004f809900400018210000 (by decide +kernel)
+theorem t1612p1420 : Closed data1612 2161 16750 z1612p1420 := Closed.checked 1 0x8690f1e1e383c6877b02ee0018210000 (by decide +kernel)
+theorem t1612p1422 : Closed data1612 2161 16750 z1612p1422 := Closed.checked 1 0x83a1044208040787d608800018210000 (by decide +kernel)
+theorem t1612p1424 : Closed data1612 2161 16750 z1612p1424 := Closed.checked 1 0x8650d821ad835986760a8a0018210000 (by decide +kernel)
+theorem t1612p1426 : Closed data1612 2161 16750 z1612p1426 := Closed.checked 1 0x5b006c40d7805b00b00014210000 (by decide +kernel)
+theorem t1612p1428 : Closed data1612 2161 16750 z1612p1428 := Closed.checked 1 0x53a06c40d7805b00b00014210000 (by decide +kernel)
+theorem t1612p1430 : Closed data1612 2161 16750 z1612p1430 := Closed.checked 1 0x107820ec411882110260014210000 (by decide +kernel)
+theorem t1612p1432 : Closed data1612 2161 16750 z1612p1432 := Closed.checked 1 0x107820ec411882110260014210000 (by decide +kernel)
+theorem t1612p1434 : Closed data1612 2161 16750 z1612p1434 := Closed.checked 1 0xe6c1c38385855c09d20014210000 (by decide +kernel)
+theorem t1612p1436 : Closed data1612 2161 16750 z1612p1436 := Closed.checked 1 0x203c360868d0ce40010210000 (by decide +kernel)
+theorem t1612p1438 : Closed data1612 2161 16750 z1612p1438 := Closed.checked 1 0x20083fa87c20f000010210000 (by decide +kernel)
+theorem t1612p1440 : Closed data1612 2161 16750 z1612p1440 := Closed.checked 1 0x1cd835f068e0cea0010210000 (by decide +kernel)
+theorem t1612p1442 : Closed data1612 2161 16750 z1612p1442 := Closed.checked 1 0x43285180a22000c210000 (by decide +kernel)
+theorem t1612p1444 : Closed data1612 2161 16750 z1612p1444 := Closed.checked 1 0x2ac055501a0000c210000 (by decide +kernel)
+theorem t1612p1446 : Closed data1612 2161 16750 z1612p1446 := Closed.checked 1 0x41d08200a44000c210000 (by decide +kernel)
+theorem t1612p1448 : Closed data1612 2161 16750 z1612p1448 := Closed.checked 1 0x41d08200fac000c210000 (by decide +kernel)
+theorem t1612p1450 : Closed data1612 2161 16750 z1612p1450 := Closed.checked 1 0x41d08200fac000c210000 (by decide +kernel)
+theorem t1612p1452 : Closed data1612 2161 16750 z1612p1452 := Closed.checked 1 0x40107f50f84000c210000 (by decide +kernel)
+theorem t1612p1454 : Closed data1612 2161 16750 z1612p1454 := Closed.checked 1 0x3f787ed0f82000c210000 (by decide +kernel)
+theorem t1612p1456 : Closed data1612 2161 16750 z1612p1456 := Closed.checked 1 0x3f787ed0ef6000c210000 (by decide +kernel)
+theorem t1612p1458 : Closed data1612 2161 16750 z1612p1458 := Closed.checked 1 0x2ee85180114000c210000 (by decide +kernel)
+theorem t1612p1460 : Closed data1612 2161 16750 z1612p1460 := Closed.checked 1 0x81110200008210000 (by decide +kernel)
+theorem t1612p1462 : Closed data1612 2161 16750 z1612p1462 := Closed.checked 1 0x7590e280008210000 (by decide +kernel)
+theorem t1612p1464 : Closed data1612 2161 16750 z1612p1464 := Closed.checked 1 0x5190a240008210000 (by decide +kernel)
+theorem t1612p1466 : Closed data1612 2161 16750 z1612p1466 := Closed.checked 1 0x5190a240008210000 (by decide +kernel)
+theorem t1612p1468 : Closed data1612 2161 16750 z1612p1468 := Closed.checked 1 0x5180a220008210000 (by decide +kernel)
+theorem t1612p1470 : Closed data1612 2161 16750 z1612p1470 := Closed.checked 1 0x5a709f60008210000 (by decide +kernel)
+theorem t1612p1472 : Closed data1612 2161 16750 z1612p1472 := Closed.checked 1 0x7ec0d820008210000 (by decide +kernel)
+#print axioms t1612p1472
+end M329

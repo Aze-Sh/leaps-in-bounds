@@ -1,0 +1,36 @@
+import Context329x452
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t452p237 : Closed data452 781 8987 z452p237 := Closed.checked 13 0x8000000a8187000004000000540984000020000002a044e00001000000150226000008000000a811200000400000054088c000020000002a044400001000000150221000008000000a8110000004000000540874000020000002a043600001000000150219 (by decide +kernel)
+theorem t452p240 : Closed data452 781 8987 z452p240 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p242 : Closed data452 781 8987 z452p242 := Closed.checked 1 0x32740004210001 (by decide +kernel)
+theorem t452p244 : Closed data452 781 8987 z452p244 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p246 : Closed data452 781 8987 z452p246 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p248 : Closed data452 781 8987 z452p248 := Closed.checked 1 0x32740004210001 (by decide +kernel)
+theorem t452p250 : Closed data452 781 8987 z452p250 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p252 : Closed data452 781 8987 z452p252 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p254 : Closed data452 781 8987 z452p254 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p256 : Closed data452 781 8987 z452p256 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p258 : Closed data452 781 8987 z452p258 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p260 : Closed data452 781 8987 z452p260 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p262 : Closed data452 781 8987 z452p262 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p264 : Closed data452 781 8987 z452p264 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p266 : Closed data452 781 8987 z452p266 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p268 : Closed data452 781 8987 z452p268 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p270 : Closed data452 781 8987 z452p270 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p271 : Closed data452 781 8987 z452p271 := Closed.checked 13 0x8000000a8187000004000000540984000020000002a044e00001000000150226000008000000a811200000400000054088c000020000002a044400001000000150221000008000000a8110000004000000540874000020000002a04360000100000015021a (by decide +kernel)
+theorem t452p274 : Closed data452 781 8987 z452p274 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p276 : Closed data452 781 8987 z452p276 := Closed.checked 1 0x36640004210001 (by decide +kernel)
+theorem t452p278 : Closed data452 781 8987 z452p278 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p280 : Closed data452 781 8987 z452p280 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p282 : Closed data452 781 8987 z452p282 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p284 : Closed data452 781 8987 z452p284 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p286 : Closed data452 781 8987 z452p286 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p288 : Closed data452 781 8987 z452p288 := Closed.checked 1 0x86c0004210001 (by decide +kernel)
+theorem t452p290 : Closed data452 781 8987 z452p290 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p292 : Closed data452 781 8987 z452p292 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p294 : Closed data452 781 8987 z452p294 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t452p296 : Closed data452 781 8987 z452p296 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t452p296
+end M329

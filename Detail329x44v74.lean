@@ -1,0 +1,38 @@
+import Context329x44
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t44p2657 : Closed data44 2209 16190 z44p2657 := Closed.checked 1 0x5cf0b7616e42c3035306a4039406e80bc00ce0028210000 (by decide +kernel)
+theorem t44p2659 : Closed data44 2209 16190 z44p2659 := Closed.checked 1 0x5c20b8016fc2dd85b806aa0d4c15382a401be0028210000 (by decide +kernel)
+theorem t44p2661 : Closed data44 2209 16190 z44p2661 := Closed.checked 1 0x10e021b8435086410b620c440d07cc0f920024210000 (by decide +kernel)
+theorem t44p2663 : Closed data44 2209 16190 z44p2663 := Closed.checked 1 0x106620903968655095a12b0245047c089c0024210000 (by decide +kernel)
+theorem t44p2665 : Closed data44 2209 16190 z44p2665 := Closed.checked 1 0x90410ec21b043308641034200817c01420024210000 (by decide +kernel)
+theorem t44p2667 : Closed data44 2209 16190 z44p2667 := Closed.checked 1 0xf5e1eb83bf86e105460a88150029b00c80024210000 (by decide +kernel)
+theorem t44p2669 : Closed data44 2209 16190 z44p2669 := Closed.checked 1 0xf981f283e487be0f761d543a7818701f00024210000 (by decide +kernel)
+theorem t44p2671 : Closed data44 2209 16190 z44p2671 := Closed.checked 1 0xf981f283e487be0f761d543a7818701f00024210000 (by decide +kernel)
+theorem t44p2673 : Closed data44 2209 16190 z44p2673 := Closed.checked 1 0xf7c1ef43de07bb0f741d783a7874e0e9a0024210000 (by decide +kernel)
+theorem t44p2675 : Closed data44 2209 16190 z44p2675 := Closed.checked 1 0xf541ea43ce06df0da60a180b0811d00340024210000 (by decide +kernel)
+theorem t44p2677 : Closed data44 2209 16190 z44p2677 := Closed.checked 1 0xf4c1e6436f06d20d7a0a180af811300320024210000 (by decide +kernel)
+theorem t44p2679 : Closed data44 2209 16190 z44p2679 := Closed.checked 1 0xf421e7036c06d30d7a0558079001300040024210000 (by decide +kernel)
+theorem t44p2681 : Closed data44 2209 16190 z44p2681 := Closed.checked 1 0xc641864309860e0bb4168c2d10438015a0024210000 (by decide +kernel)
+theorem t44p2683 : Closed data44 2209 16190 z44p2683 := Closed.checked 1 0xd3c1a6c34d06990d2c1a5032d833e06760024210000 (by decide +kernel)
+theorem t44p2685 : Closed data44 2209 16190 z44p2685 := Closed.checked 1 0xc6e18c8312860e0bbc17702ed00d501560024210000 (by decide +kernel)
+theorem t44p2687 : Closed data44 2209 16190 z44p2687 := Closed.checked 1 0xc6e18d031986320c4a175817882ee014e0024210000 (by decide +kernel)
+theorem t44p2689 : Closed data44 2209 16190 z44p2689 := Closed.checked 1 0x19b431f06160bd817042d405a00b220020210000 (by decide +kernel)
+theorem t44p2691 : Closed data44 2209 16190 z44p2691 := Closed.checked 1 0x21484278848108a210441e883a10620020210000 (by decide +kernel)
+theorem t44p2693 : Closed data44 2209 16190 z44p2693 := Closed.checked 1 0x10ec21b0433086410341db017c01420020210000 (by decide +kernel)
+theorem t44p2695 : Closed data44 2209 16190 z44p2695 := Closed.checked 1 0x21bc433886310b4213840d01c603860020210000 (by decide +kernel)
+theorem t44p2697 : Closed data44 2209 16190 z44p2697 := Closed.checked 1 0xd541a98352054e0a94034806700be0020210000 (by decide +kernel)
+theorem t44p2699 : Closed data44 2209 16190 z44p2699 := Closed.checked 1 0x1e843cf06d80daa0a64149813702620020210000 (by decide +kernel)
+theorem t44p2701 : Closed data44 2209 16190 z44p2701 := Closed.checked 1 0x1e703cc87960f2a1b4c36906d10d7a0020210000 (by decide +kernel)
+theorem t44p2703 : Closed data44 2209 16190 z44p2703 := Closed.checked 1 0x1ab0355069b0d2c19fc31a033b05dc0020210000 (by decide +kernel)
+theorem t44p2705 : Closed data44 2209 16190 z44p2705 := Closed.checked 1 0x16b42c08480087610dc20080a601480020210000 (by decide +kernel)
+theorem t44p2707 : Closed data44 2209 16190 z44p2707 := Closed.checked 1 0x173c2dd85b906a60d4807280dd00ce0020210000 (by decide +kernel)
+theorem t44p2709 : Closed data44 2209 16190 z44p2709 := Closed.checked 1 0x17382e683cf01cc0390071806300c40020210000 (by decide +kernel)
+theorem t44p2711 : Closed data44 2209 16190 z44p2711 := Closed.checked 1 0x17042dd05b6079e0d5015302a2019c0020210000 (by decide +kernel)
+theorem t44p2713 : Closed data44 2209 16190 z44p2713 := Closed.checked 1 0x16782cd858307920efc1a5829001740020210000 (by decide +kernel)
+theorem t44p2715 : Closed data44 2209 16190 z44p2715 := Closed.checked 1 0x3fa87eb08a2104c207039e050c001c210000 (by decide +kernel)
+theorem t44p2717 : Closed data44 2209 16190 z44p2717 := Closed.checked 1 0x3e087bf0ee81dcc3b803500696001c210000 (by decide +kernel)
+theorem t44p2719 : Closed data44 2209 16190 z44p2719 := Closed.checked 1 0x220843b086e0ed80c080a60148001c210000 (by decide +kernel)
+#print axioms t44p2719
+end M329

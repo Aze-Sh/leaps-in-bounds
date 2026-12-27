@@ -1,0 +1,35 @@
+import Context329x697
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t697p182 : Closed data697 826 10356 z697p182 := Closed.checked 1 0x10c0004210001 (by decide +kernel)
+theorem t697p184 : Closed data697 826 10356 z697p184 := Closed.checked 1 0x10c0004210001 (by decide +kernel)
+theorem t697p186 : Closed data697 826 10356 z697p186 := Closed.checked 1 0x10c0004210001 (by decide +kernel)
+theorem t697p188 : Closed data697 826 10356 z697p188 := Closed.checked 1 0x10c0004210001 (by decide +kernel)
+theorem t697p190 : Closed data697 826 10356 z697p190 := Closed.checked 1 0x10c0004210001 (by decide +kernel)
+theorem t697p192 : Closed data697 826 10356 z697p192 := Closed.checked 1 0x10c0004210001 (by decide +kernel)
+theorem t697p194 : Closed data697 826 10356 z697p194 := Closed.checked 1 0x10c0004210001 (by decide +kernel)
+theorem t697p196 : Closed data697 826 10356 z697p196 := Closed.checked 1 0x2ede0004210001 (by decide +kernel)
+theorem t697p198 : Closed data697 826 10356 z697p198 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p200 : Closed data697 826 10356 z697p200 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p202 : Closed data697 826 10356 z697p202 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p204 : Closed data697 826 10356 z697p204 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p205 : Closed data697 826 10356 z697p205 := Closed.checked 12 0x2ede00042100010000003802a6000008000000a8152000004000000540a8cc3780010840004000000e00a2004300010840004000000e00a1c000020000002a050c00001000000150285000008000000a8142000004000000540a0c000020000002a050400001000000150281 (by decide +kernel)
+theorem t697p207 : Closed data697 826 10356 z697p207 := Closed.checked 7 0x86c00042100010000003802a6000008000000a8143800004000000540a0c000020000002a04fa10d800084200020000007004f800001000000150027 (by decide +kernel)
+theorem t697p208 : Closed data697 826 10356 z697p208 := Closed.checked 7 0x2dc05480a881508286050a0a10141828205020a0013f827e04fa09f013d827a04e409c4138026f04dc09b4136026b04ca096011581b40366069c0ce819c033606640cb01950328064c0c881650116022403f807e00f201d0012802400460088010001e003a007000b8038084000000000000010000001502a6000008000000a81438000040000005409f0000020000002a004e00000252028a00000000008000000a8153000004000000540a1c000020000002a04f80000100000015002700000129009f (by decide +kernel)
+theorem t697p212 : Closed data697 826 10356 z697p212 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p214 : Closed data697 826 10356 z697p214 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p216 : Closed data697 826 10356 z697p216 := Closed.checked 1 0x4180002107d00004220001 (by decide +kernel)
+theorem t697p218 : Closed data697 826 10356 z697p218 := Closed.checked 1 0x9d00004210001 (by decide +kernel)
+theorem t697p220 : Closed data697 826 10356 z697p220 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p222 : Closed data697 826 10356 z697p222 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p224 : Closed data697 826 10356 z697p224 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p226 : Closed data697 826 10356 z697p226 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p228 : Closed data697 826 10356 z697p228 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p230 : Closed data697 826 10356 z697p230 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p232 : Closed data697 826 10356 z697p232 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p234 : Closed data697 826 10356 z697p234 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p236 : Closed data697 826 10356 z697p236 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t697p238 : Closed data697 826 10356 z697p238 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t697p238
+end M329

@@ -1,0 +1,36 @@
+import Context329x1858
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1858p3840 : Closed data1858 1268 12482 z1858p3840 := Closed.checked 6 0x27284e409c4138026f84c9098e12d825a84b4096612c825804af095612a425384a40944127c24f049d0936126424b04940924123c246048b09141224243848609081208240847e08fa11f023d847a08f211dc23b047408e611b4236046b08d41198232046208c0116c22d045608a4113c226844b08901114222044308840f981f203e207be0f701ed83d9078a0f101e183c207820efc1df03bd07780eec1dd03b907700edc1db03b407660ec41d40398070c0e141c1838106fc0dec1bd037806bc0d740d381a6033205e00bb817502e605c00b6816c02d405980a6014b0220043004e809c0136026404b8095012802340458089010c020c041008000cc015c00d0017002a0048007800c011c10800000000182100010b00b0002113400004225cc00084800020000014206c0000001cc029600000000008000000a80890000002d003a800000000020000002a0710000000b400c000000602800042100010000003801126028000421000100000038010e000008000000a800e301400021601600042200010000005b0011000001b503ab (by decide +kernel)
+theorem t1858p3844 : Closed data1858 1268 12482 z1858p3844 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3846 : Closed data1858 1268 12482 z1858p3846 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3848 : Closed data1858 1268 12482 z1858p3848 := Closed.checked 1 0x5e8a0004210001 (by decide +kernel)
+theorem t1858p3850 : Closed data1858 1268 12482 z1858p3850 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3852 : Closed data1858 1268 12482 z1858p3852 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3854 : Closed data1858 1268 12482 z1858p3854 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3856 : Closed data1858 1268 12482 z1858p3856 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3858 : Closed data1858 1268 12482 z1858p3858 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3860 : Closed data1858 1268 12482 z1858p3860 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3862 : Closed data1858 1268 12482 z1858p3862 := Closed.checked 1 0x3a120004210001 (by decide +kernel)
+theorem t1858p3864 : Closed data1858 1268 12482 z1858p3864 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3866 : Closed data1858 1268 12482 z1858p3866 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3868 : Closed data1858 1268 12482 z1858p3868 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3870 : Closed data1858 1268 12482 z1858p3870 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3872 : Closed data1858 1268 12482 z1858p3872 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3874 : Closed data1858 1268 12482 z1858p3874 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3876 : Closed data1858 1268 12482 z1858p3876 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3878 : Closed data1858 1268 12482 z1858p3878 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3880 : Closed data1858 1268 12482 z1858p3880 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3882 : Closed data1858 1268 12482 z1858p3882 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3884 : Closed data1858 1268 12482 z1858p3884 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3886 : Closed data1858 1268 12482 z1858p3886 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3888 : Closed data1858 1268 12482 z1858p3888 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3890 : Closed data1858 1268 12482 z1858p3890 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3892 : Closed data1858 1268 12482 z1858p3892 := Closed.checked 1 0x5e8a0004210001 (by decide +kernel)
+theorem t1858p3894 : Closed data1858 1268 12482 z1858p3894 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3896 : Closed data1858 1268 12482 z1858p3896 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3898 : Closed data1858 1268 12482 z1858p3898 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1858p3900 : Closed data1858 1268 12482 z1858p3900 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t1858p3900
+end M329

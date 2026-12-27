@@ -1,0 +1,21 @@
+import Context329x302
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t302p460 : Closed data302 956 12548 z302p460 := Closed.checked 7 0x6ae0d3c17182e205c20b7c16f02dd05b80b5816202b805660ac014f029d051009e813c827504e409bc052008c008800642100000000018df00021080008000001c01450000003e8137800000000020000002a06a2000000b404b400000000008000000a81590000002d00e1000000000020000002a06a2637c00084200020000007004de00000184017a0000031be00042100010000003802b231be000421000100000038025a31be00042100010000003800bd0000014d008c (by decide +kernel)
+theorem t302p464 : Closed data302 956 12548 z302p464 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p466 : Closed data302 956 12548 z302p466 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p468 : Closed data302 956 12548 z302p468 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p470 : Closed data302 956 12548 z302p470 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p471 : Closed data302 956 12548 z302p471 := Closed.checked 10 0x1000000150240000008000000a811f8000040000005408f8000020000002a04780000100000015023a000008000000a8119800004000000540884000020000002a042a000010000001501a6 (by decide +kernel)
+theorem t302p474 : Closed data302 956 12548 z302p474 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p476 : Closed data302 956 12548 z302p476 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p478 : Closed data302 956 12548 z302p478 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p480 : Closed data302 956 12548 z302p480 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p481 : Closed data302 956 12548 z302p481 := Closed.checked 10 0x1000000150240000008000000a811f8000040000005408f8000020000002a04780000100000015023a000008000000a8119800004000000540884000020000002a042a000010000001501a6 (by decide +kernel)
+theorem t302p484 : Closed data302 956 12548 z302p484 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p486 : Closed data302 956 12548 z302p486 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p488 : Closed data302 956 12548 z302p488 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t302p490 : Closed data302 956 12548 z302p490 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t302p490
+end M329

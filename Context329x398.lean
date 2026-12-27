@@ -1,0 +1,73 @@
+import SC329
+import P329x518
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z398p0 : Query := first data398
+def z398p1 : Query := takeCol data398 231 4480 z398p0 91
+def z398p2 : Query := skipCol z398p0 91
+def z398p3 : Query := takeCol data398 231 4480 z398p2 48
+def z398p4 : Query := skipCol z398p2 48
+def z398p5 : Query := takeCol data398 231 4480 z398p4 73
+def z398p6 : Query := skipCol z398p4 73
+def z398p7 : Query := takeCol data398 231 4480 z398p6 96
+def z398p8 : Query := skipCol z398p6 96
+def z398p9 : Query := takeCol data398 231 4480 z398p8 37
+def z398p10 : Query := skipCol z398p8 37
+def z398p11 : Query := takeCol data398 231 4480 z398p10 54
+def z398p12 : Query := skipCol z398p10 54
+def z398p13 : Query := takeCol data398 231 4480 z398p12 135
+def z398p14 : Query := skipCol z398p12 135
+def z398p15 : Query := takeCol data398 231 4480 z398p14 173
+def z398p16 : Query := skipCol z398p14 173
+def z398p17 : Query := takeCol data398 231 4480 z398p16 188
+def z398p18 : Query := skipCol z398p16 188
+def z398p19 : Query := takeCol data398 231 4480 z398p18 172
+def z398p20 : Query := skipCol z398p18 172
+def z398p21 : Query := takeCol data398 231 4480 z398p20 177
+def z398p22 : Query := skipCol z398p20 177
+def z398p23 : Query := takeCol data398 231 4480 z398p22 163
+def z398p24 : Query := skipCol z398p22 163
+def z398p25 : Query := takeCol data398 231 4480 z398p24 171
+def z398p26 : Query := skipCol z398p24 171
+def z398p27 : Query := takeCol data398 231 4480 z398p26 161
+def z398p28 : Query := skipCol z398p26 161
+def z398p29 : Query := takeCol data398 231 4480 z398p28 167
+def z398p30 : Query := skipCol z398p28 167
+def z398p31 : Query := takeCol data398 231 4480 z398p30 160
+def z398p32 : Query := skipCol z398p30 160
+def z398p33 : Query := takeCol data398 231 4480 z398p32 170
+def z398p34 : Query := skipCol z398p32 170
+def z398p35 : Query := takeCol data398 231 4480 z398p34 11
+def z398p36 : Query := skipCol z398p34 11
+def z398p37 : Query := takeCol data398 231 4480 z398p36 195
+def z398p38 : Query := skipCol z398p36 195
+def z398p39 : Query := takeCol data398 231 4480 z398p38 194
+def z398p40 : Query := skipCol z398p38 194
+def z398p41 : Query := takeCol data398 231 4480 z398p40 175
+def z398p42 : Query := skipCol z398p40 175
+def z398p43 : Query := takeCol data398 231 4480 z398p42 176
+def z398p44 : Query := skipCol z398p42 176
+def z398p45 : Query := takeCol data398 231 4480 z398p44 168
+def z398p46 : Query := skipCol z398p44 168
+def z398p47 : Query := takeCol data398 231 4480 z398p46 162
+def z398p48 : Query := skipCol z398p46 162
+def z398p49 : Query := takeCol data398 231 4480 z398p48 166
+def z398p50 : Query := skipCol z398p48 166
+def z398p51 : Query := takeCol data398 231 4480 z398p50 196
+def z398p52 : Query := skipCol z398p50 196
+def z398p53 : Query := takeCol data398 231 4480 z398p52 112
+def z398p54 : Query := skipCol z398p52 112
+def z398p55 : Query := takeCol data398 231 4480 z398p54 137
+def z398p56 : Query := skipCol z398p54 137
+def z398p57 : Query := takeCol data398 231 4480 z398p56 139
+def z398p58 : Query := skipCol z398p56 139
+def z398p59 : Query := takeCol data398 231 4480 z398p58 140
+def z398p60 : Query := skipCol z398p58 140
+def z398p61 : Query := takeCol data398 231 4480 z398p60 159
+def z398p62 : Query := skipCol z398p60 159
+def z398p63 : Query := takeCol data398 231 4480 z398p62 130
+def z398p64 : Query := skipCol z398p62 130
+def z398p65 : Query := takeCol data398 231 4480 z398p64 183
+def z398p66 : Query := skipCol z398p64 183
+end M329

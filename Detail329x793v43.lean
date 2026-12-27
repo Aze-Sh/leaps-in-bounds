@@ -1,0 +1,38 @@
+import Context329x793
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t793p1385 : Closed data793 1801 15549 z793p1385 := Closed.checked 6 0x6cd0c1616d021584140552001821000000000310700021620400042c37000084d590001091bd00021280008000006202db310a00021620e00042c4080008586e00010b0b0000215dec000426ac8000848de8001091850002148000800000a8020b000001448274800001e5e00010b52a00021539c000428a1000084892800109400040000031016d9c1200010840004000000e010b5e5e00010b52a00021539c000428a10000848000200000142082c000010000001502ab000002870353 (by decide +kernel)
+theorem t793p1387 : Closed data793 1801 15549 z793p1387 := Closed.checked 1 0x1b3c36686c40c0c10f421d842a08520020210000 (by decide +kernel)
+theorem t793p1389 : Closed data793 1801 15549 z793p1389 := Closed.checked 1 0x17802e505c30b8416e82d2028a05000020210000 (by decide +kernel)
+theorem t793p1391 : Closed data793 1801 15549 z793p1391 := Closed.checked 1 0xdc01b1035f06ba0d581a2028a05000020210000 (by decide +kernel)
+theorem t793p1393 : Closed data793 1801 15549 z793p1393 := Closed.checked 1 0x5c1087810a41ac0357054a0018210000 (by decide +kernel)
+theorem t793p1395 : Closed data793 1801 15549 z793p1395 := Closed.checked 1 0x6ce0d9a16d02d9853d06b60018210000 (by decide +kernel)
+theorem t793p1397 : Closed data793 1801 15549 z793p1397 := Closed.checked 1 0x6cd08520008210000 (by decide +kernel)
+theorem t793p1399 : Closed data793 1801 15549 z793p1399 := Closed.checked 1 0x6cd08520008210000 (by decide +kernel)
+theorem t793p1401 : Closed data793 1801 15549 z793p1401 := Closed.checked 1 0x0 (by decide +kernel)
+theorem t793p1403 : Closed data793 1801 15549 z793p1403 := Closed.checked 1 0x0 (by decide +kernel)
+theorem t793p1408 : Closed data793 1801 15549 z793p1408 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1410 : Closed data793 1801 15549 z793p1410 := Closed.checked 1 0x31d60002163a60004220001 (by decide +kernel)
+theorem t793p1412 : Closed data793 1801 15549 z793p1412 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1414 : Closed data793 1801 15549 z793p1414 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1416 : Closed data793 1801 15549 z793p1416 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1418 : Closed data793 1801 15549 z793p1418 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1420 : Closed data793 1801 15549 z793p1420 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1422 : Closed data793 1801 15549 z793p1422 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1424 : Closed data793 1801 15549 z793p1424 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1426 : Closed data793 1801 15549 z793p1426 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1428 : Closed data793 1801 15549 z793p1428 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1430 : Closed data793 1801 15549 z793p1430 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1432 : Closed data793 1801 15549 z793p1432 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1433 : Closed data793 1801 15549 z793p1433 := Closed.checked 8 0x40000005417b0000020000002a0bd6000010000001505e4000008000000a82f1800004000000541788000020000002a0bc0000010000001505db (by decide +kernel)
+theorem t793p1436 : Closed data793 1801 15549 z793p1436 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1438 : Closed data793 1801 15549 z793p1438 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1440 : Closed data793 1801 15549 z793p1440 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1442 : Closed data793 1801 15549 z793p1442 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1444 : Closed data793 1801 15549 z793p1444 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1446 : Closed data793 1801 15549 z793p1446 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p1448 : Closed data793 1801 15549 z793p1448 := Closed.checked 1 0x6ecc0004210001 (by decide +kernel)
+theorem t793p1450 : Closed data793 1801 15549 z793p1450 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t793p1450
+end M329

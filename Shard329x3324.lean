@@ -1,0 +1,86 @@
+import Detail329x3324v0
+import Detail329x3324v1
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t3324p154 : Closed data3324 517 6014 z3324p154 := Closed.split 5 t3324p155 t3324p156
+theorem t3324p152 : Closed data3324 517 6014 z3324p152 := Closed.split 186 t3324p153 t3324p154
+theorem t3324p150 : Closed data3324 517 6014 z3324p150 := Closed.split 348 t3324p151 t3324p152
+theorem t3324p148 : Closed data3324 517 6014 z3324p148 := Closed.split 82 t3324p149 t3324p150
+theorem t3324p146 : Closed data3324 517 6014 z3324p146 := Closed.split 401 t3324p147 t3324p148
+theorem t3324p144 : Closed data3324 517 6014 z3324p144 := Closed.split 311 t3324p145 t3324p146
+theorem t3324p142 : Closed data3324 517 6014 z3324p142 := Closed.split 50 t3324p143 t3324p144
+theorem t3324p140 : Closed data3324 517 6014 z3324p140 := Closed.split 42 t3324p141 t3324p142
+theorem t3324p138 : Closed data3324 517 6014 z3324p138 := Closed.split 68 t3324p139 t3324p140
+theorem t3324p136 : Closed data3324 517 6014 z3324p136 := Closed.split 3 t3324p137 t3324p138
+theorem t3324p134 : Closed data3324 517 6014 z3324p134 := Closed.split 417 t3324p135 t3324p136
+theorem t3324p132 : Closed data3324 517 6014 z3324p132 := Closed.split 199 t3324p133 t3324p134
+theorem t3324p130 : Closed data3324 517 6014 z3324p130 := Closed.split 184 t3324p131 t3324p132
+theorem t3324p128 : Closed data3324 517 6014 z3324p128 := Closed.split 0 t3324p129 t3324p130
+theorem t3324p126 : Closed data3324 517 6014 z3324p126 := Closed.split 309 t3324p127 t3324p128
+theorem t3324p124 : Closed data3324 517 6014 z3324p124 := Closed.split 40 t3324p125 t3324p126
+theorem t3324p122 : Closed data3324 517 6014 z3324p122 := Closed.split 69 t3324p123 t3324p124
+theorem t3324p120 : Closed data3324 517 6014 z3324p120 := Closed.split 405 t3324p121 t3324p122
+theorem t3324p118 : Closed data3324 517 6014 z3324p118 := Closed.split 351 t3324p119 t3324p120
+theorem t3324p116 : Closed data3324 517 6014 z3324p116 := Closed.split 353 t3324p117 t3324p118
+theorem t3324p114 : Closed data3324 517 6014 z3324p114 := Closed.split 352 t3324p115 t3324p116
+theorem t3324p112 : Closed data3324 517 6014 z3324p112 := Closed.split 346 t3324p113 t3324p114
+theorem t3324p110 : Closed data3324 517 6014 z3324p110 := Closed.split 37 t3324p111 t3324p112
+theorem t3324p108 : Closed data3324 517 6014 z3324p108 := Closed.split 183 t3324p109 t3324p110
+theorem t3324p106 : Closed data3324 517 6014 z3324p106 := Closed.split 35 t3324p107 t3324p108
+theorem t3324p104 : Closed data3324 517 6014 z3324p104 := Closed.split 41 t3324p105 t3324p106
+theorem t3324p102 : Closed data3324 517 6014 z3324p102 := Closed.split 185 t3324p103 t3324p104
+theorem t3324p100 : Closed data3324 517 6014 z3324p100 := Closed.split 203 t3324p101 t3324p102
+theorem t3324p98 : Closed data3324 517 6014 z3324p98 := Closed.split 314 t3324p99 t3324p100
+theorem t3324p96 : Closed data3324 517 6014 z3324p96 := Closed.split 360 t3324p97 t3324p98
+theorem t3324p94 : Closed data3324 517 6014 z3324p94 := Closed.split 344 t3324p95 t3324p96
+theorem t3324p92 : Closed data3324 517 6014 z3324p92 := Closed.split 38 t3324p93 t3324p94
+theorem t3324p90 : Closed data3324 517 6014 z3324p90 := Closed.split 202 t3324p91 t3324p92
+theorem t3324p88 : Closed data3324 517 6014 z3324p88 := Closed.split 71 t3324p89 t3324p90
+theorem t3324p86 : Closed data3324 517 6014 z3324p86 := Closed.split 70 t3324p87 t3324p88
+theorem t3324p84 : Closed data3324 517 6014 z3324p84 := Closed.split 347 t3324p85 t3324p86
+theorem t3324p82 : Closed data3324 517 6014 z3324p82 := Closed.split 43 t3324p83 t3324p84
+theorem t3324p80 : Closed data3324 517 6014 z3324p80 := Closed.split 6 t3324p81 t3324p82
+theorem t3324p78 : Closed data3324 517 6014 z3324p78 := Closed.split 45 t3324p79 t3324p80
+theorem t3324p76 : Closed data3324 517 6014 z3324p76 := Closed.split 305 t3324p77 t3324p78
+theorem t3324p74 : Closed data3324 517 6014 z3324p74 := Closed.split 72 t3324p75 t3324p76
+theorem t3324p72 : Closed data3324 517 6014 z3324p72 := Closed.split 345 t3324p73 t3324p74
+theorem t3324p70 : Closed data3324 517 6014 z3324p70 := Closed.split 313 t3324p71 t3324p72
+theorem t3324p68 : Closed data3324 517 6014 z3324p68 := Closed.split 395 t3324p69 t3324p70
+theorem t3324p66 : Closed data3324 517 6014 z3324p66 := Closed.split 331 t3324p67 t3324p68
+theorem t3324p64 : Closed data3324 517 6014 z3324p64 := Closed.split 503 t3324p65 t3324p66
+theorem t3324p62 : Closed data3324 517 6014 z3324p62 := Closed.split 492 t3324p63 t3324p64
+theorem t3324p60 : Closed data3324 517 6014 z3324p60 := Closed.split 471 t3324p61 t3324p62
+theorem t3324p58 : Closed data3324 517 6014 z3324p58 := Closed.split 111 t3324p59 t3324p60
+theorem t3324p56 : Closed data3324 517 6014 z3324p56 := Closed.split 274 t3324p57 t3324p58
+theorem t3324p54 : Closed data3324 517 6014 z3324p54 := Closed.split 239 t3324p55 t3324p56
+theorem t3324p52 : Closed data3324 517 6014 z3324p52 := Closed.split 132 t3324p53 t3324p54
+theorem t3324p50 : Closed data3324 517 6014 z3324p50 := Closed.split 121 t3324p51 t3324p52
+theorem t3324p48 : Closed data3324 517 6014 z3324p48 := Closed.split 475 t3324p49 t3324p50
+theorem t3324p46 : Closed data3324 517 6014 z3324p46 := Closed.split 374 t3324p47 t3324p48
+theorem t3324p44 : Closed data3324 517 6014 z3324p44 := Closed.split 280 t3324p45 t3324p46
+theorem t3324p42 : Closed data3324 517 6014 z3324p42 := Closed.split 248 t3324p43 t3324p44
+theorem t3324p40 : Closed data3324 517 6014 z3324p40 := Closed.split 141 t3324p41 t3324p42
+theorem t3324p38 : Closed data3324 517 6014 z3324p38 := Closed.split 67 t3324p39 t3324p40
+theorem t3324p36 : Closed data3324 517 6014 z3324p36 := Closed.split 512 t3324p37 t3324p38
+theorem t3324p34 : Closed data3324 517 6014 z3324p34 := Closed.split 482 t3324p35 t3324p36
+theorem t3324p32 : Closed data3324 517 6014 z3324p32 := Closed.split 424 t3324p33 t3324p34
+theorem t3324p30 : Closed data3324 517 6014 z3324p30 := Closed.split 296 t3324p31 t3324p32
+theorem t3324p28 : Closed data3324 517 6014 z3324p28 := Closed.split 290 t3324p29 t3324p30
+theorem t3324p26 : Closed data3324 517 6014 z3324p26 := Closed.split 257 t3324p27 t3324p28
+theorem t3324p24 : Closed data3324 517 6014 z3324p24 := Closed.split 295 t3324p25 t3324p26
+theorem t3324p22 : Closed data3324 517 6014 z3324p22 := Closed.split 293 t3324p23 t3324p24
+theorem t3324p20 : Closed data3324 517 6014 z3324p20 := Closed.split 198 t3324p21 t3324p22
+theorem t3324p18 : Closed data3324 517 6014 z3324p18 := Closed.split 217 t3324p19 t3324p20
+theorem t3324p16 : Closed data3324 517 6014 z3324p16 := Closed.split 174 t3324p17 t3324p18
+theorem t3324p14 : Closed data3324 517 6014 z3324p14 := Closed.split 285 t3324p15 t3324p16
+theorem t3324p12 : Closed data3324 517 6014 z3324p12 := Closed.split 266 t3324p13 t3324p14
+theorem t3324p10 : Closed data3324 517 6014 z3324p10 := Closed.split 160 t3324p11 t3324p12
+theorem t3324p8 : Closed data3324 517 6014 z3324p8 := Closed.split 496 t3324p9 t3324p10
+theorem t3324p6 : Closed data3324 517 6014 z3324p6 := Closed.split 228 t3324p7 t3324p8
+theorem t3324p4 : Closed data3324 517 6014 z3324p4 := Closed.split 516 t3324p5 t3324p6
+theorem t3324p2 : Closed data3324 517 6014 z3324p2 := Closed.split 145 t3324p3 t3324p4
+theorem t3324p0 : Closed data3324 517 6014 z3324p0 := Closed.split 297 t3324p1 t3324p2
+theorem complete3324 : Finished data3324 517 6014 := ⟨by decide +kernel, by decide +kernel, t3324p0⟩
+#print axioms complete3324
+end M329

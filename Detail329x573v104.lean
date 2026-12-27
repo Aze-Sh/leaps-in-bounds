@@ -1,0 +1,38 @@
+import Context329x573
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t573p4291 : Closed data573 1609 14245 z573p4291 := Closed.checked 9 0x109780010a09f00021100008000002d83232fb80002126a200042200010000005b0644000008000000a83219a07000212eb6000425ae400084b2880010935100021280008000006203210000040000005419046b580010840004000000e01901a0880010a2c20002143340004284bc00084dee800109baa00021372e00042700010000010a063f6822000421000100000038062e (by decide +kernel)
+theorem t573p4294 : Closed data573 1609 14245 z573p4294 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4296 : Closed data573 1609 14245 z573p4296 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4298 : Closed data573 1609 14245 z573p4298 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4300 : Closed data573 1609 14245 z573p4300 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4302 : Closed data573 1609 14245 z573p4302 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4304 : Closed data573 1609 14245 z573p4304 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4306 : Closed data573 1609 14245 z573p4306 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4308 : Closed data573 1609 14245 z573p4308 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4310 : Closed data573 1609 14245 z573p4310 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4312 : Closed data573 1609 14245 z573p4312 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4314 : Closed data573 1609 14245 z573p4314 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4316 : Closed data573 1609 14245 z573p4316 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4318 : Closed data573 1609 14245 z573p4318 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4320 : Closed data573 1609 14245 z573p4320 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4322 : Closed data573 1609 14245 z573p4322 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4324 : Closed data573 1609 14245 z573p4324 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4326 : Closed data573 1609 14245 z573p4326 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4328 : Closed data573 1609 14245 z573p4328 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4330 : Closed data573 1609 14245 z573p4330 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4332 : Closed data573 1609 14245 z573p4332 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4334 : Closed data573 1609 14245 z573p4334 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4336 : Closed data573 1609 14245 z573p4336 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4338 : Closed data573 1609 14245 z573p4338 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4340 : Closed data573 1609 14245 z573p4340 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4342 : Closed data573 1609 14245 z573p4342 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4344 : Closed data573 1609 14245 z573p4344 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4346 : Closed data573 1609 14245 z573p4346 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4348 : Closed data573 1609 14245 z573p4348 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4350 : Closed data573 1609 14245 z573p4350 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4352 : Closed data573 1609 14245 z573p4352 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p4354 : Closed data573 1609 14245 z573p4354 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t573p4354
+end M329

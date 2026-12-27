@@ -1,0 +1,21 @@
+import Context329x46
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t46p477 : Closed data46 1357 13129 z46p477 := Closed.checked 10 0x8000000a825480000400000054113c000020000002a087400001000000150435000008000000a81d8800004000000540ea18c800010840004000000e00e68000020000002a028800001000000150142 (by decide +kernel)
+theorem t46p479 : Closed data46 1357 13129 z46p479 := Closed.checked 9 0x40000005412a4000020000002a089e80bc000842000200000070086e000010000001503a8000008000000a81cd000004000000540510000020000002a02840000100000015004e (by decide +kernel)
+theorem t46p480 : Closed data46 1357 13129 z46p480 := Closed.checked 6 0x26a84bb096812cc25904a7094c120423c0450089c113421c0437086c10d421a043307e80fc81f883f007de0fb01f303dc07aa0f281e183c207820ed81da03af075c0ea41d303a507360e601cb838c071605080a0814002280310035806700bc017402c004c008e00d4015003908400000000004e0000858c80001081230002102420004240001000000a10438000000e602ec0000000000400000054113c000020000002a086e0000100000015039a000000e400710000000000400000054113c000020000002a086e0000100000015039a000000e4006e (by decide +kernel)
+theorem t46p484 : Closed data46 1357 13129 z46p484 := Closed.checked 1 0x3a960004210001 (by decide +kernel)
+theorem t46p486 : Closed data46 1357 13129 z46p486 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p488 : Closed data46 1357 13129 z46p488 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p490 : Closed data46 1357 13129 z46p490 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p492 : Closed data46 1357 13129 z46p492 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p494 : Closed data46 1357 13129 z46p494 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p496 : Closed data46 1357 13129 z46p496 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p498 : Closed data46 1357 13129 z46p498 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p500 : Closed data46 1357 13129 z46p500 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p502 : Closed data46 1357 13129 z46p502 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p504 : Closed data46 1357 13129 z46p504 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t46p506 : Closed data46 1357 13129 z46p506 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t46p506
+end M329

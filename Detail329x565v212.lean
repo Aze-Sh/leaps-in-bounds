@@ -1,0 +1,13 @@
+import Context329x565
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t565p6101 : Closed data565 4156 22860 z565p6101 := Closed.checked 5 0x8000000a8803800004000000543e58000020000002a1f2a00001000000150557 (by decide +kernel)
+theorem t565p6103 : Closed data565 4156 22860 z565p6103 := Closed.checked 4 0xaf16000435e1800086bb1000108c0004000001f83f04000020000002a1f7800001000000150274 (by decide +kernel)
+theorem t565p6105 : Closed data565 4156 22860 z565p6105 := Closed.checked 4 0xafee000435b4400086a9080010d1f500021a04e0004250001000000c40f7fada20004210001000000380f7eada20004210001000000380f7c (by decide +kernel)
+theorem t565p6107 : Closed data565 4156 22860 z565p6107 := Closed.checked 3 0x20000002a1ff0000010000001505aa (by decide +kernel)
+theorem t565p6109 : Closed data565 4156 22860 z565p6109 := Closed.checked 3 0x20000002a1f8200001000000150fbc (by decide +kernel)
+theorem t565p6111 : Closed data565 4156 22860 z565p6111 := Closed.checked 3 0x20000002a1f8200001000000150fbc (by decide +kernel)
+theorem t565p6113 : Closed data565 4156 22860 z565p6113 := Closed.checked 3 0x20000002a1ff0000010000001505aa (by decide +kernel)
+#print axioms t565p6113
+end M329

@@ -1,0 +1,83 @@
+import Detail329x1629v0
+import Detail329x1629v1
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1629p7 : Closed data1629 459 8877 z1629p7 := Closed.split 393 t1629p8 t1629p9
+theorem t1629p5 : Closed data1629 459 8877 z1629p5 := Closed.split 396 t1629p6 t1629p7
+theorem t1629p3 : Closed data1629 459 8877 z1629p3 := Closed.split 417 t1629p4 t1629p5
+theorem t1629p15 : Closed data1629 459 8877 z1629p15 := Closed.split 5 t1629p16 t1629p17
+theorem t1629p13 : Closed data1629 459 8877 z1629p13 := Closed.split 13 t1629p14 t1629p15
+theorem t1629p11 : Closed data1629 459 8877 z1629p11 := Closed.split 432 t1629p12 t1629p13
+theorem t1629p148 : Closed data1629 459 8877 z1629p148 := Closed.split 157 t1629p149 t1629p150
+theorem t1629p146 : Closed data1629 459 8877 z1629p146 := Closed.split 41 t1629p147 t1629p148
+theorem t1629p144 : Closed data1629 459 8877 z1629p144 := Closed.split 39 t1629p145 t1629p146
+theorem t1629p142 : Closed data1629 459 8877 z1629p142 := Closed.split 292 t1629p143 t1629p144
+theorem t1629p140 : Closed data1629 459 8877 z1629p140 := Closed.split 164 t1629p141 t1629p142
+theorem t1629p138 : Closed data1629 459 8877 z1629p138 := Closed.split 29 t1629p139 t1629p140
+theorem t1629p136 : Closed data1629 459 8877 z1629p136 := Closed.split 28 t1629p137 t1629p138
+theorem t1629p134 : Closed data1629 459 8877 z1629p134 := Closed.split 438 t1629p135 t1629p136
+theorem t1629p132 : Closed data1629 459 8877 z1629p132 := Closed.split 423 t1629p133 t1629p134
+theorem t1629p130 : Closed data1629 459 8877 z1629p130 := Closed.split 297 t1629p131 t1629p132
+theorem t1629p128 : Closed data1629 459 8877 z1629p128 := Closed.split 169 t1629p129 t1629p130
+theorem t1629p126 : Closed data1629 459 8877 z1629p126 := Closed.split 58 t1629p127 t1629p128
+theorem t1629p124 : Closed data1629 459 8877 z1629p124 := Closed.split 57 t1629p125 t1629p126
+theorem t1629p122 : Closed data1629 459 8877 z1629p122 := Closed.split 52 t1629p123 t1629p124
+theorem t1629p120 : Closed data1629 459 8877 z1629p120 := Closed.split 441 t1629p121 t1629p122
+theorem t1629p118 : Closed data1629 459 8877 z1629p118 := Closed.split 428 t1629p119 t1629p120
+theorem t1629p116 : Closed data1629 459 8877 z1629p116 := Closed.split 294 t1629p117 t1629p118
+theorem t1629p114 : Closed data1629 459 8877 z1629p114 := Closed.split 167 t1629p115 t1629p116
+theorem t1629p112 : Closed data1629 459 8877 z1629p112 := Closed.split 440 t1629p113 t1629p114
+theorem t1629p110 : Closed data1629 459 8877 z1629p110 := Closed.split 426 t1629p111 t1629p112
+theorem t1629p108 : Closed data1629 459 8877 z1629p108 := Closed.split 280 t1629p109 t1629p110
+theorem t1629p106 : Closed data1629 459 8877 z1629p106 := Closed.split 183 t1629p107 t1629p108
+theorem t1629p104 : Closed data1629 459 8877 z1629p104 := Closed.split 152 t1629p105 t1629p106
+theorem t1629p102 : Closed data1629 459 8877 z1629p102 := Closed.split 8 t1629p103 t1629p104
+theorem t1629p100 : Closed data1629 459 8877 z1629p100 := Closed.split 439 t1629p101 t1629p102
+theorem t1629p98 : Closed data1629 459 8877 z1629p98 := Closed.split 427 t1629p99 t1629p100
+theorem t1629p96 : Closed data1629 459 8877 z1629p96 := Closed.split 289 t1629p97 t1629p98
+theorem t1629p94 : Closed data1629 459 8877 z1629p94 := Closed.split 162 t1629p95 t1629p96
+theorem t1629p92 : Closed data1629 459 8877 z1629p92 := Closed.split 27 t1629p93 t1629p94
+theorem t1629p90 : Closed data1629 459 8877 z1629p90 := Closed.split 26 t1629p91 t1629p92
+theorem t1629p88 : Closed data1629 459 8877 z1629p88 := Closed.split 56 t1629p89 t1629p90
+theorem t1629p86 : Closed data1629 459 8877 z1629p86 := Closed.split 54 t1629p87 t1629p88
+theorem t1629p84 : Closed data1629 459 8877 z1629p84 := Closed.split 295 t1629p85 t1629p86
+theorem t1629p82 : Closed data1629 459 8877 z1629p82 := Closed.split 181 t1629p83 t1629p84
+theorem t1629p80 : Closed data1629 459 8877 z1629p80 := Closed.split 168 t1629p81 t1629p82
+theorem t1629p78 : Closed data1629 459 8877 z1629p78 := Closed.split 4 t1629p79 t1629p80
+theorem t1629p76 : Closed data1629 459 8877 z1629p76 := Closed.split 416 t1629p77 t1629p78
+theorem t1629p74 : Closed data1629 459 8877 z1629p74 := Closed.split 55 t1629p75 t1629p76
+theorem t1629p72 : Closed data1629 459 8877 z1629p72 := Closed.split 50 t1629p73 t1629p74
+theorem t1629p70 : Closed data1629 459 8877 z1629p70 := Closed.split 394 t1629p71 t1629p72
+theorem t1629p68 : Closed data1629 459 8877 z1629p68 := Closed.split 6 t1629p69 t1629p70
+theorem t1629p66 : Closed data1629 459 8877 z1629p66 := Closed.split 395 t1629p67 t1629p68
+theorem t1629p64 : Closed data1629 459 8877 z1629p64 := Closed.split 12 t1629p65 t1629p66
+theorem t1629p62 : Closed data1629 459 8877 z1629p62 := Closed.split 436 t1629p63 t1629p64
+theorem t1629p60 : Closed data1629 459 8877 z1629p60 := Closed.split 424 t1629p61 t1629p62
+theorem t1629p58 : Closed data1629 459 8877 z1629p58 := Closed.split 53 t1629p59 t1629p60
+theorem t1629p56 : Closed data1629 459 8877 z1629p56 := Closed.split 442 t1629p57 t1629p58
+theorem t1629p54 : Closed data1629 459 8877 z1629p54 := Closed.split 184 t1629p55 t1629p56
+theorem t1629p52 : Closed data1629 459 8877 z1629p52 := Closed.split 9 t1629p53 t1629p54
+theorem t1629p50 : Closed data1629 459 8877 z1629p50 := Closed.split 429 t1629p51 t1629p52
+theorem t1629p48 : Closed data1629 459 8877 z1629p48 := Closed.split 434 t1629p49 t1629p50
+theorem t1629p46 : Closed data1629 459 8877 z1629p46 := Closed.split 421 t1629p47 t1629p48
+theorem t1629p44 : Closed data1629 459 8877 z1629p44 := Closed.split 444 t1629p45 t1629p46
+theorem t1629p42 : Closed data1629 459 8877 z1629p42 := Closed.split 431 t1629p43 t1629p44
+theorem t1629p40 : Closed data1629 459 8877 z1629p40 := Closed.split 397 t1629p41 t1629p42
+theorem t1629p38 : Closed data1629 459 8877 z1629p38 := Closed.split 14 t1629p39 t1629p40
+theorem t1629p36 : Closed data1629 459 8877 z1629p36 := Closed.split 457 t1629p37 t1629p38
+theorem t1629p34 : Closed data1629 459 8877 z1629p34 := Closed.split 455 t1629p35 t1629p36
+theorem t1629p32 : Closed data1629 459 8877 z1629p32 := Closed.split 443 t1629p33 t1629p34
+theorem t1629p30 : Closed data1629 459 8877 z1629p30 := Closed.split 430 t1629p31 t1629p32
+theorem t1629p28 : Closed data1629 459 8877 z1629p28 := Closed.split 393 t1629p29 t1629p30
+theorem t1629p26 : Closed data1629 459 8877 z1629p26 := Closed.split 5 t1629p27 t1629p28
+theorem t1629p24 : Closed data1629 459 8877 z1629p24 := Closed.split 432 t1629p25 t1629p26
+theorem t1629p22 : Closed data1629 459 8877 z1629p22 := Closed.split 417 t1629p23 t1629p24
+theorem t1629p20 : Closed data1629 459 8877 z1629p20 := Closed.split 419 t1629p21 t1629p22
+theorem t1629p18 : Closed data1629 459 8877 z1629p18 := Closed.split 418 t1629p19 t1629p20
+theorem t1629p10 : Closed data1629 459 8877 z1629p10 := Closed.split 15 t1629p11 t1629p18
+theorem t1629p2 : Closed data1629 459 8877 z1629p2 := Closed.split 11 t1629p3 t1629p10
+theorem t1629p0 : Closed data1629 459 8877 z1629p0 := Closed.split 379 t1629p1 t1629p2
+theorem complete1629 : Finished data1629 459 8877 := ⟨by decide +kernel, by decide +kernel, t1629p0⟩
+#print axioms complete1629
+end M329

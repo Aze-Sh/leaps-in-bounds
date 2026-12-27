@@ -1,0 +1,69 @@
+import SC329
+import P329x824
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z1761p0 : Query := first data1761
+def z1761p1 : Query := takeCol data1761 251 6283 z1761p0 248
+def z1761p2 : Query := skipCol z1761p0 248
+def z1761p3 : Query := takeCol data1761 251 6283 z1761p2 111
+def z1761p4 : Query := skipCol z1761p2 111
+def z1761p5 : Query := takeCol data1761 251 6283 z1761p4 120
+def z1761p6 : Query := skipCol z1761p4 120
+def z1761p7 : Query := takeCol data1761 251 6283 z1761p6 49
+def z1761p8 : Query := skipCol z1761p6 49
+def z1761p9 : Query := takeCol data1761 251 6283 z1761p8 170
+def z1761p10 : Query := skipCol z1761p8 170
+def z1761p11 : Query := takeCol data1761 251 6283 z1761p10 119
+def z1761p12 : Query := skipCol z1761p10 119
+def z1761p13 : Query := takeCol data1761 251 6283 z1761p12 130
+def z1761p14 : Query := skipCol z1761p12 130
+def z1761p15 : Query := takeCol data1761 251 6283 z1761p14 196
+def z1761p16 : Query := skipCol z1761p14 196
+def z1761p17 : Query := takeCol data1761 251 6283 z1761p16 57
+def z1761p18 : Query := skipCol z1761p16 57
+def z1761p19 : Query := takeCol data1761 251 6283 z1761p18 60
+def z1761p20 : Query := skipCol z1761p18 60
+def z1761p21 : Query := takeCol data1761 251 6283 z1761p20 104
+def z1761p22 : Query := skipCol z1761p20 104
+def z1761p23 : Query := takeCol data1761 251 6283 z1761p22 250
+def z1761p24 : Query := skipCol z1761p22 250
+def z1761p25 : Query := takeCol data1761 251 6283 z1761p24 53
+def z1761p26 : Query := skipCol z1761p24 53
+def z1761p27 : Query := takeCol data1761 251 6283 z1761p26 131
+def z1761p28 : Query := skipCol z1761p26 131
+def z1761p29 : Query := takeCol data1761 251 6283 z1761p28 132
+def z1761p30 : Query := skipCol z1761p28 132
+def z1761p31 : Query := takeCol data1761 251 6283 z1761p30 116
+def z1761p32 : Query := skipCol z1761p30 116
+def z1761p33 : Query := takeCol data1761 251 6283 z1761p32 127
+def z1761p34 : Query := skipCol z1761p32 127
+def z1761p35 : Query := takeCol data1761 251 6283 z1761p34 59
+def z1761p36 : Query := skipCol z1761p34 59
+def z1761p37 : Query := takeCol data1761 251 6283 z1761p36 85
+def z1761p38 : Query := skipCol z1761p36 85
+def z1761p39 : Query := takeCol data1761 251 6283 z1761p38 225
+def z1761p40 : Query := skipCol z1761p38 225
+def z1761p41 : Query := takeCol data1761 251 6283 z1761p40 82
+def z1761p42 : Query := skipCol z1761p40 82
+def z1761p43 : Query := takeCol data1761 251 6283 z1761p42 122
+def z1761p44 : Query := skipCol z1761p42 122
+def z1761p45 : Query := takeCol data1761 251 6283 z1761p44 156
+def z1761p46 : Query := skipCol z1761p44 156
+def z1761p47 : Query := takeCol data1761 251 6283 z1761p46 103
+def z1761p48 : Query := skipCol z1761p46 103
+def z1761p49 : Query := takeCol data1761 251 6283 z1761p48 220
+def z1761p50 : Query := skipCol z1761p48 220
+def z1761p51 : Query := takeCol data1761 251 6283 z1761p50 124
+def z1761p52 : Query := skipCol z1761p50 124
+def z1761p53 : Query := takeCol data1761 251 6283 z1761p52 118
+def z1761p54 : Query := skipCol z1761p52 118
+def z1761p55 : Query := takeCol data1761 251 6283 z1761p54 158
+def z1761p56 : Query := skipCol z1761p54 158
+def z1761p57 : Query := takeCol data1761 251 6283 z1761p56 200
+def z1761p58 : Query := skipCol z1761p56 200
+def z1761p59 : Query := takeCol data1761 251 6283 z1761p58 83
+def z1761p60 : Query := skipCol z1761p58 83
+def z1761p61 : Query := takeCol data1761 251 6283 z1761p60 117
+def z1761p62 : Query := skipCol z1761p60 117
+end M329

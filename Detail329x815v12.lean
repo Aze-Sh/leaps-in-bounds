@@ -1,0 +1,37 @@
+import Context329x815
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t815p402 : Closed data815 1462 14689 z815p402 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p404 : Closed data815 1462 14689 z815p404 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p406 : Closed data815 1462 14689 z815p406 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t815p408 : Closed data815 1462 14689 z815p408 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p410 : Closed data815 1462 14689 z815p410 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p412 : Closed data815 1462 14689 z815p412 := Closed.checked 1 0xc0800010980b0002113e40004230001 (by decide +kernel)
+theorem t815p414 : Closed data815 1462 14689 z815p414 := Closed.checked 1 0xc0800010980b0002113e40004230001 (by decide +kernel)
+theorem t815p416 : Closed data815 1462 14689 z815p416 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p418 : Closed data815 1462 14689 z815p418 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p420 : Closed data815 1462 14689 z815p420 := Closed.checked 1 0x302000042603800084c058001095b60002113e40004250001 (by decide +kernel)
+theorem t815p422 : Closed data815 1462 14689 z815p422 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p424 : Closed data815 1462 14689 z815p424 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p426 : Closed data815 1462 14689 z815p426 := Closed.checked 1 0xc0800010980b0002113e40004230001 (by decide +kernel)
+theorem t815p428 : Closed data815 1462 14689 z815p428 := Closed.checked 1 0x302000042603800084c058001095b60002113e40004250001 (by decide +kernel)
+theorem t815p430 : Closed data815 1462 14689 z815p430 := Closed.checked 1 0x302000042603800084c058001095b60002113e40004250001 (by decide +kernel)
+theorem t815p432 : Closed data815 1462 14689 z815p432 := Closed.checked 1 0x302000042603800084c058001095b60002113e40004250001 (by decide +kernel)
+theorem t815p434 : Closed data815 1462 14689 z815p434 := Closed.checked 1 0xc0800010980e00021301600042602000084adb0001089f50002113e40004270001 (by decide +kernel)
+theorem t815p436 : Closed data815 1462 14689 z815p436 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p437 : Closed data815 1462 14689 z815p437 := Closed.checked 9 0x4000000540728c0580010840004000000e003f8c0580010840004000000e003e8c0580010840004000000e003e4c0580010840004000000e003e0c0800010980e0002130160004256d8000844f9000109400040000031003dcc0800010980b0002113e400042300010000007e00f6301600042100010000003800f4 (by decide +kernel)
+theorem t815p440 : Closed data815 1462 14689 z815p440 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p442 : Closed data815 1462 14689 z815p442 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p444 : Closed data815 1462 14689 z815p444 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p446 : Closed data815 1462 14689 z815p446 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t815p448 : Closed data815 1462 14689 z815p448 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p450 : Closed data815 1462 14689 z815p450 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p452 : Closed data815 1462 14689 z815p452 := Closed.checked 1 0xc0800010980b0002113e40004230001 (by decide +kernel)
+theorem t815p454 : Closed data815 1462 14689 z815p454 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p456 : Closed data815 1462 14689 z815p456 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p458 : Closed data815 1462 14689 z815p458 := Closed.checked 1 0x302000042603800084c058001095b60002113e40004250001 (by decide +kernel)
+theorem t815p460 : Closed data815 1462 14689 z815p460 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+theorem t815p462 : Closed data815 1462 14689 z815p462 := Closed.checked 1 0x30160004210001 (by decide +kernel)
+#print axioms t815p462
+end M329

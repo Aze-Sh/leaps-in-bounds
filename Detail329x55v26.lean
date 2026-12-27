@@ -1,0 +1,38 @@
+import Context329x55
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t55p740 : Closed data55 2265 17887 z55p740 := Closed.checked 1 0x1065800085fa880010baae0002162b00004240001 (by decide +kernel)
+theorem t55p742 : Closed data55 2265 17887 z55p742 := Closed.checked 1 0x10ca800085fe180010badf0002162b00004240001 (by decide +kernel)
+theorem t55p744 : Closed data55 2265 17887 z55p744 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p746 : Closed data55 2265 17887 z55p746 := Closed.checked 1 0x17f80004210001 (by decide +kernel)
+theorem t55p748 : Closed data55 2265 17887 z55p748 := Closed.checked 1 0x209a00010c0c40002173a80004230001 (by decide +kernel)
+theorem t55p750 : Closed data55 2265 17887 z55p750 := Closed.checked 1 0x216d80010c19600021821800043031c0008606200010b2660002117f80004270001 (by decide +kernel)
+theorem t55p752 : Closed data55 2265 17887 z55p752 := Closed.checked 1 0x39d40002117dc0004220001 (by decide +kernel)
+theorem t55p754 : Closed data55 2265 17887 z55p754 := Closed.checked 1 0x62b00004210001 (by decide +kernel)
+theorem t55p756 : Closed data55 2265 17887 z55p756 := Closed.checked 1 0x4040004210001 (by decide +kernel)
+theorem t55p758 : Closed data55 2265 17887 z55p758 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p760 : Closed data55 2265 17887 z55p760 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p762 : Closed data55 2265 17887 z55p762 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p764 : Closed data55 2265 17887 z55p764 := Closed.checked 1 0x5f8000108bd20002110d00004230001 (by decide +kernel)
+theorem t55p766 : Closed data55 2265 17887 z55p766 := Closed.checked 1 0xbee0002117a40004220001 (by decide +kernel)
+theorem t55p768 : Closed data55 2265 17887 z55p768 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p770 : Closed data55 2265 17887 z55p770 := Closed.checked 1 0x17f8000422fec000845f9000108bf00002117d20004250001 (by decide +kernel)
+theorem t55p772 : Closed data55 2265 17887 z55p772 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p774 : Closed data55 2265 17887 z55p774 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p776 : Closed data55 2265 17887 z55p776 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p778 : Closed data55 2265 17887 z55p778 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p780 : Closed data55 2265 17887 z55p780 := Closed.checked 1 0x10d00004210001 (by decide +kernel)
+theorem t55p782 : Closed data55 2265 17887 z55p782 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p784 : Closed data55 2265 17887 z55p784 := Closed.checked 1 0x168e0004210001 (by decide +kernel)
+theorem t55p786 : Closed data55 2265 17887 z55p786 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p788 : Closed data55 2265 17887 z55p788 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p790 : Closed data55 2265 17887 z55p790 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p792 : Closed data55 2265 17887 z55p792 := Closed.checked 1 0x168e0004210001 (by decide +kernel)
+theorem t55p794 : Closed data55 2265 17887 z55p794 := Closed.checked 1 0x3ada00021759e00042e7500008594780010b28d0002162b00004260001 (by decide +kernel)
+theorem t55p796 : Closed data55 2265 17887 z55p796 := Closed.checked 1 0x3f510002117f80004220001 (by decide +kernel)
+theorem t55p798 : Closed data55 2265 17887 z55p798 := Closed.checked 1 0x17e40004210001 (by decide +kernel)
+theorem t55p800 : Closed data55 2265 17887 z55p800 := Closed.checked 1 0x1043000085fcc00010bf97000217ea2000425ac000084a60800108bfc0002115420004280001 (by decide +kernel)
+theorem t55p802 : Closed data55 2265 17887 z55p802 := Closed.checked 1 0x207a00010bf81000212fae000425304000845f9000108b470002115420004270001 (by decide +kernel)
+#print axioms t55p802
+end M329

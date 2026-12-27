@@ -1,0 +1,81 @@
+import Detail329x770v0
+import Detail329x770v1
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t770p1 : Closed data770 460 8034 z770p1 := Closed.split 398 t770p2 t770p3
+theorem t770p25 : Closed data770 460 8034 z770p25 := Closed.split 383 t770p26 t770p27
+theorem t770p23 : Closed data770 460 8034 z770p23 := Closed.split 139 t770p24 t770p25
+theorem t770p21 : Closed data770 460 8034 z770p21 := Closed.split 374 t770p22 t770p23
+theorem t770p33 : Closed data770 460 8034 z770p33 := Closed.split 376 t770p34 t770p35
+theorem t770p31 : Closed data770 460 8034 z770p31 := Closed.split 128 t770p32 t770p33
+theorem t770p29 : Closed data770 460 8034 z770p29 := Closed.split 367 t770p30 t770p31
+theorem t770p144 : Closed data770 460 8034 z770p144 := Closed.split 426 t770p145 t770p146
+theorem t770p142 : Closed data770 460 8034 z770p142 := Closed.split 383 t770p143 t770p144
+theorem t770p140 : Closed data770 460 8034 z770p140 := Closed.split 356 t770p141 t770p142
+theorem t770p138 : Closed data770 460 8034 z770p138 := Closed.split 349 t770p139 t770p140
+theorem t770p136 : Closed data770 460 8034 z770p136 := Closed.split 198 t770p137 t770p138
+theorem t770p134 : Closed data770 460 8034 z770p134 := Closed.split 376 t770p135 t770p136
+theorem t770p132 : Closed data770 460 8034 z770p132 := Closed.split 170 t770p133 t770p134
+theorem t770p130 : Closed data770 460 8034 z770p130 := Closed.split 449 t770p131 t770p132
+theorem t770p128 : Closed data770 460 8034 z770p128 := Closed.split 445 t770p129 t770p130
+theorem t770p126 : Closed data770 460 8034 z770p126 := Closed.split 458 t770p127 t770p128
+theorem t770p124 : Closed data770 460 8034 z770p124 := Closed.split 453 t770p125 t770p126
+theorem t770p122 : Closed data770 460 8034 z770p122 := Closed.split 429 t770p123 t770p124
+theorem t770p120 : Closed data770 460 8034 z770p120 := Closed.split 402 t770p121 t770p122
+theorem t770p118 : Closed data770 460 8034 z770p118 := Closed.split 406 t770p119 t770p120
+theorem t770p116 : Closed data770 460 8034 z770p116 := Closed.split 397 t770p117 t770p118
+theorem t770p114 : Closed data770 460 8034 z770p114 := Closed.split 459 t770p115 t770p116
+theorem t770p112 : Closed data770 460 8034 z770p112 := Closed.split 454 t770p113 t770p114
+theorem t770p110 : Closed data770 460 8034 z770p110 := Closed.split 355 t770p111 t770p112
+theorem t770p108 : Closed data770 460 8034 z770p108 := Closed.split 444 t770p109 t770p110
+theorem t770p106 : Closed data770 460 8034 z770p106 := Closed.split 433 t770p107 t770p108
+theorem t770p104 : Closed data770 460 8034 z770p104 := Closed.split 443 t770p105 t770p106
+theorem t770p102 : Closed data770 460 8034 z770p102 := Closed.split 435 t770p103 t770p104
+theorem t770p100 : Closed data770 460 8034 z770p100 := Closed.split 410 t770p101 t770p102
+theorem t770p98 : Closed data770 460 8034 z770p98 := Closed.split 408 t770p99 t770p100
+theorem t770p96 : Closed data770 460 8034 z770p96 := Closed.split 338 t770p97 t770p98
+theorem t770p94 : Closed data770 460 8034 z770p94 := Closed.split 79 t770p95 t770p96
+theorem t770p92 : Closed data770 460 8034 z770p92 := Closed.split 414 t770p93 t770p94
+theorem t770p90 : Closed data770 460 8034 z770p90 := Closed.split 413 t770p91 t770p92
+theorem t770p88 : Closed data770 460 8034 z770p88 := Closed.split 347 t770p89 t770p90
+theorem t770p86 : Closed data770 460 8034 z770p86 := Closed.split 175 t770p87 t770p88
+theorem t770p84 : Closed data770 460 8034 z770p84 := Closed.split 95 t770p85 t770p86
+theorem t770p82 : Closed data770 460 8034 z770p82 := Closed.split 80 t770p83 t770p84
+theorem t770p80 : Closed data770 460 8034 z770p80 := Closed.split 395 t770p81 t770p82
+theorem t770p78 : Closed data770 460 8034 z770p78 := Closed.split 418 t770p79 t770p80
+theorem t770p76 : Closed data770 460 8034 z770p76 := Closed.split 416 t770p77 t770p78
+theorem t770p74 : Closed data770 460 8034 z770p74 := Closed.split 452 t770p75 t770p76
+theorem t770p72 : Closed data770 460 8034 z770p72 := Closed.split 442 t770p73 t770p74
+theorem t770p70 : Closed data770 460 8034 z770p70 := Closed.split 70 t770p71 t770p72
+theorem t770p68 : Closed data770 460 8034 z770p68 := Closed.split 13 t770p69 t770p70
+theorem t770p66 : Closed data770 460 8034 z770p66 := Closed.split 421 t770p67 t770p68
+theorem t770p64 : Closed data770 460 8034 z770p64 := Closed.split 420 t770p65 t770p66
+theorem t770p62 : Closed data770 460 8034 z770p62 := Closed.split 457 t770p63 t770p64
+theorem t770p60 : Closed data770 460 8034 z770p60 := Closed.split 71 t770p61 t770p62
+theorem t770p58 : Closed data770 460 8034 z770p58 := Closed.split 14 t770p59 t770p60
+theorem t770p56 : Closed data770 460 8034 z770p56 := Closed.split 78 t770p57 t770p58
+theorem t770p54 : Closed data770 460 8034 z770p54 := Closed.split 72 t770p55 t770p56
+theorem t770p52 : Closed data770 460 8034 z770p52 := Closed.split 68 t770p53 t770p54
+theorem t770p50 : Closed data770 460 8034 z770p50 := Closed.split 6 t770p51 t770p52
+theorem t770p48 : Closed data770 460 8034 z770p48 := Closed.split 455 t770p49 t770p50
+theorem t770p46 : Closed data770 460 8034 z770p46 := Closed.split 75 t770p47 t770p48
+theorem t770p44 : Closed data770 460 8034 z770p44 := Closed.split 69 t770p45 t770p46
+theorem t770p42 : Closed data770 460 8034 z770p42 := Closed.split 451 t770p43 t770p44
+theorem t770p40 : Closed data770 460 8034 z770p40 := Closed.split 448 t770p41 t770p42
+theorem t770p38 : Closed data770 460 8034 z770p38 := Closed.split 74 t770p39 t770p40
+theorem t770p36 : Closed data770 460 8034 z770p36 := Closed.split 66 t770p37 t770p38
+theorem t770p28 : Closed data770 460 8034 z770p28 := Closed.split 404 t770p29 t770p36
+theorem t770p20 : Closed data770 460 8034 z770p20 := Closed.split 398 t770p21 t770p28
+theorem t770p18 : Closed data770 460 8034 z770p18 := Closed.split 299 t770p19 t770p20
+theorem t770p16 : Closed data770 460 8034 z770p16 := Closed.split 259 t770p17 t770p18
+theorem t770p14 : Closed data770 460 8034 z770p14 := Closed.split 237 t770p15 t770p16
+theorem t770p12 : Closed data770 460 8034 z770p12 := Closed.split 30 t770p13 t770p14
+theorem t770p10 : Closed data770 460 8034 z770p10 := Closed.split 288 t770p11 t770p12
+theorem t770p8 : Closed data770 460 8034 z770p8 := Closed.split 253 t770p9 t770p10
+theorem t770p6 : Closed data770 460 8034 z770p6 := Closed.split 219 t770p7 t770p8
+theorem t770p4 : Closed data770 460 8034 z770p4 := Closed.split 127 t770p5 t770p6
+theorem t770p0 : Closed data770 460 8034 z770p0 := Closed.split 415 t770p1 t770p4
+theorem complete770 : Finished data770 460 8034 := ⟨by decide +kernel, by decide +kernel, t770p0⟩
+#print axioms complete770
+end M329

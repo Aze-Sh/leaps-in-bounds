@@ -1,0 +1,35 @@
+import Context329x52
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t52p240 : Closed data52 1423 13739 z52p240 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p242 : Closed data52 1423 13739 z52p242 := Closed.checked 1 0x46320004210001 (by decide +kernel)
+theorem t52p244 : Closed data52 1423 13739 z52p244 := Closed.checked 1 0x47e80004210001 (by decide +kernel)
+theorem t52p246 : Closed data52 1423 13739 z52p246 := Closed.checked 1 0x30510002147ea000428fd00008518c800109c1d0002137e20004260001 (by decide +kernel)
+theorem t52p248 : Closed data52 1423 13739 z52p248 := Closed.checked 1 0x46320004210001 (by decide +kernel)
+theorem t52p250 : Closed data52 1423 13739 z52p250 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p252 : Closed data52 1423 13739 z52p252 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p254 : Closed data52 1423 13739 z52p254 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p256 : Closed data52 1423 13739 z52p256 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p258 : Closed data52 1423 13739 z52p258 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p260 : Closed data52 1423 13739 z52p260 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p262 : Closed data52 1423 13739 z52p262 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p263 : Closed data52 1423 13739 z52p263 := Closed.checked 9 0x8000000a82c8000004000000541570000020000002a0a400000100000015051f000008000000a828e80000400000054146c000020000002a0a3400001000000150516 (by decide +kernel)
+theorem t52p266 : Closed data52 1423 13739 z52p266 := Closed.checked 1 0x34ba00021696a0004220001 (by decide +kernel)
+theorem t52p268 : Closed data52 1423 13739 z52p268 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p270 : Closed data52 1423 13739 z52p270 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p272 : Closed data52 1423 13739 z52p272 := Closed.checked 1 0x1a5d00010b4b50002165940004230001 (by decide +kernel)
+theorem t52p274 : Closed data52 1423 13739 z52p274 := Closed.checked 1 0x60880004210001 (by decide +kernel)
+theorem t52p276 : Closed data52 1423 13739 z52p276 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p278 : Closed data52 1423 13739 z52p278 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p280 : Closed data52 1423 13739 z52p280 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p282 : Closed data52 1423 13739 z52p282 := Closed.checked 1 0x47e80004210001 (by decide +kernel)
+theorem t52p284 : Closed data52 1423 13739 z52p284 := Closed.checked 1 0xc1b800085822000109b8800021194e0004240001 (by decide +kernel)
+theorem t52p286 : Closed data52 1423 13739 z52p286 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p288 : Closed data52 1423 13739 z52p288 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p290 : Closed data52 1423 13739 z52p290 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p292 : Closed data52 1423 13739 z52p292 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p294 : Closed data52 1423 13739 z52p294 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t52p296 : Closed data52 1423 13739 z52p296 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t52p296
+end M329

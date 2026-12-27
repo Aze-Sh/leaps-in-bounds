@@ -1,0 +1,22 @@
+import Context329x578
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t578p2223 : Closed data578 556 9934 z578p2223 := Closed.checked 12 0x20000002a04240000100000015021119180004232280008440002000000b604205718000842000200000070041e0000100000015020d000008000000a8106000004000000540824000020000002a0410323000084645000108800040000016c081c000020000002a040c00001000000150203 (by decide +kernel)
+theorem t578p2226 : Closed data578 556 9934 z578p2226 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2228 : Closed data578 556 9934 z578p2228 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2230 : Closed data578 556 9934 z578p2230 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2232 : Closed data578 556 9934 z578p2232 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2234 : Closed data578 556 9934 z578p2234 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2236 : Closed data578 556 9934 z578p2236 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2237 : Closed data578 556 9934 z578p2237 := Closed.checked 12 0x4000000540848000020000002a042200001000000150210000008000000a8107800004000000540834000020000002a041800001000000150209000008000000a810400000400000054081c000020000002a040c00001000000150203 (by decide +kernel)
+theorem t578p2240 : Closed data578 556 9934 z578p2240 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2242 : Closed data578 556 9934 z578p2242 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2244 : Closed data578 556 9934 z578p2244 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2246 : Closed data578 556 9934 z578p2246 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2247 : Closed data578 556 9934 z578p2247 := Closed.checked 12 0x4000000540848000020000002a042200001000000150210000008000000a8107800004000000540834000020000002a041800001000000150209000008000000a810400000400000054081c000020000002a040c00001000000150203 (by decide +kernel)
+theorem t578p2250 : Closed data578 556 9934 z578p2250 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2252 : Closed data578 556 9934 z578p2252 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p2254 : Closed data578 556 9934 z578p2254 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t578p2254
+end M329

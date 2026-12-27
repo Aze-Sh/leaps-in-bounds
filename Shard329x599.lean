@@ -1,0 +1,10 @@
+import SC329
+import P329x53
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z599p0 : Query := first data599
+theorem t599p0 : Closed data599 56 0 z599p0 := Closed.checked 1 0xdc01b0035006800cc0190031006000bc00484016802c005400a40140027004c0094012002300440084010001f003c007400e00110802e0056006c00d00190030005c00b00150028004c00900110020003c007000d0018002c00500090010001c00300050008000c001000100000078230000 (by decide +kernel)
+theorem complete599 : Finished data599 56 0 := ⟨by decide +kernel, by decide +kernel, t599p0⟩
+#print axioms complete599
+end M329

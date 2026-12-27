@@ -1,0 +1,22 @@
+import Context329x793
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t793p2546 : Closed data793 1801 15549 z793p2546 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2548 : Closed data793 1801 15549 z793p2548 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2550 : Closed data793 1801 15549 z793p2550 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2551 : Closed data793 1801 15549 z793p2551 := Closed.checked 8 0x8000000a8324000004000000541914000020000002a0c6ede1000084f62000109e4700021180008000003f031a8000040000005418c8000020000002a0c5000001000000150626 (by decide +kernel)
+theorem t793p2554 : Closed data793 1801 15549 z793p2554 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2556 : Closed data793 1801 15549 z793p2556 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2558 : Closed data793 1801 15549 z793p2558 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2560 : Closed data793 1801 15549 z793p2560 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2562 : Closed data793 1801 15549 z793p2562 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2563 : Closed data793 1801 15549 z793p2563 := Closed.checked 8 0x3d960004210001000000380647000008000000a83199ecb00021080008000001c03183784000214968000427b2c00084f62000109e4a000213c8e00042753400084e0002000002140c5c0000100000015062705dc000421000100000038061f3d96000421000100000038061b (by decide +kernel)
+theorem t793p2566 : Closed data793 1801 15549 z793p2566 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t793p2568 : Closed data793 1801 15549 z793p2568 := Closed.checked 1 0x3784000214968000427b2c00084f62000109ec3000213c8e0004260001 (by decide +kernel)
+theorem t793p2570 : Closed data793 1801 15549 z793p2570 := Closed.checked 1 0x10d400021218c0004220001 (by decide +kernel)
+theorem t793p2572 : Closed data793 1801 15549 z793p2572 := Closed.checked 1 0x78740008486a0001090d200021218c0004240001 (by decide +kernel)
+theorem t793p2573 : Closed data793 1801 15549 z793p2573 := Closed.checked 8 0x8000000a8383000004000000541c08000020000002a0df2000010000001506eb000008000000a837491640002122ba0004218780008486a00010900004000002841b908b200010915d000210c3c00042300010000007e06de (by decide +kernel)
+theorem t793p2576 : Closed data793 1801 15549 z793p2576 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t793p2576
+end M329

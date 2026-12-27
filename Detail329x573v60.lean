@@ -1,0 +1,20 @@
+import Context329x573
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t573p2001 : Closed data573 1609 14245 z573p2001 := Closed.checked 9 0x8000000a8311800004000000540ebc000020000002a075a000010000001503ac000008000000a81d5000004000000540ea4000020000002a074c000010000001503a5 (by decide +kernel)
+theorem t573p2004 : Closed data573 1609 14245 z573p2004 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2006 : Closed data573 1609 14245 z573p2006 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2008 : Closed data573 1609 14245 z573p2008 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2010 : Closed data573 1609 14245 z573p2010 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2012 : Closed data573 1609 14245 z573p2012 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2013 : Closed data573 1609 14245 z573p2013 := Closed.checked 9 0x1000000150641000008000000a83200000040000005418b8de40001097c000021100008000002d8311800004000000541858000020000002a0c0cdddc000842000200000070075e0000100000015033d (by decide +kernel)
+theorem t573p2016 : Closed data573 1609 14245 z573p2016 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2018 : Closed data573 1609 14245 z573p2018 := Closed.checked 1 0x68560004210001 (by decide +kernel)
+theorem t573p2020 : Closed data573 1609 14245 z573p2020 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2021 : Closed data573 1609 14245 z573p2021 := Closed.checked 9 0x333300021642a00042b7300008514b800109000040000028417b599980010b21500021452e00042300010000007e05ea5b9800042100010000003805e9000008000000a82f4333300021642a000428a5c0008460002000000fc0bc400001000000150549000008000000a8276313000021625200042200010000005b016f (by decide +kernel)
+theorem t573p2024 : Closed data573 1609 14245 z573p2024 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2026 : Closed data573 1609 14245 z573p2026 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t573p2028 : Closed data573 1609 14245 z573p2028 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t573p2028
+end M329

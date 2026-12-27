@@ -1,0 +1,156 @@
+import Detail329x3094v0
+import Detail329x3094v1
+import Detail329x3094v2
+import Detail329x3094v3
+import Detail329x3094v4
+import Detail329x3094v5
+import Detail329x3094v6
+import Detail329x3094v7
+import Detail329x3094v8
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t3094p26 : Closed data3094 320 5457 z3094p26 := Closed.split 257 t3094p27 t3094p28
+theorem t3094p24 : Closed data3094 320 5457 z3094p24 := Closed.split 256 t3094p25 t3094p26
+theorem t3094p22 : Closed data3094 320 5457 z3094p22 := Closed.split 252 t3094p23 t3094p24
+theorem t3094p20 : Closed data3094 320 5457 z3094p20 := Closed.split 222 t3094p21 t3094p22
+theorem t3094p18 : Closed data3094 320 5457 z3094p18 := Closed.split 215 t3094p19 t3094p20
+theorem t3094p16 : Closed data3094 320 5457 z3094p16 := Closed.split 210 t3094p17 t3094p18
+theorem t3094p14 : Closed data3094 320 5457 z3094p14 := Closed.split 178 t3094p15 t3094p16
+theorem t3094p12 : Closed data3094 320 5457 z3094p12 := Closed.split 176 t3094p13 t3094p14
+theorem t3094p10 : Closed data3094 320 5457 z3094p10 := Closed.split 169 t3094p11 t3094p12
+theorem t3094p8 : Closed data3094 320 5457 z3094p8 := Closed.split 168 t3094p9 t3094p10
+theorem t3094p6 : Closed data3094 320 5457 z3094p6 := Closed.split 141 t3094p7 t3094p8
+theorem t3094p4 : Closed data3094 320 5457 z3094p4 := Closed.split 139 t3094p5 t3094p6
+theorem t3094p52 : Closed data3094 320 5457 z3094p52 := Closed.split 257 t3094p53 t3094p54
+theorem t3094p50 : Closed data3094 320 5457 z3094p50 := Closed.split 256 t3094p51 t3094p52
+theorem t3094p48 : Closed data3094 320 5457 z3094p48 := Closed.split 252 t3094p49 t3094p50
+theorem t3094p46 : Closed data3094 320 5457 z3094p46 := Closed.split 225 t3094p47 t3094p48
+theorem t3094p44 : Closed data3094 320 5457 z3094p44 := Closed.split 222 t3094p45 t3094p46
+theorem t3094p42 : Closed data3094 320 5457 z3094p42 := Closed.split 215 t3094p43 t3094p44
+theorem t3094p40 : Closed data3094 320 5457 z3094p40 := Closed.split 210 t3094p41 t3094p42
+theorem t3094p38 : Closed data3094 320 5457 z3094p38 := Closed.split 178 t3094p39 t3094p40
+theorem t3094p36 : Closed data3094 320 5457 z3094p36 := Closed.split 169 t3094p37 t3094p38
+theorem t3094p34 : Closed data3094 320 5457 z3094p34 := Closed.split 168 t3094p35 t3094p36
+theorem t3094p32 : Closed data3094 320 5457 z3094p32 := Closed.split 141 t3094p33 t3094p34
+theorem t3094p30 : Closed data3094 320 5457 z3094p30 := Closed.split 139 t3094p31 t3094p32
+theorem t3094p29 : Closed data3094 320 5457 z3094p29 := Closed.split 161 t3094p30 t3094p55
+theorem t3094p3 : Closed data3094 320 5457 z3094p3 := Closed.split 157 t3094p4 t3094p29
+theorem t3094p1 : Closed data3094 320 5457 z3094p1 := Closed.split 272 t3094p2 t3094p3
+theorem t3094p67 : Closed data3094 320 5457 z3094p67 := Closed.split 195 t3094p68 t3094p69
+theorem t3094p65 : Closed data3094 320 5457 z3094p65 := Closed.split 248 t3094p66 t3094p67
+theorem t3094p63 : Closed data3094 320 5457 z3094p63 := Closed.split 205 t3094p64 t3094p65
+theorem t3094p61 : Closed data3094 320 5457 z3094p61 := Closed.split 152 t3094p62 t3094p63
+theorem t3094p59 : Closed data3094 320 5457 z3094p59 := Closed.split 249 t3094p60 t3094p61
+theorem t3094p57 : Closed data3094 320 5457 z3094p57 := Closed.split 206 t3094p58 t3094p59
+theorem t3094p81 : Closed data3094 320 5457 z3094p81 := Closed.split 187 t3094p82 t3094p83
+theorem t3094p79 : Closed data3094 320 5457 z3094p79 := Closed.split 237 t3094p80 t3094p81
+theorem t3094p77 : Closed data3094 320 5457 z3094p77 := Closed.split 193 t3094p78 t3094p79
+theorem t3094p75 : Closed data3094 320 5457 z3094p75 := Closed.split 152 t3094p76 t3094p77
+theorem t3094p73 : Closed data3094 320 5457 z3094p73 := Closed.split 238 t3094p74 t3094p75
+theorem t3094p71 : Closed data3094 320 5457 z3094p71 := Closed.split 194 t3094p72 t3094p73
+theorem t3094p95 : Closed data3094 320 5457 z3094p95 := Closed.split 146 t3094p96 t3094p97
+theorem t3094p93 : Closed data3094 320 5457 z3094p93 := Closed.split 144 t3094p94 t3094p95
+theorem t3094p101 : Closed data3094 320 5457 z3094p101 := Closed.split 108 t3094p102 t3094p103
+theorem t3094p99 : Closed data3094 320 5457 z3094p99 := Closed.split 69 t3094p100 t3094p101
+theorem t3094p107 : Closed data3094 320 5457 z3094p107 := Closed.split 161 t3094p108 t3094p109
+theorem t3094p105 : Closed data3094 320 5457 z3094p105 := Closed.split 157 t3094p106 t3094p107
+theorem t3094p121 : Closed data3094 320 5457 z3094p121 := Closed.split 187 t3094p122 t3094p123
+theorem t3094p119 : Closed data3094 320 5457 z3094p119 := Closed.split 147 t3094p120 t3094p121
+theorem t3094p117 : Closed data3094 320 5457 z3094p117 := Closed.split 146 t3094p118 t3094p119
+theorem t3094p115 : Closed data3094 320 5457 z3094p115 := Closed.split 109 t3094p116 t3094p117
+theorem t3094p113 : Closed data3094 320 5457 z3094p113 := Closed.split 108 t3094p114 t3094p115
+theorem t3094p111 : Closed data3094 320 5457 z3094p111 := Closed.split 295 t3094p112 t3094p113
+theorem t3094p133 : Closed data3094 320 5457 z3094p133 := Closed.split 183 t3094p134 t3094p135
+theorem t3094p131 : Closed data3094 320 5457 z3094p131 := Closed.split 46 t3094p132 t3094p133
+theorem t3094p129 : Closed data3094 320 5457 z3094p129 := Closed.split 28 t3094p130 t3094p131
+theorem t3094p145 : Closed data3094 320 5457 z3094p145 := Closed.split 187 t3094p146 t3094p147
+theorem t3094p143 : Closed data3094 320 5457 z3094p143 := Closed.split 165 t3094p144 t3094p145
+theorem t3094p141 : Closed data3094 320 5457 z3094p141 := Closed.split 162 t3094p142 t3094p143
+theorem t3094p139 : Closed data3094 320 5457 z3094p139 := Closed.split 155 t3094p140 t3094p141
+theorem t3094p137 : Closed data3094 320 5457 z3094p137 := Closed.split 154 t3094p138 t3094p139
+theorem t3094p150 : Closed data3094 320 5457 z3094p150 := Closed.split 185 t3094p151 t3094p152
+theorem t3094p169 : Closed data3094 320 5457 z3094p169 := Closed.split 187 t3094p170 t3094p171
+theorem t3094p167 : Closed data3094 320 5457 z3094p167 := Closed.split 247 t3094p168 t3094p169
+theorem t3094p165 : Closed data3094 320 5457 z3094p165 := Closed.split 235 t3094p166 t3094p167
+theorem t3094p163 : Closed data3094 320 5457 z3094p163 := Closed.split 203 t3094p164 t3094p165
+theorem t3094p161 : Closed data3094 320 5457 z3094p161 := Closed.split 191 t3094p162 t3094p163
+theorem t3094p159 : Closed data3094 320 5457 z3094p159 := Closed.split 244 t3094p160 t3094p161
+theorem t3094p157 : Closed data3094 320 5457 z3094p157 := Closed.split 229 t3094p158 t3094p159
+theorem t3094p155 : Closed data3094 320 5457 z3094p155 := Closed.split 201 t3094p156 t3094p157
+theorem t3094p153 : Closed data3094 320 5457 z3094p153 := Closed.split 185 t3094p154 t3094p155
+theorem t3094p149 : Closed data3094 320 5457 z3094p149 := Closed.split 295 t3094p150 t3094p153
+theorem t3094p181 : Closed data3094 320 5457 z3094p181 := Closed.split 122 t3094p182 t3094p183
+theorem t3094p185 : Closed data3094 320 5457 z3094p185 := Closed.split 87 t3094p186 t3094p187
+theorem t3094p280 : Closed data3094 320 5457 z3094p280 := Closed.split 64 t3094p281 t3094p282
+theorem t3094p278 : Closed data3094 320 5457 z3094p278 := Closed.split 56 t3094p279 t3094p280
+theorem t3094p276 : Closed data3094 320 5457 z3094p276 := Closed.split 163 t3094p277 t3094p278
+theorem t3094p274 : Closed data3094 320 5457 z3094p274 := Closed.split 158 t3094p275 t3094p276
+theorem t3094p272 : Closed data3094 320 5457 z3094p272 := Closed.split 239 t3094p273 t3094p274
+theorem t3094p270 : Closed data3094 320 5457 z3094p270 := Closed.split 225 t3094p271 t3094p272
+theorem t3094p268 : Closed data3094 320 5457 z3094p268 := Closed.split 197 t3094p269 t3094p270
+theorem t3094p266 : Closed data3094 320 5457 z3094p266 := Closed.split 176 t3094p267 t3094p268
+theorem t3094p264 : Closed data3094 320 5457 z3094p264 := Closed.split 243 t3094p265 t3094p266
+theorem t3094p262 : Closed data3094 320 5457 z3094p262 := Closed.split 231 t3094p263 t3094p264
+theorem t3094p260 : Closed data3094 320 5457 z3094p260 := Closed.split 200 t3094p261 t3094p262
+theorem t3094p258 : Closed data3094 320 5457 z3094p258 := Closed.split 189 t3094p259 t3094p260
+theorem t3094p256 : Closed data3094 320 5457 z3094p256 := Closed.split 226 t3094p257 t3094p258
+theorem t3094p254 : Closed data3094 320 5457 z3094p254 := Closed.split 183 t3094p255 t3094p256
+theorem t3094p252 : Closed data3094 320 5457 z3094p252 := Closed.split 247 t3094p253 t3094p254
+theorem t3094p250 : Closed data3094 320 5457 z3094p250 := Closed.split 235 t3094p251 t3094p252
+theorem t3094p248 : Closed data3094 320 5457 z3094p248 := Closed.split 203 t3094p249 t3094p250
+theorem t3094p246 : Closed data3094 320 5457 z3094p246 := Closed.split 191 t3094p247 t3094p248
+theorem t3094p244 : Closed data3094 320 5457 z3094p244 := Closed.split 248 t3094p245 t3094p246
+theorem t3094p242 : Closed data3094 320 5457 z3094p242 := Closed.split 237 t3094p243 t3094p244
+theorem t3094p240 : Closed data3094 320 5457 z3094p240 := Closed.split 205 t3094p241 t3094p242
+theorem t3094p238 : Closed data3094 320 5457 z3094p238 := Closed.split 193 t3094p239 t3094p240
+theorem t3094p236 : Closed data3094 320 5457 z3094p236 := Closed.split 101 t3094p237 t3094p238
+theorem t3094p234 : Closed data3094 320 5457 z3094p234 := Closed.split 147 t3094p235 t3094p236
+theorem t3094p232 : Closed data3094 320 5457 z3094p232 := Closed.split 109 t3094p233 t3094p234
+theorem t3094p230 : Closed data3094 320 5457 z3094p230 := Closed.split 317 t3094p231 t3094p232
+theorem t3094p228 : Closed data3094 320 5457 z3094p228 := Closed.split 290 t3094p229 t3094p230
+theorem t3094p226 : Closed data3094 320 5457 z3094p226 := Closed.split 220 t3094p227 t3094p228
+theorem t3094p224 : Closed data3094 320 5457 z3094p224 := Closed.split 217 t3094p225 t3094p226
+theorem t3094p222 : Closed data3094 320 5457 z3094p222 := Closed.split 177 t3094p223 t3094p224
+theorem t3094p220 : Closed data3094 320 5457 z3094p220 := Closed.split 173 t3094p221 t3094p222
+theorem t3094p218 : Closed data3094 320 5457 z3094p218 := Closed.split 151 t3094p219 t3094p220
+theorem t3094p216 : Closed data3094 320 5457 z3094p216 := Closed.split 103 t3094p217 t3094p218
+theorem t3094p214 : Closed data3094 320 5457 z3094p214 := Closed.split 319 t3094p215 t3094p216
+theorem t3094p212 : Closed data3094 320 5457 z3094p212 := Closed.split 294 t3094p213 t3094p214
+theorem t3094p210 : Closed data3094 320 5457 z3094p210 := Closed.split 219 t3094p211 t3094p212
+theorem t3094p208 : Closed data3094 320 5457 z3094p208 := Closed.split 182 t3094p209 t3094p210
+theorem t3094p206 : Closed data3094 320 5457 z3094p206 := Closed.split 316 t3094p207 t3094p208
+theorem t3094p204 : Closed data3094 320 5457 z3094p204 := Closed.split 291 t3094p205 t3094p206
+theorem t3094p202 : Closed data3094 320 5457 z3094p202 := Closed.split 148 t3094p203 t3094p204
+theorem t3094p200 : Closed data3094 320 5457 z3094p200 := Closed.split 251 t3094p201 t3094p202
+theorem t3094p198 : Closed data3094 320 5457 z3094p198 := Closed.split 208 t3094p199 t3094p200
+theorem t3094p196 : Closed data3094 320 5457 z3094p196 := Closed.split 100 t3094p197 t3094p198
+theorem t3094p194 : Closed data3094 320 5457 z3094p194 := Closed.split 104 t3094p195 t3094p196
+theorem t3094p192 : Closed data3094 320 5457 z3094p192 := Closed.split 250 t3094p193 t3094p194
+theorem t3094p190 : Closed data3094 320 5457 z3094p190 := Closed.split 207 t3094p191 t3094p192
+theorem t3094p188 : Closed data3094 320 5457 z3094p188 := Closed.split 295 t3094p189 t3094p190
+theorem t3094p184 : Closed data3094 320 5457 z3094p184 := Closed.split 153 t3094p185 t3094p188
+theorem t3094p180 : Closed data3094 320 5457 z3094p180 := Closed.split 149 t3094p181 t3094p184
+theorem t3094p178 : Closed data3094 320 5457 z3094p178 := Closed.split 164 t3094p179 t3094p180
+theorem t3094p176 : Closed data3094 320 5457 z3094p176 := Closed.split 160 t3094p177 t3094p178
+theorem t3094p174 : Closed data3094 320 5457 z3094p174 := Closed.split 159 t3094p175 t3094p176
+theorem t3094p172 : Closed data3094 320 5457 z3094p172 := Closed.split 156 t3094p173 t3094p174
+theorem t3094p148 : Closed data3094 320 5457 z3094p148 := Closed.split 152 t3094p149 t3094p172
+theorem t3094p136 : Closed data3094 320 5457 z3094p136 := Closed.split 318 t3094p137 t3094p148
+theorem t3094p128 : Closed data3094 320 5457 z3094p128 := Closed.split 150 t3094p129 t3094p136
+theorem t3094p126 : Closed data3094 320 5457 z3094p126 := Closed.split 161 t3094p127 t3094p128
+theorem t3094p124 : Closed data3094 320 5457 z3094p124 := Closed.split 157 t3094p125 t3094p126
+theorem t3094p110 : Closed data3094 320 5457 z3094p110 := Closed.split 288 t3094p111 t3094p124
+theorem t3094p104 : Closed data3094 320 5457 z3094p104 := Closed.split 272 t3094p105 t3094p110
+theorem t3094p98 : Closed data3094 320 5457 z3094p98 := Closed.split 313 t3094p99 t3094p104
+theorem t3094p92 : Closed data3094 320 5457 z3094p92 := Closed.split 287 t3094p93 t3094p98
+theorem t3094p90 : Closed data3094 320 5457 z3094p90 := Closed.split 249 t3094p91 t3094p92
+theorem t3094p88 : Closed data3094 320 5457 z3094p88 := Closed.split 238 t3094p89 t3094p90
+theorem t3094p86 : Closed data3094 320 5457 z3094p86 := Closed.split 206 t3094p87 t3094p88
+theorem t3094p84 : Closed data3094 320 5457 z3094p84 := Closed.split 194 t3094p85 t3094p86
+theorem t3094p70 : Closed data3094 320 5457 z3094p70 := Closed.split 136 t3094p71 t3094p84
+theorem t3094p56 : Closed data3094 320 5457 z3094p56 := Closed.split 90 t3094p57 t3094p70
+theorem t3094p0 : Closed data3094 320 5457 z3094p0 := Closed.split 68 t3094p1 t3094p56
+theorem complete3094 : Finished data3094 320 5457 := ⟨by decide +kernel, by decide +kernel, t3094p0⟩
+#print axioms complete3094
+end M329

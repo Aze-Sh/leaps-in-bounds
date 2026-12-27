@@ -1,0 +1,75 @@
+import SC329
+import P329x646
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z862p0 : Query := first data862
+def z862p1 : Query := takeCol data862 242 5156 z862p0 173
+def z862p2 : Query := takeCol data862 242 5156 z862p1 227
+def z862p3 : Query := skipCol z862p1 227
+def z862p4 : Query := skipCol z862p0 173
+def z862p5 : Query := takeCol data862 242 5156 z862p4 214
+def z862p6 : Query := skipCol z862p4 214
+def z862p7 : Query := takeCol data862 242 5156 z862p6 10
+def z862p8 : Query := skipCol z862p6 10
+def z862p9 : Query := takeCol data862 242 5156 z862p8 7
+def z862p10 : Query := skipCol z862p8 7
+def z862p11 : Query := takeCol data862 242 5156 z862p10 132
+def z862p12 : Query := skipCol z862p10 132
+def z862p13 : Query := takeCol data862 242 5156 z862p12 229
+def z862p14 : Query := skipCol z862p12 229
+def z862p15 : Query := takeCol data862 242 5156 z862p14 37
+def z862p16 : Query := skipCol z862p14 37
+def z862p17 : Query := takeCol data862 242 5156 z862p16 231
+def z862p18 : Query := skipCol z862p16 231
+def z862p19 : Query := takeCol data862 242 5156 z862p18 40
+def z862p20 : Query := skipCol z862p18 40
+def z862p21 : Query := takeCol data862 242 5156 z862p20 239
+def z862p22 : Query := skipCol z862p20 239
+def z862p23 : Query := takeCol data862 242 5156 z862p22 3
+def z862p24 : Query := skipCol z862p22 3
+def z862p25 : Query := takeCol data862 242 5156 z862p24 9
+def z862p26 : Query := skipCol z862p24 9
+def z862p27 : Query := takeCol data862 242 5156 z862p26 224
+def z862p28 : Query := skipCol z862p26 224
+def z862p29 : Query := takeCol data862 242 5156 z862p28 226
+def z862p30 : Query := skipCol z862p28 226
+def z862p31 : Query := takeCol data862 242 5156 z862p30 228
+def z862p32 : Query := skipCol z862p30 228
+def z862p33 : Query := takeCol data862 242 5156 z862p32 51
+def z862p34 : Query := skipCol z862p32 51
+def z862p35 : Query := takeCol data862 242 5156 z862p34 227
+def z862p36 : Query := skipCol z862p34 227
+def z862p37 : Query := takeCol data862 242 5156 z862p36 44
+def z862p38 : Query := skipCol z862p36 44
+def z862p39 : Query := takeCol data862 242 5156 z862p38 79
+def z862p40 : Query := skipCol z862p38 79
+def z862p41 : Query := takeCol data862 242 5156 z862p40 86
+def z862p42 : Query := skipCol z862p40 86
+def z862p43 : Query := takeCol data862 242 5156 z862p42 147
+def z862p44 : Query := skipCol z862p42 147
+def z862p45 : Query := takeCol data862 242 5156 z862p44 5
+def z862p46 : Query := skipCol z862p44 5
+def z862p47 : Query := takeCol data862 242 5156 z862p46 223
+def z862p48 : Query := skipCol z862p46 223
+def z862p49 : Query := takeCol data862 242 5156 z862p48 230
+def z862p50 : Query := skipCol z862p48 230
+def z862p51 : Query := takeCol data862 242 5156 z862p50 50
+def z862p52 : Query := skipCol z862p50 50
+def z862p53 : Query := takeCol data862 242 5156 z862p52 130
+def z862p54 : Query := skipCol z862p52 130
+def z862p55 : Query := takeCol data862 242 5156 z862p54 194
+def z862p56 : Query := skipCol z862p54 194
+def z862p57 : Query := takeCol data862 242 5156 z862p56 225
+def z862p58 : Query := skipCol z862p56 225
+def z862p59 : Query := takeCol data862 242 5156 z862p58 131
+def z862p60 : Query := skipCol z862p58 131
+def z862p61 : Query := takeCol data862 242 5156 z862p60 129
+def z862p62 : Query := skipCol z862p60 129
+def z862p63 : Query := takeCol data862 242 5156 z862p62 8
+def z862p64 : Query := skipCol z862p62 8
+def z862p65 : Query := takeCol data862 242 5156 z862p64 192
+def z862p66 : Query := skipCol z862p64 192
+def z862p67 : Query := takeCol data862 242 5156 z862p66 6
+def z862p68 : Query := skipCol z862p66 6
+end M329

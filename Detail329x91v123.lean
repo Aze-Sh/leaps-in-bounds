@@ -1,0 +1,35 @@
+import Context329x91
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t91p4798 : Closed data91 1338 13341 z91p4798 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4800 : Closed data91 1338 13341 z91p4800 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4802 : Closed data91 1338 13341 z91p4802 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4804 : Closed data91 1338 13341 z91p4804 := Closed.checked 1 0x5ea40004210001 (by decide +kernel)
+theorem t91p4806 : Closed data91 1338 13341 z91p4806 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4808 : Closed data91 1338 13341 z91p4808 := Closed.checked 1 0x67de0004210001 (by decide +kernel)
+theorem t91p4810 : Closed data91 1338 13341 z91p4810 := Closed.checked 1 0x67de0004210001 (by decide +kernel)
+theorem t91p4812 : Closed data91 1338 13341 z91p4812 := Closed.checked 1 0x67de0004210001 (by decide +kernel)
+theorem t91p4814 : Closed data91 1338 13341 z91p4814 := Closed.checked 1 0x67de0004210001 (by decide +kernel)
+theorem t91p4816 : Closed data91 1338 13341 z91p4816 := Closed.checked 1 0x67de0004210001 (by decide +kernel)
+theorem t91p4818 : Closed data91 1338 13341 z91p4818 := Closed.checked 1 0x67de0004210001 (by decide +kernel)
+theorem t91p4820 : Closed data91 1338 13341 z91p4820 := Closed.checked 1 0x67de0004210001 (by decide +kernel)
+theorem t91p4821 : Closed data91 1338 13341 z91p4821 := Closed.checked 9 0x40000005408cd9f780010840004000000e008c59f780010aa7400021100008000002d811833ef00021080008000001c011733ef00021080008000001c011633ef0002154e800042200010000005b022a67de000421000100000038022967de0004210001000000380228 (by decide +kernel)
+theorem t91p4824 : Closed data91 1338 13341 z91p4824 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4826 : Closed data91 1338 13341 z91p4826 := Closed.checked 1 0x625e0004210001 (by decide +kernel)
+theorem t91p4828 : Closed data91 1338 13341 z91p4828 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4830 : Closed data91 1338 13341 z91p4830 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4832 : Closed data91 1338 13341 z91p4832 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4834 : Closed data91 1338 13341 z91p4834 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4836 : Closed data91 1338 13341 z91p4836 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4838 : Closed data91 1338 13341 z91p4838 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4840 : Closed data91 1338 13341 z91p4840 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4842 : Closed data91 1338 13341 z91p4842 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4844 : Closed data91 1338 13341 z91p4844 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4846 : Closed data91 1338 13341 z91p4846 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4848 : Closed data91 1338 13341 z91p4848 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4850 : Closed data91 1338 13341 z91p4850 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4852 : Closed data91 1338 13341 z91p4852 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p4854 : Closed data91 1338 13341 z91p4854 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t91p4854
+end M329

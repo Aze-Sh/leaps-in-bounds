@@ -1,0 +1,37 @@
+import Context329x1776
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1776p51 : Closed data1776 1237 13583 z1776p51 := Closed.checked 5 0x4d109a0133c23f846e08da11a82348462087a03a8069000c084000000000000010000001504d3000008000000a82408000004f803a800000000020000002a09a60000100000015048166c6000421000100000038046f000001070074 (by decide +kernel)
+theorem t1776p53 : Closed data1776 1237 13583 z1776p53 := Closed.checked 4 0x47f08dc11b4234846608c010f409d0139025003bc06b000c0840000000000000100000015048168f000042d0c400085a1780010af59000215eb000042bd40000856f680010adec000215bc4000429000100000150013b000001da0075 (by decide +kernel)
+theorem t1776p55 : Closed data1776 1237 13583 z1776p55 := Closed.checked 1 0x54c0a101400272044c089010d0216042007980c000e40030210000 (by decide +kernel)
+theorem t1776p57 : Closed data1776 1237 13583 z1776p57 := Closed.checked 5 0x90011bc2338461027404e409c00f001ae0024210000000001d1900021270800042200010000005b0482000000a0012a00000000004000000541208000020000002a08e20000100000015013b000000e40075 (by decide +kernel)
+theorem t1776p59 : Closed data1776 1237 13583 z1776p59 := Closed.checked 6 0x2678465027404a007700d500e601c8025000908400000000074640008431c80010846800021031a0004240001000000a1013c2344000424684000848ce800109180000211eae0004250001000000c40075605c00042100010000003800740000024204d3000001d19000210c7c0004218f40008426f80010900004000002841345a4100010b43100021685e00042d0b400085a1380010b425000213000080000073803ab45200021684c00042200010000005b004c00000288013b (by decide +kernel)
+theorem t1776p61 : Closed data1776 1237 13583 z1776p61 := Closed.checked 1 0x23d02b205200a381450224042407a80c200e40028210000 (by decide +kernel)
+theorem t1776p63 : Closed data1776 1237 13583 z1776p63 := Closed.checked 1 0x4ce0282045c089010c018c02f405d007700e40028210000 (by decide +kernel)
+theorem t1776p65 : Closed data1776 1237 13583 z1776p65 := Closed.checked 1 0x98812fc25f041e0586097012a0250047a0024210000 (by decide +kernel)
+theorem t1776p67 : Closed data1776 1237 13583 z1776p67 := Closed.checked 3 0x4d1099e1200237846b08c603ac0698008084000000000000010000001504d30000005a0074 (by decide +kernel)
+theorem t1776p69 : Closed data1776 1237 13583 z1776p69 := Closed.checked 1 0x26304220842108020f023d02b6001c210000 (by decide +kernel)
+theorem t1776p71 : Closed data1776 1237 13583 z1776p71 := Closed.checked 1 0x9a2120009c812600b80014210000 (by decide +kernel)
+theorem t1776p76 : Closed data1776 1237 13583 z1776p76 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p78 : Closed data1776 1237 13583 z1776p78 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p80 : Closed data1776 1237 13583 z1776p80 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p82 : Closed data1776 1237 13583 z1776p82 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p84 : Closed data1776 1237 13583 z1776p84 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p86 : Closed data1776 1237 13583 z1776p86 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p88 : Closed data1776 1237 13583 z1776p88 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p90 : Closed data1776 1237 13583 z1776p90 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p92 : Closed data1776 1237 13583 z1776p92 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p94 : Closed data1776 1237 13583 z1776p94 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p96 : Closed data1776 1237 13583 z1776p96 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p98 : Closed data1776 1237 13583 z1776p98 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p100 : Closed data1776 1237 13583 z1776p100 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p102 : Closed data1776 1237 13583 z1776p102 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p104 : Closed data1776 1237 13583 z1776p104 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p106 : Closed data1776 1237 13583 z1776p106 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p108 : Closed data1776 1237 13583 z1776p108 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p110 : Closed data1776 1237 13583 z1776p110 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p112 : Closed data1776 1237 13583 z1776p112 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1776p114 : Closed data1776 1237 13583 z1776p114 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t1776p114
+end M329

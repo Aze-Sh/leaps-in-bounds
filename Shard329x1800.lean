@@ -1,0 +1,201 @@
+import Detail329x1800v0
+import Detail329x1800v1
+import Detail329x1800v2
+import Detail329x1800v3
+import Detail329x1800v4
+import Detail329x1800v5
+import Detail329x1800v6
+import Detail329x1800v7
+import Detail329x1800v8
+import Detail329x1800v9
+import Detail329x1800v10
+import Detail329x1800v11
+import Detail329x1800v12
+import Detail329x1800v13
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1800p20 : Closed data1800 423 5903 z1800p20 := Closed.split 54 t1800p21 t1800p22
+theorem t1800p18 : Closed data1800 423 5903 z1800p18 := Closed.split 52 t1800p19 t1800p20
+theorem t1800p16 : Closed data1800 423 5903 z1800p16 := Closed.split 39 t1800p17 t1800p18
+theorem t1800p14 : Closed data1800 423 5903 z1800p14 := Closed.split 35 t1800p15 t1800p16
+theorem t1800p12 : Closed data1800 423 5903 z1800p12 := Closed.split 32 t1800p13 t1800p14
+theorem t1800p10 : Closed data1800 423 5903 z1800p10 := Closed.split 5 t1800p11 t1800p12
+theorem t1800p8 : Closed data1800 423 5903 z1800p8 := Closed.split 151 t1800p9 t1800p10
+theorem t1800p34 : Closed data1800 423 5903 z1800p34 := Closed.split 54 t1800p35 t1800p36
+theorem t1800p32 : Closed data1800 423 5903 z1800p32 := Closed.split 52 t1800p33 t1800p34
+theorem t1800p30 : Closed data1800 423 5903 z1800p30 := Closed.split 39 t1800p31 t1800p32
+theorem t1800p28 : Closed data1800 423 5903 z1800p28 := Closed.split 35 t1800p29 t1800p30
+theorem t1800p26 : Closed data1800 423 5903 z1800p26 := Closed.split 32 t1800p27 t1800p28
+theorem t1800p24 : Closed data1800 423 5903 z1800p24 := Closed.split 5 t1800p25 t1800p26
+theorem t1800p42 : Closed data1800 423 5903 z1800p42 := Closed.split 35 t1800p43 t1800p44
+theorem t1800p40 : Closed data1800 423 5903 z1800p40 := Closed.split 32 t1800p41 t1800p42
+theorem t1800p38 : Closed data1800 423 5903 z1800p38 := Closed.split 5 t1800p39 t1800p40
+theorem t1800p50 : Closed data1800 423 5903 z1800p50 := Closed.split 35 t1800p51 t1800p52
+theorem t1800p48 : Closed data1800 423 5903 z1800p48 := Closed.split 32 t1800p49 t1800p50
+theorem t1800p46 : Closed data1800 423 5903 z1800p46 := Closed.split 5 t1800p47 t1800p48
+theorem t1800p54 : Closed data1800 423 5903 z1800p54 := Closed.split 5 t1800p55 t1800p56
+theorem t1800p58 : Closed data1800 423 5903 z1800p58 := Closed.split 5 t1800p59 t1800p60
+theorem t1800p62 : Closed data1800 423 5903 z1800p62 := Closed.split 5 t1800p63 t1800p64
+theorem t1800p66 : Closed data1800 423 5903 z1800p66 := Closed.split 5 t1800p67 t1800p68
+theorem t1800p70 : Closed data1800 423 5903 z1800p70 := Closed.split 5 t1800p71 t1800p72
+theorem t1800p74 : Closed data1800 423 5903 z1800p74 := Closed.split 5 t1800p75 t1800p76
+theorem t1800p78 : Closed data1800 423 5903 z1800p78 := Closed.split 5 t1800p79 t1800p80
+theorem t1800p82 : Closed data1800 423 5903 z1800p82 := Closed.split 5 t1800p83 t1800p84
+theorem t1800p86 : Closed data1800 423 5903 z1800p86 := Closed.split 5 t1800p87 t1800p88
+theorem t1800p89 : Closed data1800 423 5903 z1800p89 := Closed.split 291 t1800p90 t1800p91
+theorem t1800p85 : Closed data1800 423 5903 z1800p85 := Closed.split 174 t1800p86 t1800p89
+theorem t1800p81 : Closed data1800 423 5903 z1800p81 := Closed.split 173 t1800p82 t1800p85
+theorem t1800p77 : Closed data1800 423 5903 z1800p77 := Closed.split 171 t1800p78 t1800p81
+theorem t1800p73 : Closed data1800 423 5903 z1800p73 := Closed.split 168 t1800p74 t1800p77
+theorem t1800p69 : Closed data1800 423 5903 z1800p69 := Closed.split 167 t1800p70 t1800p73
+theorem t1800p65 : Closed data1800 423 5903 z1800p65 := Closed.split 165 t1800p66 t1800p69
+theorem t1800p61 : Closed data1800 423 5903 z1800p61 := Closed.split 164 t1800p62 t1800p65
+theorem t1800p57 : Closed data1800 423 5903 z1800p57 := Closed.split 163 t1800p58 t1800p61
+theorem t1800p53 : Closed data1800 423 5903 z1800p53 := Closed.split 31 t1800p54 t1800p57
+theorem t1800p45 : Closed data1800 423 5903 z1800p45 := Closed.split 172 t1800p46 t1800p53
+theorem t1800p37 : Closed data1800 423 5903 z1800p37 := Closed.split 139 t1800p38 t1800p45
+theorem t1800p23 : Closed data1800 423 5903 z1800p23 := Closed.split 170 t1800p24 t1800p37
+theorem t1800p7 : Closed data1800 423 5903 z1800p7 := Closed.split 169 t1800p8 t1800p23
+theorem t1800p5 : Closed data1800 423 5903 z1800p5 := Closed.split 63 t1800p6 t1800p7
+theorem t1800p3 : Closed data1800 423 5903 z1800p3 := Closed.split 175 t1800p4 t1800p5
+theorem t1800p106 : Closed data1800 423 5903 z1800p106 := Closed.split 54 t1800p107 t1800p108
+theorem t1800p104 : Closed data1800 423 5903 z1800p104 := Closed.split 52 t1800p105 t1800p106
+theorem t1800p102 : Closed data1800 423 5903 z1800p102 := Closed.split 39 t1800p103 t1800p104
+theorem t1800p100 : Closed data1800 423 5903 z1800p100 := Closed.split 35 t1800p101 t1800p102
+theorem t1800p98 : Closed data1800 423 5903 z1800p98 := Closed.split 32 t1800p99 t1800p100
+theorem t1800p96 : Closed data1800 423 5903 z1800p96 := Closed.split 5 t1800p97 t1800p98
+theorem t1800p120 : Closed data1800 423 5903 z1800p120 := Closed.split 54 t1800p121 t1800p122
+theorem t1800p118 : Closed data1800 423 5903 z1800p118 := Closed.split 52 t1800p119 t1800p120
+theorem t1800p116 : Closed data1800 423 5903 z1800p116 := Closed.split 39 t1800p117 t1800p118
+theorem t1800p114 : Closed data1800 423 5903 z1800p114 := Closed.split 35 t1800p115 t1800p116
+theorem t1800p112 : Closed data1800 423 5903 z1800p112 := Closed.split 32 t1800p113 t1800p114
+theorem t1800p110 : Closed data1800 423 5903 z1800p110 := Closed.split 5 t1800p111 t1800p112
+theorem t1800p126 : Closed data1800 423 5903 z1800p126 := Closed.split 32 t1800p127 t1800p128
+theorem t1800p124 : Closed data1800 423 5903 z1800p124 := Closed.split 5 t1800p125 t1800p126
+theorem t1800p130 : Closed data1800 423 5903 z1800p130 := Closed.split 5 t1800p131 t1800p132
+theorem t1800p134 : Closed data1800 423 5903 z1800p134 := Closed.split 5 t1800p135 t1800p136
+theorem t1800p138 : Closed data1800 423 5903 z1800p138 := Closed.split 5 t1800p139 t1800p140
+theorem t1800p142 : Closed data1800 423 5903 z1800p142 := Closed.split 5 t1800p143 t1800p144
+theorem t1800p146 : Closed data1800 423 5903 z1800p146 := Closed.split 5 t1800p147 t1800p148
+theorem t1800p150 : Closed data1800 423 5903 z1800p150 := Closed.split 5 t1800p151 t1800p152
+theorem t1800p154 : Closed data1800 423 5903 z1800p154 := Closed.split 5 t1800p155 t1800p156
+theorem t1800p158 : Closed data1800 423 5903 z1800p158 := Closed.split 5 t1800p159 t1800p160
+theorem t1800p162 : Closed data1800 423 5903 z1800p162 := Closed.split 5 t1800p163 t1800p164
+theorem t1800p166 : Closed data1800 423 5903 z1800p166 := Closed.split 5 t1800p167 t1800p168
+theorem t1800p165 : Closed data1800 423 5903 z1800p165 := Closed.split 19 t1800p166 t1800p169
+theorem t1800p161 : Closed data1800 423 5903 z1800p161 := Closed.split 16 t1800p162 t1800p165
+theorem t1800p157 : Closed data1800 423 5903 z1800p157 := Closed.split 15 t1800p158 t1800p161
+theorem t1800p153 : Closed data1800 423 5903 z1800p153 := Closed.split 14 t1800p154 t1800p157
+theorem t1800p149 : Closed data1800 423 5903 z1800p149 := Closed.split 13 t1800p150 t1800p153
+theorem t1800p145 : Closed data1800 423 5903 z1800p145 := Closed.split 12 t1800p146 t1800p149
+theorem t1800p141 : Closed data1800 423 5903 z1800p141 := Closed.split 10 t1800p142 t1800p145
+theorem t1800p137 : Closed data1800 423 5903 z1800p137 := Closed.split 9 t1800p138 t1800p141
+theorem t1800p133 : Closed data1800 423 5903 z1800p133 := Closed.split 8 t1800p134 t1800p137
+theorem t1800p129 : Closed data1800 423 5903 z1800p129 := Closed.split 3 t1800p130 t1800p133
+theorem t1800p123 : Closed data1800 423 5903 z1800p123 := Closed.split 7 t1800p124 t1800p129
+theorem t1800p109 : Closed data1800 423 5903 z1800p109 := Closed.split 18 t1800p110 t1800p123
+theorem t1800p95 : Closed data1800 423 5903 z1800p95 := Closed.split 17 t1800p96 t1800p109
+theorem t1800p93 : Closed data1800 423 5903 z1800p93 := Closed.split 63 t1800p94 t1800p95
+theorem t1800p195 : Closed data1800 423 5903 z1800p195 := Closed.split 18 t1800p196 t1800p197
+theorem t1800p193 : Closed data1800 423 5903 z1800p193 := Closed.split 16 t1800p194 t1800p195
+theorem t1800p191 : Closed data1800 423 5903 z1800p191 := Closed.split 15 t1800p192 t1800p193
+theorem t1800p189 : Closed data1800 423 5903 z1800p189 := Closed.split 14 t1800p190 t1800p191
+theorem t1800p187 : Closed data1800 423 5903 z1800p187 := Closed.split 13 t1800p188 t1800p189
+theorem t1800p185 : Closed data1800 423 5903 z1800p185 := Closed.split 12 t1800p186 t1800p187
+theorem t1800p183 : Closed data1800 423 5903 z1800p183 := Closed.split 10 t1800p184 t1800p185
+theorem t1800p181 : Closed data1800 423 5903 z1800p181 := Closed.split 9 t1800p182 t1800p183
+theorem t1800p179 : Closed data1800 423 5903 z1800p179 := Closed.split 8 t1800p180 t1800p181
+theorem t1800p177 : Closed data1800 423 5903 z1800p177 := Closed.split 3 t1800p178 t1800p179
+theorem t1800p175 : Closed data1800 423 5903 z1800p175 := Closed.split 17 t1800p176 t1800p177
+theorem t1800p173 : Closed data1800 423 5903 z1800p173 := Closed.split 7 t1800p174 t1800p175
+theorem t1800p171 : Closed data1800 423 5903 z1800p171 := Closed.split 215 t1800p172 t1800p173
+theorem t1800p254 : Closed data1800 423 5903 z1800p254 := Closed.split 374 t1800p255 t1800p256
+theorem t1800p252 : Closed data1800 423 5903 z1800p252 := Closed.split 372 t1800p253 t1800p254
+theorem t1800p250 : Closed data1800 423 5903 z1800p250 := Closed.split 18 t1800p251 t1800p252
+theorem t1800p248 : Closed data1800 423 5903 z1800p248 := Closed.split 17 t1800p249 t1800p250
+theorem t1800p247 : Closed data1800 423 5903 z1800p247 := Closed.split 169 t1800p248 t1800p257
+theorem t1800p263 : Closed data1800 423 5903 z1800p263 := Closed.split 170 t1800p264 t1800p265
+theorem t1800p360 : Closed data1800 423 5903 z1800p360 := Closed.split 172 t1800p361 t1800p362
+theorem t1800p358 : Closed data1800 423 5903 z1800p358 := Closed.split 11 t1800p359 t1800p360
+theorem t1800p356 : Closed data1800 423 5903 z1800p356 := Closed.split 163 t1800p357 t1800p358
+theorem t1800p354 : Closed data1800 423 5903 z1800p354 := Closed.split 129 t1800p355 t1800p356
+theorem t1800p352 : Closed data1800 423 5903 z1800p352 := Closed.split 167 t1800p353 t1800p354
+theorem t1800p350 : Closed data1800 423 5903 z1800p350 := Closed.split 164 t1800p351 t1800p352
+theorem t1800p348 : Closed data1800 423 5903 z1800p348 := Closed.split 212 t1800p349 t1800p350
+theorem t1800p346 : Closed data1800 423 5903 z1800p346 := Closed.split 209 t1800p347 t1800p348
+theorem t1800p344 : Closed data1800 423 5903 z1800p344 := Closed.split 165 t1800p345 t1800p346
+theorem t1800p342 : Closed data1800 423 5903 z1800p342 := Closed.split 161 t1800p343 t1800p344
+theorem t1800p340 : Closed data1800 423 5903 z1800p340 := Closed.split 291 t1800p341 t1800p342
+theorem t1800p338 : Closed data1800 423 5903 z1800p338 := Closed.split 174 t1800p339 t1800p340
+theorem t1800p336 : Closed data1800 423 5903 z1800p336 := Closed.split 173 t1800p337 t1800p338
+theorem t1800p334 : Closed data1800 423 5903 z1800p334 := Closed.split 171 t1800p335 t1800p336
+theorem t1800p332 : Closed data1800 423 5903 z1800p332 := Closed.split 142 t1800p333 t1800p334
+theorem t1800p330 : Closed data1800 423 5903 z1800p330 := Closed.split 137 t1800p331 t1800p332
+theorem t1800p328 : Closed data1800 423 5903 z1800p328 := Closed.split 14 t1800p329 t1800p330
+theorem t1800p326 : Closed data1800 423 5903 z1800p326 := Closed.split 156 t1800p327 t1800p328
+theorem t1800p324 : Closed data1800 423 5903 z1800p324 := Closed.split 9 t1800p325 t1800p326
+theorem t1800p322 : Closed data1800 423 5903 z1800p322 := Closed.split 134 t1800p323 t1800p324
+theorem t1800p320 : Closed data1800 423 5903 z1800p320 := Closed.split 8 t1800p321 t1800p322
+theorem t1800p318 : Closed data1800 423 5903 z1800p318 := Closed.split 12 t1800p319 t1800p320
+theorem t1800p316 : Closed data1800 423 5903 z1800p316 := Closed.split 10 t1800p317 t1800p318
+theorem t1800p314 : Closed data1800 423 5903 z1800p314 := Closed.split 152 t1800p315 t1800p316
+theorem t1800p312 : Closed data1800 423 5903 z1800p312 := Closed.split 160 t1800p313 t1800p314
+theorem t1800p310 : Closed data1800 423 5903 z1800p310 := Closed.split 15 t1800p311 t1800p312
+theorem t1800p308 : Closed data1800 423 5903 z1800p308 := Closed.split 19 t1800p309 t1800p310
+theorem t1800p306 : Closed data1800 423 5903 z1800p306 := Closed.split 30 t1800p307 t1800p308
+theorem t1800p304 : Closed data1800 423 5903 z1800p304 := Closed.split 25 t1800p305 t1800p306
+theorem t1800p302 : Closed data1800 423 5903 z1800p302 := Closed.split 136 t1800p303 t1800p304
+theorem t1800p300 : Closed data1800 423 5903 z1800p300 := Closed.split 31 t1800p301 t1800p302
+theorem t1800p298 : Closed data1800 423 5903 z1800p298 := Closed.split 16 t1800p299 t1800p300
+theorem t1800p296 : Closed data1800 423 5903 z1800p296 := Closed.split 3 t1800p297 t1800p298
+theorem t1800p294 : Closed data1800 423 5903 z1800p294 := Closed.split 168 t1800p295 t1800p296
+theorem t1800p292 : Closed data1800 423 5903 z1800p292 := Closed.split 158 t1800p293 t1800p294
+theorem t1800p290 : Closed data1800 423 5903 z1800p290 := Closed.split 133 t1800p291 t1800p292
+theorem t1800p288 : Closed data1800 423 5903 z1800p288 := Closed.split 13 t1800p289 t1800p290
+theorem t1800p286 : Closed data1800 423 5903 z1800p286 := Closed.split 157 t1800p287 t1800p288
+theorem t1800p284 : Closed data1800 423 5903 z1800p284 := Closed.split 139 t1800p285 t1800p286
+theorem t1800p282 : Closed data1800 423 5903 z1800p282 := Closed.split 132 t1800p283 t1800p284
+theorem t1800p280 : Closed data1800 423 5903 z1800p280 := Closed.split 287 t1800p281 t1800p282
+theorem t1800p278 : Closed data1800 423 5903 z1800p278 := Closed.split 421 t1800p279 t1800p280
+theorem t1800p276 : Closed data1800 423 5903 z1800p276 := Closed.split 7 t1800p277 t1800p278
+theorem t1800p274 : Closed data1800 423 5903 z1800p274 := Closed.split 288 t1800p275 t1800p276
+theorem t1800p272 : Closed data1800 423 5903 z1800p272 := Closed.split 169 t1800p273 t1800p274
+theorem t1800p270 : Closed data1800 423 5903 z1800p270 := Closed.split 218 t1800p271 t1800p272
+theorem t1800p268 : Closed data1800 423 5903 z1800p268 := Closed.split 170 t1800p269 t1800p270
+theorem t1800p266 : Closed data1800 423 5903 z1800p266 := Closed.split 17 t1800p267 t1800p268
+theorem t1800p262 : Closed data1800 423 5903 z1800p262 := Closed.split 18 t1800p263 t1800p266
+theorem t1800p260 : Closed data1800 423 5903 z1800p260 := Closed.split 289 t1800p261 t1800p262
+theorem t1800p258 : Closed data1800 423 5903 z1800p258 := Closed.split 2 t1800p259 t1800p260
+theorem t1800p246 : Closed data1800 423 5903 z1800p246 := Closed.split 151 t1800p247 t1800p258
+theorem t1800p244 : Closed data1800 423 5903 z1800p244 := Closed.split 0 t1800p245 t1800p246
+theorem t1800p242 : Closed data1800 423 5903 z1800p242 := Closed.split 26 t1800p243 t1800p244
+theorem t1800p240 : Closed data1800 423 5903 z1800p240 := Closed.split 147 t1800p241 t1800p242
+theorem t1800p238 : Closed data1800 423 5903 z1800p238 := Closed.split 338 t1800p239 t1800p240
+theorem t1800p236 : Closed data1800 423 5903 z1800p236 := Closed.split 407 t1800p237 t1800p238
+theorem t1800p234 : Closed data1800 423 5903 z1800p234 := Closed.split 72 t1800p235 t1800p236
+theorem t1800p232 : Closed data1800 423 5903 z1800p232 := Closed.split 394 t1800p233 t1800p234
+theorem t1800p230 : Closed data1800 423 5903 z1800p230 := Closed.split 366 t1800p231 t1800p232
+theorem t1800p228 : Closed data1800 423 5903 z1800p228 := Closed.split 352 t1800p229 t1800p230
+theorem t1800p226 : Closed data1800 423 5903 z1800p226 := Closed.split 303 t1800p227 t1800p228
+theorem t1800p224 : Closed data1800 423 5903 z1800p224 := Closed.split 241 t1800p225 t1800p226
+theorem t1800p222 : Closed data1800 423 5903 z1800p222 := Closed.split 325 t1800p223 t1800p224
+theorem t1800p220 : Closed data1800 423 5903 z1800p220 := Closed.split 285 t1800p221 t1800p222
+theorem t1800p218 : Closed data1800 423 5903 z1800p218 := Closed.split 410 t1800p219 t1800p220
+theorem t1800p216 : Closed data1800 423 5903 z1800p216 := Closed.split 376 t1800p217 t1800p218
+theorem t1800p214 : Closed data1800 423 5903 z1800p214 := Closed.split 404 t1800p215 t1800p216
+theorem t1800p212 : Closed data1800 423 5903 z1800p212 := Closed.split 388 t1800p213 t1800p214
+theorem t1800p210 : Closed data1800 423 5903 z1800p210 := Closed.split 234 t1800p211 t1800p212
+theorem t1800p208 : Closed data1800 423 5903 z1800p208 := Closed.split 127 t1800p209 t1800p210
+theorem t1800p206 : Closed data1800 423 5903 z1800p206 := Closed.split 409 t1800p207 t1800p208
+theorem t1800p204 : Closed data1800 423 5903 z1800p204 := Closed.split 400 t1800p205 t1800p206
+theorem t1800p202 : Closed data1800 423 5903 z1800p202 := Closed.split 162 t1800p203 t1800p204
+theorem t1800p200 : Closed data1800 423 5903 z1800p200 := Closed.split 138 t1800p201 t1800p202
+theorem t1800p198 : Closed data1800 423 5903 z1800p198 := Closed.split 215 t1800p199 t1800p200
+theorem t1800p170 : Closed data1800 423 5903 z1800p170 := Closed.split 63 t1800p171 t1800p198
+theorem t1800p92 : Closed data1800 423 5903 z1800p92 := Closed.split 175 t1800p93 t1800p170
+theorem t1800p2 : Closed data1800 423 5903 z1800p2 := Closed.split 20 t1800p3 t1800p92
+theorem t1800p0 : Closed data1800 423 5903 z1800p0 := Closed.split 411 t1800p1 t1800p2
+theorem complete1800 : Finished data1800 423 5903 := ⟨by decide +kernel, by decide +kernel, t1800p0⟩
+#print axioms complete1800
+end M329

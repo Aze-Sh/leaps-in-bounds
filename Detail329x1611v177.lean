@@ -1,0 +1,28 @@
+import Context329x1611
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1611p5510 : Closed data1611 4111 23151 z1611p5510 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1611p5512 : Closed data1611 4111 23151 z1611p5512 := Closed.checked 1 0x27b60004210001 (by decide +kernel)
+theorem t1611p5514 : Closed data1611 4111 23151 z1611p5514 := Closed.checked 1 0x27b60004210001 (by decide +kernel)
+theorem t1611p5516 : Closed data1611 4111 23151 z1611p5516 := Closed.checked 1 0x11c84000849ed8001093da0002127560004240001 (by decide +kernel)
+theorem t1611p5518 : Closed data1611 4111 23151 z1611p5518 := Closed.checked 1 0x57920002121060004220001 (by decide +kernel)
+theorem t1611p5520 : Closed data1611 4111 23151 z1611p5520 := Closed.checked 1 0x579d0002127b40004220001 (by decide +kernel)
+theorem t1611p5522 : Closed data1611 4111 23151 z1611p5522 := Closed.checked 1 0x21180004210001 (by decide +kernel)
+theorem t1611p5524 : Closed data1611 4111 23151 z1611p5524 := Closed.checked 1 0x136580008484600010908300021209a0004240001 (by decide +kernel)
+theorem t1611p5526 : Closed data1611 4111 23151 z1611p5526 := Closed.checked 1 0x21180004210001 (by decide +kernel)
+theorem t1611p5528 : Closed data1611 4111 23151 z1611p5528 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1611p5530 : Closed data1611 4111 23151 z1611p5530 := Closed.checked 1 0x31646252c46d78087ea0fd0c57083687d302e9365979dce5d993a1e2ce2d00100c5fd62bec47988d1e080fd21f7579f2f0c3bc81d12649908e8bf648222fd32ae0022162dec4e588e3101212442448480fa821063b984060f94210c413459c108c21260044430001 (by decide +kernel)
+theorem t1611p5532 : Closed data1611 4111 23151 z1611p5532 := Closed.checked 1 0x17880002127b60004220001 (by decide +kernel)
+theorem t1611p5534 : Closed data1611 4111 23151 z1611p5534 := Closed.checked 1 0xbc40001093e30002127b60004230001 (by decide +kernel)
+theorem t1611p5536 : Closed data1611 4111 23151 z1611p5536 := Closed.checked 1 0x108c0002112be0004220001 (by decide +kernel)
+theorem t1611p5538 : Closed data1611 4111 23151 z1611p5538 := Closed.checked 1 0x8460001090840002112be0004230001 (by decide +kernel)
+theorem t1611p5540 : Closed data1611 4111 23151 z1611p5540 := Closed.checked 1 0xa488001093e30002127b60004230001 (by decide +kernel)
+theorem t1611p5542 : Closed data1611 4111 23151 z1611p5542 := Closed.checked 1 0x5e3800084bc400010954a0002127b60004240001 (by decide +kernel)
+theorem t1611p5544 : Closed data1611 4111 23151 z1611p5544 := Closed.checked 1 0x9f08001093db0002127b40004230001 (by decide +kernel)
+theorem t1611p5546 : Closed data1611 4111 23151 z1611p5546 := Closed.checked 1 0x1788000212860000424f98000849ed80010925d000210f640004260001 (by decide +kernel)
+theorem t1611p5548 : Closed data1611 4111 23151 z1611p5548 := Closed.checked 1 0x5e9400084bc40001094910002127b6000425e3800084aa50001093e3000211dcc0004280001 (by decide +kernel)
+theorem t1611p5550 : Closed data1611 4111 23151 z1611p5550 := Closed.checked 1 0x5e2000084a180001093e60002127ca000424f8c000849ed80010925d000210f640004280001 (by decide +kernel)
+theorem t1611p5552 : Closed data1611 4111 23151 z1611p5552 := Closed.checked 1 0x17a500021292200042424400084846000108ee60002112be0004260001 (by decide +kernel)
+#print axioms t1611p5552
+end M329

@@ -1,0 +1,22 @@
+import Context329x693
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t693p544 : Closed data693 1854 15188 z693p544 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p546 : Closed data693 1854 15188 z693p546 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p547 : Closed data693 1854 15188 z693p547 := Closed.checked 8 0x400000054144c000020000002a0a2200001000000150510000008000000a8287800004000000541438000020000002a0a1a0000100000015050c (by decide +kernel)
+theorem t693p549 : Closed data693 1854 15188 z693p549 := Closed.checked 6 0x1000000150510000008000000a8286000004000000541318000020000002a098a00001000000150318 (by decide +kernel)
+theorem t693p551 : Closed data693 1854 15188 z693p551 := Closed.checked 6 0x1000000150510000008000000a8286000004000000541318000020000002a098a00001000000150318 (by decide +kernel)
+theorem t693p552 : Closed data693 1854 15188 z693p552 := Closed.checked 6 0x39b072b0d401444287850e0a1a1430285850a0a12141c27d04f909dc131026183d307960e881ae035306a20d1c1a28316060c097c12e82520494092011e020901f2008c21000000000000004000000541a88000020000002a06bc0000013e060c00000000008000000a8184000004000000540c18000020000002a04c20000100000015025f00000129069b (by decide +kernel)
+theorem t693p554 : Closed data693 1854 15188 z693p554 := Closed.checked 1 0x1c58388870d0d041a00249048309041204240047d08f411d022e845708a610d0216042b084c109420883fe07fa0f341e283c406f00d48197832b064c0c9418e031b02200090210000 (by decide +kernel)
+theorem t693p558 : Closed data693 1854 15188 z693p558 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p560 : Closed data693 1854 15188 z693p560 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p562 : Closed data693 1854 15188 z693p562 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p564 : Closed data693 1854 15188 z693p564 := Closed.checked 1 0x34ba0004210001 (by decide +kernel)
+theorem t693p566 : Closed data693 1854 15188 z693p566 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p568 : Closed data693 1854 15188 z693p568 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p570 : Closed data693 1854 15188 z693p570 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p572 : Closed data693 1854 15188 z693p572 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t693p574 : Closed data693 1854 15188 z693p574 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t693p574
+end M329

@@ -1,0 +1,19 @@
+import Context329x91
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t91p1284 : Closed data91 1338 13341 z91p1284 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1286 : Closed data91 1338 13341 z91p1286 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1287 : Closed data91 1338 13341 z91p1287 := Closed.checked 9 0x8000000a829a0000040000005414c8000020000002a0796000010000001503bf000008000000a81d5000004000000540e98000020000002a074a00001000000150396 (by decide +kernel)
+theorem t91p1290 : Closed data91 1338 13341 z91p1290 := Closed.checked 1 0x50960004210001 (by decide +kernel)
+theorem t91p1292 : Closed data91 1338 13341 z91p1292 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1294 : Closed data91 1338 13341 z91p1294 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1296 : Closed data91 1338 13341 z91p1296 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1297 : Closed data91 1338 13341 z91p1297 := Closed.checked 9 0x151f00010a9ee0002153d2000429b700008536180010986e000210ffe00042700010000010a0519681200042cc5c000858f700010b1e900021354c0004227a800084c0002000001ce08f4000010000001503265096000421000100000038024550960004210001000000380228000008000000a8103b3170002165e80004237680008460002000000fc03d800001000000150171 (by decide +kernel)
+theorem t91p1300 : Closed data91 1338 13341 z91p1300 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1302 : Closed data91 1338 13341 z91p1302 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1304 : Closed data91 1338 13341 z91p1304 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t91p1305 : Closed data91 1338 13341 z91p1305 := Closed.checked 9 0x8000000a829a8000040000005414d0000020000002a0a6600001000000150532000008000000a82988000040000005414c0000020000002a053c0000100000015026c (by decide +kernel)
+theorem t91p1308 : Closed data91 1338 13341 z91p1308 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t91p1308
+end M329

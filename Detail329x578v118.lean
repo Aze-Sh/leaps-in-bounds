@@ -1,0 +1,19 @@
+import Context329x578
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t578p4506 : Closed data578 556 9934 z578p4506 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4508 : Closed data578 556 9934 z578p4508 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4510 : Closed data578 556 9934 z578p4510 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4511 : Closed data578 556 9934 z578p4511 := Closed.checked 12 0x4000000540860000020000002a03c4000010000001501e1000008000000a80f000000400000054077c000020000002a03bc000010000001501dd000008000000a80ee00000400000054076c000020000002a03b4000010000001501d9 (by decide +kernel)
+theorem t578p4514 : Closed data578 556 9934 z578p4514 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4516 : Closed data578 556 9934 z578p4516 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4518 : Closed data578 556 9934 z578p4518 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4519 : Closed data578 556 9934 z578p4519 := Closed.checked 12 0x4000000540878000020000002a03c4000010000001501e1000008000000a80f000000400000054077c000020000002a03bc000010000001501dd000008000000a80ee00000400000054076c000020000002a03b4000010000001501d9 (by decide +kernel)
+theorem t578p4522 : Closed data578 556 9934 z578p4522 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4524 : Closed data578 556 9934 z578p4524 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4525 : Closed data578 556 9934 z578p4525 := Closed.checked 12 0x400000054072c000020000002a0394000010000001501c9000008000000a80e400000400000054071c000020000002a038c000010000001501c5000008000000a80e200000400000054070c000020000002a0384000010000001501bf (by decide +kernel)
+theorem t578p4528 : Closed data578 556 9934 z578p4528 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t578p4530 : Closed data578 556 9934 z578p4530 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t578p4530
+end M329

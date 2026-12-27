@@ -1,0 +1,26 @@
+import Context329x565
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t565p1855 : Closed data565 4156 22860 z565p1855 := Closed.checked 1 0x2be957ceaf915f12bc8d779aea35d065414a81950129fe4b0c94f34c8003c210001 (by decide +kernel)
+theorem t565p1857 : Closed data565 4156 22860 z565p1857 := Closed.checked 1 0x150d00008654100010ca810002195000004329fc000864b080010c94f0002134c80004280001 (by decide +kernel)
+theorem t565p1859 : Closed data565 4156 22860 z565p1859 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1861 : Closed data565 4156 22860 z565p1861 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1863 : Closed data565 4156 22860 z565p1863 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1865 : Closed data565 4156 22860 z565p1865 := Closed.checked 1 0x4bee000218b480004347800008685880010a20b00021925c00043107c000848c4000108295000211b6400042a0001 (by decide +kernel)
+theorem t565p1867 : Closed data565 4156 22860 z565p1867 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1869 : Closed data565 4156 22860 z565p1869 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1871 : Closed data565 4156 22860 z565p1871 := Closed.checked 1 0x97dc0004210001 (by decide +kernel)
+theorem t565p1873 : Closed data565 4156 22860 z565p1873 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1875 : Closed data565 4156 22860 z565p1875 := Closed.checked 1 0xa3c00004342c40008620f80010a20b0002143440004250001 (by decide +kernel)
+theorem t565p1877 : Closed data565 4156 22860 z565p1877 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1879 : Closed data565 4156 22860 z565p1879 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t565p1881 : Closed data565 4156 22860 z565p1881 := Closed.checked 1 0x97dc000431690000848c4000108db200021052a0004250001 (by decide +kernel)
+theorem t565p1883 : Closed data565 4156 22860 z565p1883 := Closed.checked 1 0x254100010ca810002195000004329fc000864b080010c94f0002134c80004270001 (by decide +kernel)
+theorem t565p1885 : Closed data565 4156 22860 z565p1885 := Closed.checked 1 0x254100010ca810002195000004329fc000864b080010c94f0002134c80004270001 (by decide +kernel)
+theorem t565p1887 : Closed data565 4156 22860 z565p1887 := Closed.checked 1 0x26dfcd909b1536166ac4a82950125864ad494f34c86984d2e19d9929c003c337066c94d8d9b1336126aaca8194ff25824aca2d834c66978d2d98d045da0040220001 (by decide +kernel)
+theorem t565p1889 : Closed data565 4156 22860 z565p1889 := Closed.checked 1 0x254100010ca810002195000004329fc000864b080010c94f0002134c80004270001 (by decide +kernel)
+theorem t565p1891 : Closed data565 4156 22860 z565p1891 := Closed.checked 1 0x4d92000219b200004335600008654100010ca810002195000004329fc000864b080010c94f0002134c800042a0001 (by decide +kernel)
+theorem t565p1893 : Closed data565 4156 22860 z565p1893 := Closed.checked 1 0x57ce9b132a064b0cff49fe329fe51622d8aea350ce6a35434001a19b82000432a080008654000010c9600002192b400043253c00084d32000109a630002134b8000420ba800086497000109188000211b6400042e0001 (by decide +kernel)
+#print axioms t565p1893
+end M329

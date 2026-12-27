@@ -1,0 +1,71 @@
+import SC329
+import P329x1000
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z2540p0 : Query := first data2540
+def z2540p1 : Query := takeCol data2540 224 4262 z2540p0 113
+def z2540p2 : Query := skipCol z2540p0 113
+def z2540p3 : Query := takeCol data2540 224 4262 z2540p2 136
+def z2540p4 : Query := skipCol z2540p2 136
+def z2540p5 : Query := takeCol data2540 224 4262 z2540p4 210
+def z2540p6 : Query := skipCol z2540p4 210
+def z2540p7 : Query := takeCol data2540 224 4262 z2540p6 223
+def z2540p8 : Query := skipCol z2540p6 223
+def z2540p9 : Query := takeCol data2540 224 4262 z2540p8 27
+def z2540p10 : Query := skipCol z2540p8 27
+def z2540p11 : Query := takeCol data2540 224 4262 z2540p10 96
+def z2540p12 : Query := skipCol z2540p10 96
+def z2540p13 : Query := takeCol data2540 224 4262 z2540p12 82
+def z2540p14 : Query := skipCol z2540p12 82
+def z2540p15 : Query := takeCol data2540 224 4262 z2540p14 64
+def z2540p16 : Query := skipCol z2540p14 64
+def z2540p17 : Query := takeCol data2540 224 4262 z2540p16 65
+def z2540p18 : Query := skipCol z2540p16 65
+def z2540p19 : Query := takeCol data2540 224 4262 z2540p18 111
+def z2540p20 : Query := skipCol z2540p18 111
+def z2540p21 : Query := takeCol data2540 224 4262 z2540p20 107
+def z2540p22 : Query := skipCol z2540p20 107
+def z2540p23 : Query := takeCol data2540 224 4262 z2540p22 110
+def z2540p24 : Query := skipCol z2540p22 110
+def z2540p25 : Query := takeCol data2540 224 4262 z2540p24 105
+def z2540p26 : Query := skipCol z2540p24 105
+def z2540p27 : Query := takeCol data2540 224 4262 z2540p26 72
+def z2540p28 : Query := skipCol z2540p26 72
+def z2540p29 : Query := takeCol data2540 224 4262 z2540p28 85
+def z2540p30 : Query := skipCol z2540p28 85
+def z2540p31 : Query := takeCol data2540 224 4262 z2540p30 112
+def z2540p32 : Query := skipCol z2540p30 112
+def z2540p33 : Query := takeCol data2540 224 4262 z2540p32 102
+def z2540p34 : Query := skipCol z2540p32 102
+def z2540p35 : Query := takeCol data2540 224 4262 z2540p34 108
+def z2540p36 : Query := skipCol z2540p34 108
+def z2540p37 : Query := takeCol data2540 224 4262 z2540p36 94
+def z2540p38 : Query := skipCol z2540p36 94
+def z2540p39 : Query := takeCol data2540 224 4262 z2540p38 90
+def z2540p40 : Query := skipCol z2540p38 90
+def z2540p41 : Query := takeCol data2540 224 4262 z2540p40 106
+def z2540p42 : Query := skipCol z2540p40 106
+def z2540p43 : Query := takeCol data2540 224 4262 z2540p42 109
+def z2540p44 : Query := skipCol z2540p42 109
+def z2540p45 : Query := takeCol data2540 224 4262 z2540p44 81
+def z2540p46 : Query := skipCol z2540p44 81
+def z2540p47 : Query := takeCol data2540 224 4262 z2540p46 63
+def z2540p48 : Query := skipCol z2540p46 63
+def z2540p49 : Query := takeCol data2540 224 4262 z2540p48 83
+def z2540p50 : Query := skipCol z2540p48 83
+def z2540p51 : Query := takeCol data2540 224 4262 z2540p50 103
+def z2540p52 : Query := skipCol z2540p50 103
+def z2540p53 : Query := takeCol data2540 224 4262 z2540p52 97
+def z2540p54 : Query := skipCol z2540p52 97
+def z2540p55 : Query := takeCol data2540 224 4262 z2540p54 100
+def z2540p56 : Query := skipCol z2540p54 100
+def z2540p57 : Query := takeCol data2540 224 4262 z2540p56 84
+def z2540p58 : Query := skipCol z2540p56 84
+def z2540p59 : Query := takeCol data2540 224 4262 z2540p58 92
+def z2540p60 : Query := skipCol z2540p58 92
+def z2540p61 : Query := takeCol data2540 224 4262 z2540p60 93
+def z2540p62 : Query := skipCol z2540p60 93
+def z2540p63 : Query := takeCol data2540 224 4262 z2540p62 62
+def z2540p64 : Query := skipCol z2540p62 62
+end M329

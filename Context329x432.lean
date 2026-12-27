@@ -1,0 +1,77 @@
+import SC329
+import P329x524
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z432p0 : Query := first data432
+def z432p1 : Query := takeCol data432 253 5730 z432p0 149
+def z432p2 : Query := takeCol data432 253 5730 z432p1 54
+def z432p3 : Query := skipCol z432p1 54
+def z432p4 : Query := takeCol data432 253 5730 z432p3 252
+def z432p5 : Query := takeCol data432 253 5730 z432p4 3
+def z432p6 : Query := skipCol z432p4 3
+def z432p7 : Query := takeCol data432 253 5730 z432p6 10
+def z432p8 : Query := skipCol z432p6 10
+def z432p9 : Query := takeCol data432 253 5730 z432p8 24
+def z432p10 : Query := skipCol z432p8 24
+def z432p11 : Query := takeCol data432 253 5730 z432p10 26
+def z432p12 : Query := skipCol z432p10 26
+def z432p13 : Query := takeCol data432 253 5730 z432p12 28
+def z432p14 : Query := skipCol z432p12 28
+def z432p15 : Query := takeCol data432 253 5730 z432p14 29
+def z432p16 : Query := skipCol z432p14 29
+def z432p17 : Query := takeCol data432 253 5730 z432p16 30
+def z432p18 : Query := skipCol z432p16 30
+def z432p19 : Query := skipCol z432p3 252
+def z432p20 : Query := skipCol z432p0 149
+def z432p21 : Query := takeCol data432 253 5730 z432p20 54
+def z432p22 : Query := skipCol z432p20 54
+def z432p23 : Query := takeCol data432 253 5730 z432p22 123
+def z432p24 : Query := skipCol z432p22 123
+def z432p25 : Query := takeCol data432 253 5730 z432p24 109
+def z432p26 : Query := skipCol z432p24 109
+def z432p27 : Query := takeCol data432 253 5730 z432p26 252
+def z432p28 : Query := skipCol z432p26 252
+def z432p29 : Query := takeCol data432 253 5730 z432p28 251
+def z432p30 : Query := skipCol z432p28 251
+def z432p31 : Query := takeCol data432 253 5730 z432p30 216
+def z432p32 : Query := skipCol z432p30 216
+def z432p33 : Query := takeCol data432 253 5730 z432p32 14
+def z432p34 : Query := skipCol z432p32 14
+def z432p35 : Query := takeCol data432 253 5730 z432p34 214
+def z432p36 : Query := skipCol z432p34 214
+def z432p37 : Query := takeCol data432 253 5730 z432p36 213
+def z432p38 : Query := skipCol z432p36 213
+def z432p39 : Query := takeCol data432 253 5730 z432p38 131
+def z432p40 : Query := skipCol z432p38 131
+def z432p41 : Query := takeCol data432 253 5730 z432p40 215
+def z432p42 : Query := skipCol z432p40 215
+def z432p43 : Query := takeCol data432 253 5730 z432p42 218
+def z432p44 : Query := skipCol z432p42 218
+def z432p45 : Query := takeCol data432 253 5730 z432p44 217
+def z432p46 : Query := skipCol z432p44 217
+def z432p47 : Query := takeCol data432 253 5730 z432p46 210
+def z432p48 : Query := skipCol z432p46 210
+def z432p49 : Query := takeCol data432 253 5730 z432p48 127
+def z432p50 : Query := skipCol z432p48 127
+def z432p51 : Query := takeCol data432 253 5730 z432p50 15
+def z432p52 : Query := skipCol z432p50 15
+def z432p53 : Query := takeCol data432 253 5730 z432p52 248
+def z432p54 : Query := skipCol z432p52 248
+def z432p55 : Query := takeCol data432 253 5730 z432p54 13
+def z432p56 : Query := skipCol z432p54 13
+def z432p57 : Query := takeCol data432 253 5730 z432p56 150
+def z432p58 : Query := skipCol z432p56 150
+def z432p59 : Query := takeCol data432 253 5730 z432p58 8
+def z432p60 : Query := skipCol z432p58 8
+def z432p61 : Query := takeCol data432 253 5730 z432p60 124
+def z432p62 : Query := skipCol z432p60 124
+def z432p63 : Query := takeCol data432 253 5730 z432p62 144
+def z432p64 : Query := skipCol z432p62 144
+def z432p65 : Query := takeCol data432 253 5730 z432p64 246
+def z432p66 : Query := skipCol z432p64 246
+def z432p67 : Query := takeCol data432 253 5730 z432p66 148
+def z432p68 : Query := skipCol z432p66 148
+def z432p69 : Query := takeCol data432 253 5730 z432p68 212
+def z432p70 : Query := skipCol z432p68 212
+end M329

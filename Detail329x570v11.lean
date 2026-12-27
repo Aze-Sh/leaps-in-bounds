@@ -1,0 +1,36 @@
+import Context329x570
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t570p472 : Closed data570 1573 15577 z570p472 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p474 : Closed data570 1573 15577 z570p474 := Closed.checked 1 0x1cc500010b98900021730e0004230001 (by decide +kernel)
+theorem t570p475 : Closed data570 1573 15577 z570p475 := Closed.checked 8 0x1cc500010b98900021730e00042300010000007e05ca731400042100010000003805c9731400042100010000003805c8731400042100010000003805c7731400042100010000003805c3731400042100010000003805c0731400042100010000003805be (by decide +kernel)
+theorem t570p478 : Closed data570 1573 15577 z570p478 := Closed.checked 1 0x1cef00010b99300021732000042e62800085cc480010b9870002169dc0004270001 (by decide +kernel)
+theorem t570p480 : Closed data570 1573 15577 z570p480 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p482 : Closed data570 1573 15577 z570p482 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p484 : Closed data570 1573 15577 z570p484 := Closed.checked 1 0x73bc0004210001 (by decide +kernel)
+theorem t570p486 : Closed data570 1573 15577 z570p486 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p488 : Closed data570 1573 15577 z570p488 := Closed.checked 1 0x39de0002173140004220001 (by decide +kernel)
+theorem t570p490 : Closed data570 1573 15577 z570p490 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p492 : Closed data570 1573 15577 z570p492 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p494 : Closed data570 1573 15577 z570p494 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p496 : Closed data570 1573 15577 z570p496 := Closed.checked 1 0x1cc500010b98900021730e0004230001 (by decide +kernel)
+theorem t570p498 : Closed data570 1573 15577 z570p498 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p500 : Closed data570 1573 15577 z570p500 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p502 : Closed data570 1573 15577 z570p502 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p504 : Closed data570 1573 15577 z570p504 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p506 : Closed data570 1573 15577 z570p506 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p508 : Closed data570 1573 15577 z570p508 := Closed.checked 1 0xe78c00085cef00010b99300021732000042e62800085cc480010b9870002172ae0004280001 (by decide +kernel)
+theorem t570p510 : Closed data570 1573 15577 z570p510 := Closed.checked 1 0x1ccb80010b99300021732000042e62800085cc480010b9870002172ae0004270001 (by decide +kernel)
+theorem t570p512 : Closed data570 1573 15577 z570p512 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p514 : Closed data570 1573 15577 z570p514 := Closed.checked 1 0x399300021732000042e62800085cc480010b9870002172ae0004260001 (by decide +kernel)
+theorem t570p516 : Closed data570 1573 15577 z570p516 := Closed.checked 1 0x39de00021732600042e64000085cc500010b98900021730e0004260001 (by decide +kernel)
+theorem t570p518 : Closed data570 1573 15577 z570p518 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p520 : Closed data570 1573 15577 z570p520 := Closed.checked 1 0x732600042e64000085cc500010b98900021730e0004250001 (by decide +kernel)
+theorem t570p522 : Closed data570 1573 15577 z570p522 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p524 : Closed data570 1573 15577 z570p524 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p526 : Closed data570 1573 15577 z570p526 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+theorem t570p528 : Closed data570 1573 15577 z570p528 := Closed.checked 1 0x72ae0004210001 (by decide +kernel)
+theorem t570p530 : Closed data570 1573 15577 z570p530 := Closed.checked 1 0x73140004210001 (by decide +kernel)
+#print axioms t570p530
+end M329

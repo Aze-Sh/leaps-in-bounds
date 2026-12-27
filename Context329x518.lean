@@ -1,0 +1,77 @@
+import SC329
+import P329x547
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z518p0 : Query := first data518
+def z518p1 : Query := takeCol data518 234 4512 z518p0 20
+def z518p2 : Query := skipCol z518p0 20
+def z518p3 : Query := takeCol data518 234 4512 z518p2 67
+def z518p4 : Query := skipCol z518p2 67
+def z518p5 : Query := takeCol data518 234 4512 z518p4 44
+def z518p6 : Query := skipCol z518p4 44
+def z518p7 : Query := takeCol data518 234 4512 z518p6 84
+def z518p8 : Query := skipCol z518p6 84
+def z518p9 : Query := takeCol data518 234 4512 z518p8 40
+def z518p10 : Query := skipCol z518p8 40
+def z518p11 : Query := takeCol data518 234 4512 z518p10 80
+def z518p12 : Query := skipCol z518p10 80
+def z518p13 : Query := takeCol data518 234 4512 z518p12 159
+def z518p14 : Query := skipCol z518p12 159
+def z518p15 : Query := takeCol data518 234 4512 z518p14 164
+def z518p16 : Query := skipCol z518p14 164
+def z518p17 : Query := takeCol data518 234 4512 z518p16 161
+def z518p18 : Query := skipCol z518p16 161
+def z518p19 : Query := takeCol data518 234 4512 z518p18 94
+def z518p20 : Query := takeCol data518 234 4512 z518p19 125
+def z518p21 : Query := skipCol z518p19 125
+def z518p22 : Query := takeCol data518 234 4512 z518p21 152
+def z518p23 : Query := skipCol z518p21 152
+def z518p24 : Query := takeCol data518 234 4512 z518p23 111
+def z518p25 : Query := skipCol z518p23 111
+def z518p26 : Query := takeCol data518 234 4512 z518p25 121
+def z518p27 : Query := skipCol z518p25 121
+def z518p28 : Query := skipCol z518p18 94
+def z518p29 : Query := takeCol data518 234 4512 z518p28 230
+def z518p30 : Query := skipCol z518p28 230
+def z518p31 : Query := takeCol data518 234 4512 z518p30 233
+def z518p32 : Query := skipCol z518p30 233
+def z518p33 : Query := takeCol data518 234 4512 z518p32 166
+def z518p34 : Query := skipCol z518p32 166
+def z518p35 : Query := takeCol data518 234 4512 z518p34 117
+def z518p36 : Query := skipCol z518p34 117
+def z518p37 : Query := takeCol data518 234 4512 z518p36 128
+def z518p38 : Query := skipCol z518p36 128
+def z518p39 : Query := takeCol data518 234 4512 z518p38 133
+def z518p40 : Query := skipCol z518p38 133
+def z518p41 : Query := takeCol data518 234 4512 z518p40 146
+def z518p42 : Query := skipCol z518p40 146
+def z518p43 : Query := takeCol data518 234 4512 z518p42 119
+def z518p44 : Query := skipCol z518p42 119
+def z518p45 : Query := takeCol data518 234 4512 z518p44 130
+def z518p46 : Query := skipCol z518p44 130
+def z518p47 : Query := takeCol data518 234 4512 z518p46 134
+def z518p48 : Query := skipCol z518p46 134
+def z518p49 : Query := takeCol data518 234 4512 z518p48 153
+def z518p50 : Query := skipCol z518p48 153
+def z518p51 : Query := takeCol data518 234 4512 z518p50 157
+def z518p52 : Query := skipCol z518p50 157
+def z518p53 : Query := takeCol data518 234 4512 z518p52 160
+def z518p54 : Query := skipCol z518p52 160
+def z518p55 : Query := takeCol data518 234 4512 z518p54 163
+def z518p56 : Query := skipCol z518p54 163
+def z518p57 : Query := takeCol data518 234 4512 z518p56 165
+def z518p58 : Query := skipCol z518p56 165
+def z518p59 : Query := takeCol data518 234 4512 z518p58 124
+def z518p60 : Query := skipCol z518p58 124
+def z518p61 : Query := takeCol data518 234 4512 z518p60 151
+def z518p62 : Query := skipCol z518p60 151
+def z518p63 : Query := takeCol data518 234 4512 z518p62 21
+def z518p64 : Query := skipCol z518p62 21
+def z518p65 : Query := takeCol data518 234 4512 z518p64 106
+def z518p66 : Query := skipCol z518p64 106
+def z518p67 : Query := takeCol data518 234 4512 z518p66 158
+def z518p68 : Query := skipCol z518p66 158
+def z518p69 : Query := takeCol data518 234 4512 z518p68 181
+def z518p70 : Query := skipCol z518p68 181
+end M329

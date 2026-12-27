@@ -1,0 +1,73 @@
+import SC329
+import P329x664
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z945p0 : Query := first data945
+def z945p1 : Query := takeCol data945 212 4062 z945p0 134
+def z945p2 : Query := takeCol data945 212 4062 z945p1 153
+def z945p3 : Query := skipCol z945p1 153
+def z945p4 : Query := takeCol data945 212 4062 z945p3 41
+def z945p5 : Query := skipCol z945p3 41
+def z945p6 : Query := skipCol z945p0 134
+def z945p7 : Query := takeCol data945 212 4062 z945p6 153
+def z945p8 : Query := takeCol data945 212 4062 z945p7 41
+def z945p9 : Query := skipCol z945p7 41
+def z945p10 : Query := skipCol z945p6 153
+def z945p11 : Query := takeCol data945 212 4062 z945p10 113
+def z945p12 : Query := takeCol data945 212 4062 z945p11 20
+def z945p13 : Query := skipCol z945p11 20
+def z945p14 : Query := skipCol z945p10 113
+def z945p15 : Query := takeCol data945 212 4062 z945p14 210
+def z945p16 : Query := skipCol z945p14 210
+def z945p17 : Query := takeCol data945 212 4062 z945p16 59
+def z945p18 : Query := skipCol z945p16 59
+def z945p19 : Query := takeCol data945 212 4062 z945p18 162
+def z945p20 : Query := skipCol z945p18 162
+def z945p21 : Query := takeCol data945 212 4062 z945p20 13
+def z945p22 : Query := skipCol z945p20 13
+def z945p23 : Query := takeCol data945 212 4062 z945p22 73
+def z945p24 : Query := skipCol z945p22 73
+def z945p25 : Query := takeCol data945 212 4062 z945p24 34
+def z945p26 : Query := skipCol z945p24 34
+def z945p27 : Query := takeCol data945 212 4062 z945p26 88
+def z945p28 : Query := skipCol z945p26 88
+def z945p29 : Query := takeCol data945 212 4062 z945p28 167
+def z945p30 : Query := skipCol z945p28 167
+def z945p31 : Query := takeCol data945 212 4062 z945p30 20
+def z945p32 : Query := skipCol z945p30 20
+def z945p33 : Query := takeCol data945 212 4062 z945p32 22
+def z945p34 : Query := skipCol z945p32 22
+def z945p35 : Query := takeCol data945 212 4062 z945p34 37
+def z945p36 : Query := skipCol z945p34 37
+def z945p37 : Query := takeCol data945 212 4062 z945p36 21
+def z945p38 : Query := skipCol z945p36 21
+def z945p39 : Query := takeCol data945 212 4062 z945p38 36
+def z945p40 : Query := skipCol z945p38 36
+def z945p41 : Query := takeCol data945 212 4062 z945p40 193
+def z945p42 : Query := skipCol z945p40 193
+def z945p43 : Query := takeCol data945 212 4062 z945p42 135
+def z945p44 : Query := skipCol z945p42 135
+def z945p45 : Query := takeCol data945 212 4062 z945p44 138
+def z945p46 : Query := skipCol z945p44 138
+def z945p47 : Query := takeCol data945 212 4062 z945p46 180
+def z945p48 : Query := skipCol z945p46 180
+def z945p49 : Query := takeCol data945 212 4062 z945p48 39
+def z945p50 : Query := skipCol z945p48 39
+def z945p51 : Query := takeCol data945 212 4062 z945p50 166
+def z945p52 : Query := skipCol z945p50 166
+def z945p53 : Query := takeCol data945 212 4062 z945p52 132
+def z945p54 : Query := skipCol z945p52 132
+def z945p55 : Query := takeCol data945 212 4062 z945p54 151
+def z945p56 : Query := skipCol z945p54 151
+def z945p57 : Query := takeCol data945 212 4062 z945p56 89
+def z945p58 : Query := skipCol z945p56 89
+def z945p59 : Query := takeCol data945 212 4062 z945p58 192
+def z945p60 : Query := skipCol z945p58 192
+def z945p61 : Query := takeCol data945 212 4062 z945p60 38
+def z945p62 : Query := skipCol z945p60 38
+def z945p63 : Query := takeCol data945 212 4062 z945p62 41
+def z945p64 : Query := skipCol z945p62 41
+def z945p65 : Query := takeCol data945 212 4062 z945p64 62
+def z945p66 : Query := skipCol z945p64 62
+end M329

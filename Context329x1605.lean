@@ -1,0 +1,73 @@
+import SC329
+import P329x786
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z1605p0 : Query := first data1605
+def z1605p1 : Query := takeCol data1605 440 7586 z1605p0 355
+def z1605p2 : Query := skipCol z1605p0 355
+def z1605p3 : Query := takeCol data1605 440 7586 z1605p2 139
+def z1605p4 : Query := skipCol z1605p2 139
+def z1605p5 : Query := takeCol data1605 440 7586 z1605p4 200
+def z1605p6 : Query := skipCol z1605p4 200
+def z1605p7 : Query := takeCol data1605 440 7586 z1605p6 217
+def z1605p8 : Query := skipCol z1605p6 217
+def z1605p9 : Query := takeCol data1605 440 7586 z1605p8 72
+def z1605p10 : Query := skipCol z1605p8 72
+def z1605p11 : Query := takeCol data1605 440 7586 z1605p10 337
+def z1605p12 : Query := takeCol data1605 440 7586 z1605p11 348
+def z1605p13 : Query := skipCol z1605p11 348
+def z1605p14 : Query := skipCol z1605p10 337
+def z1605p15 : Query := takeCol data1605 440 7586 z1605p14 438
+def z1605p16 : Query := skipCol z1605p14 438
+def z1605p17 : Query := takeCol data1605 440 7586 z1605p16 335
+def z1605p18 : Query := skipCol z1605p16 335
+def z1605p19 : Query := takeCol data1605 440 7586 z1605p18 345
+def z1605p20 : Query := skipCol z1605p18 345
+def z1605p21 : Query := takeCol data1605 440 7586 z1605p20 5
+def z1605p22 : Query := skipCol z1605p20 5
+def z1605p23 : Query := takeCol data1605 440 7586 z1605p22 338
+def z1605p24 : Query := skipCol z1605p22 338
+def z1605p25 : Query := takeCol data1605 440 7586 z1605p24 348
+def z1605p26 : Query := skipCol z1605p24 348
+def z1605p27 : Query := takeCol data1605 440 7586 z1605p26 339
+def z1605p28 : Query := skipCol z1605p26 339
+def z1605p29 : Query := takeCol data1605 440 7586 z1605p28 344
+def z1605p30 : Query := skipCol z1605p28 344
+def z1605p31 : Query := takeCol data1605 440 7586 z1605p30 351
+def z1605p32 : Query := skipCol z1605p30 351
+def z1605p33 : Query := takeCol data1605 440 7586 z1605p32 353
+def z1605p34 : Query := skipCol z1605p32 353
+def z1605p35 : Query := takeCol data1605 440 7586 z1605p34 11
+def z1605p36 : Query := skipCol z1605p34 11
+def z1605p37 : Query := takeCol data1605 440 7586 z1605p36 340
+def z1605p38 : Query := skipCol z1605p36 340
+def z1605p39 : Query := takeCol data1605 440 7586 z1605p38 347
+def z1605p40 : Query := skipCol z1605p38 347
+def z1605p41 : Query := takeCol data1605 440 7586 z1605p40 349
+def z1605p42 : Query := skipCol z1605p40 349
+def z1605p43 : Query := takeCol data1605 440 7586 z1605p42 350
+def z1605p44 : Query := skipCol z1605p42 350
+def z1605p45 : Query := takeCol data1605 440 7586 z1605p44 258
+def z1605p46 : Query := skipCol z1605p44 258
+def z1605p47 : Query := takeCol data1605 440 7586 z1605p46 368
+def z1605p48 : Query := skipCol z1605p46 368
+def z1605p49 : Query := takeCol data1605 440 7586 z1605p48 346
+def z1605p50 : Query := skipCol z1605p48 346
+def z1605p51 : Query := takeCol data1605 440 7586 z1605p50 352
+def z1605p52 : Query := skipCol z1605p50 352
+def z1605p53 : Query := takeCol data1605 440 7586 z1605p52 354
+def z1605p54 : Query := skipCol z1605p52 354
+def z1605p55 : Query := takeCol data1605 440 7586 z1605p54 439
+def z1605p56 : Query := skipCol z1605p54 439
+def z1605p57 : Query := takeCol data1605 440 7586 z1605p56 55
+def z1605p58 : Query := skipCol z1605p56 55
+def z1605p59 : Query := takeCol data1605 440 7586 z1605p58 2
+def z1605p60 : Query := skipCol z1605p58 2
+def z1605p61 : Query := takeCol data1605 440 7586 z1605p60 437
+def z1605p62 : Query := skipCol z1605p60 437
+def z1605p63 : Query := takeCol data1605 440 7586 z1605p62 117
+def z1605p64 : Query := skipCol z1605p62 117
+def z1605p65 : Query := takeCol data1605 440 7586 z1605p64 316
+def z1605p66 : Query := skipCol z1605p64 316
+end M329

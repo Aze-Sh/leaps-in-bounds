@@ -1,0 +1,36 @@
+import Context329x692
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t692p970 : Closed data692 1894 15034 z692p970 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p972 : Closed data692 1894 15034 z692p972 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p974 : Closed data692 1894 15034 z692p974 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p976 : Closed data692 1894 15034 z692p976 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p978 : Closed data692 1894 15034 z692p978 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p980 : Closed data692 1894 15034 z692p980 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p982 : Closed data692 1894 15034 z692p982 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p984 : Closed data692 1894 15034 z692p984 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p986 : Closed data692 1894 15034 z692p986 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p988 : Closed data692 1894 15034 z692p988 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p990 : Closed data692 1894 15034 z692p990 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p992 : Closed data692 1894 15034 z692p992 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p994 : Closed data692 1894 15034 z692p994 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p995 : Closed data692 1894 15034 z692p995 := Closed.checked 8 0x4000000541bbc000020000002a0d1a0000100000015066c000008000000a82dd0000040000005416e0000020000002a0b0a00001000000150584 (by decide +kernel)
+theorem t692p998 : Closed data692 1894 15034 z692p998 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1000 : Closed data692 1894 15034 z692p1000 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1002 : Closed data692 1894 15034 z692p1002 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1004 : Closed data692 1894 15034 z692p1004 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1006 : Closed data692 1894 15034 z692p1006 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1008 : Closed data692 1894 15034 z692p1008 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1010 : Closed data692 1894 15034 z692p1010 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1012 : Closed data692 1894 15034 z692p1012 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1014 : Closed data692 1894 15034 z692p1014 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1016 : Closed data692 1894 15034 z692p1016 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1018 : Closed data692 1894 15034 z692p1018 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1020 : Closed data692 1894 15034 z692p1020 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1022 : Closed data692 1894 15034 z692p1022 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1024 : Closed data692 1894 15034 z692p1024 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1026 : Closed data692 1894 15034 z692p1026 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t692p1028 : Closed data692 1894 15034 z692p1028 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t692p1028
+end M329

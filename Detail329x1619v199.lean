@@ -1,0 +1,38 @@
+import Context329x1619
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1619p8826 : Closed data1619 1693 14845 z1619p8826 := Closed.checked 6 0x1a5c34a868f0cec18e82d585220a42148028f84d5097a12f025d84ba097212d025804a90950123c2398439086c10b82118420079c0f341e603cb07920f201e283c107800ef81de83a307340e081c0836506860c4818802fc05ce0b94170029e05380a68148828904ca09901310244045c08a41140227044c089410f821e043a086c10c8217042c0850109821204220840107820e041a08300ff81fe03f807bc0f301da038e07180e181c1037c06dc0d901a6034806700c9818e031806080bc817302e405c40b5016002be055c0ab0155029c05080a08140027804900918121023c047408b010e011c01dc0110021002e003c04084200000000068a20004283400008440002000000b60b5a00000140005200000000008000000a8348800004000000541244000020000002a08ea00001000000150090000001290124 (by decide +kernel)
+theorem t1619p8830 : Closed data1619 1693 14845 z1619p8830 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8832 : Closed data1619 1693 14845 z1619p8832 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8834 : Closed data1619 1693 14845 z1619p8834 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8836 : Closed data1619 1693 14845 z1619p8836 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8838 : Closed data1619 1693 14845 z1619p8838 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8840 : Closed data1619 1693 14845 z1619p8840 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8842 : Closed data1619 1693 14845 z1619p8842 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8844 : Closed data1619 1693 14845 z1619p8844 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8846 : Closed data1619 1693 14845 z1619p8846 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8848 : Closed data1619 1693 14845 z1619p8848 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8850 : Closed data1619 1693 14845 z1619p8850 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8852 : Closed data1619 1693 14845 z1619p8852 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8854 : Closed data1619 1693 14845 z1619p8854 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8856 : Closed data1619 1693 14845 z1619p8856 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8858 : Closed data1619 1693 14845 z1619p8858 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8860 : Closed data1619 1693 14845 z1619p8860 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8862 : Closed data1619 1693 14845 z1619p8862 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8864 : Closed data1619 1693 14845 z1619p8864 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8866 : Closed data1619 1693 14845 z1619p8866 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8868 : Closed data1619 1693 14845 z1619p8868 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8870 : Closed data1619 1693 14845 z1619p8870 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8872 : Closed data1619 1693 14845 z1619p8872 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8874 : Closed data1619 1693 14845 z1619p8874 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8876 : Closed data1619 1693 14845 z1619p8876 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8878 : Closed data1619 1693 14845 z1619p8878 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8880 : Closed data1619 1693 14845 z1619p8880 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8882 : Closed data1619 1693 14845 z1619p8882 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8884 : Closed data1619 1693 14845 z1619p8884 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8886 : Closed data1619 1693 14845 z1619p8886 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8888 : Closed data1619 1693 14845 z1619p8888 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p8890 : Closed data1619 1693 14845 z1619p8890 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t1619p8890
+end M329

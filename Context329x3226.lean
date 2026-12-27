@@ -1,0 +1,69 @@
+import SC329
+import P329x1120
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z3226p0 : Query := first data3226
+def z3226p1 : Query := takeCol data3226 286 4223 z3226p0 212
+def z3226p2 : Query := skipCol z3226p0 212
+def z3226p3 : Query := takeCol data3226 286 4223 z3226p2 201
+def z3226p4 : Query := skipCol z3226p2 201
+def z3226p5 : Query := takeCol data3226 286 4223 z3226p4 17
+def z3226p6 : Query := skipCol z3226p4 17
+def z3226p7 : Query := takeCol data3226 286 4223 z3226p6 280
+def z3226p8 : Query := skipCol z3226p6 280
+def z3226p9 : Query := takeCol data3226 286 4223 z3226p8 188
+def z3226p10 : Query := skipCol z3226p8 188
+def z3226p11 : Query := takeCol data3226 286 4223 z3226p10 210
+def z3226p12 : Query := skipCol z3226p10 210
+def z3226p13 : Query := takeCol data3226 286 4223 z3226p12 211
+def z3226p14 : Query := skipCol z3226p12 211
+def z3226p15 : Query := takeCol data3226 286 4223 z3226p14 145
+def z3226p16 : Query := skipCol z3226p14 145
+def z3226p17 : Query := takeCol data3226 286 4223 z3226p16 157
+def z3226p18 : Query := skipCol z3226p16 157
+def z3226p19 : Query := takeCol data3226 286 4223 z3226p18 195
+def z3226p20 : Query := skipCol z3226p18 195
+def z3226p21 : Query := takeCol data3226 286 4223 z3226p20 208
+def z3226p22 : Query := skipCol z3226p20 208
+def z3226p23 : Query := takeCol data3226 286 4223 z3226p22 54
+def z3226p24 : Query := skipCol z3226p22 54
+def z3226p25 : Query := takeCol data3226 286 4223 z3226p24 167
+def z3226p26 : Query := skipCol z3226p24 167
+def z3226p27 : Query := takeCol data3226 286 4223 z3226p26 177
+def z3226p28 : Query := skipCol z3226p26 177
+def z3226p29 : Query := takeCol data3226 286 4223 z3226p28 96
+def z3226p30 : Query := skipCol z3226p28 96
+def z3226p31 : Query := takeCol data3226 286 4223 z3226p30 132
+def z3226p32 : Query := skipCol z3226p30 132
+def z3226p33 : Query := takeCol data3226 286 4223 z3226p32 205
+def z3226p34 : Query := skipCol z3226p32 205
+def z3226p35 : Query := takeCol data3226 286 4223 z3226p34 116
+def z3226p36 : Query := skipCol z3226p34 116
+def z3226p37 : Query := takeCol data3226 286 4223 z3226p36 218
+def z3226p38 : Query := skipCol z3226p36 218
+def z3226p39 : Query := takeCol data3226 286 4223 z3226p38 74
+def z3226p40 : Query := skipCol z3226p38 74
+def z3226p41 : Query := takeCol data3226 286 4223 z3226p40 226
+def z3226p42 : Query := skipCol z3226p40 226
+def z3226p43 : Query := takeCol data3226 286 4223 z3226p42 229
+def z3226p44 : Query := skipCol z3226p42 229
+def z3226p45 : Query := takeCol data3226 286 4223 z3226p44 227
+def z3226p46 : Query := skipCol z3226p44 227
+def z3226p47 : Query := takeCol data3226 286 4223 z3226p46 283
+def z3226p48 : Query := skipCol z3226p46 283
+def z3226p49 : Query := takeCol data3226 286 4223 z3226p48 241
+def z3226p50 : Query := skipCol z3226p48 241
+def z3226p51 : Query := takeCol data3226 286 4223 z3226p50 224
+def z3226p52 : Query := skipCol z3226p50 224
+def z3226p53 : Query := takeCol data3226 286 4223 z3226p52 235
+def z3226p54 : Query := skipCol z3226p52 235
+def z3226p55 : Query := takeCol data3226 286 4223 z3226p54 225
+def z3226p56 : Query := skipCol z3226p54 225
+def z3226p57 : Query := takeCol data3226 286 4223 z3226p56 285
+def z3226p58 : Query := skipCol z3226p56 285
+def z3226p59 : Query := takeCol data3226 286 4223 z3226p58 34
+def z3226p60 : Query := skipCol z3226p58 34
+def z3226p61 : Query := takeCol data3226 286 4223 z3226p60 228
+def z3226p62 : Query := skipCol z3226p60 228
+end M329

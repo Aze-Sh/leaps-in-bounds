@@ -1,0 +1,37 @@
+import Context329x571
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t571p1019 : Closed data571 1787 16398 z571p1019 := Closed.checked 6 0xdda1ba837286e200081080000000003d180010844800021088c0004208400008480002000001420dded2e4000843d18001084e9000210890000421118000841080001081e000021037000042008c0008520002000002a00dd822a8000843d18001084460002104200004240001000000a106e774800004222c4000844578001088aa000210f9c000421e8c000842dc80010844600021042000042900010000015006e4000004b706aa (by decide +kernel)
+theorem t571p1024 : Closed data571 1787 16398 z571p1024 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1026 : Closed data571 1787 16398 z571p1026 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1028 : Closed data571 1787 16398 z571p1028 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1030 : Closed data571 1787 16398 z571p1030 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1032 : Closed data571 1787 16398 z571p1032 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1034 : Closed data571 1787 16398 z571p1034 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1036 : Closed data571 1787 16398 z571p1036 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1038 : Closed data571 1787 16398 z571p1038 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1040 : Closed data571 1787 16398 z571p1040 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1042 : Closed data571 1787 16398 z571p1042 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1044 : Closed data571 1787 16398 z571p1044 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1046 : Closed data571 1787 16398 z571p1046 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1048 : Closed data571 1787 16398 z571p1048 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1050 : Closed data571 1787 16398 z571p1050 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1052 : Closed data571 1787 16398 z571p1052 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1054 : Closed data571 1787 16398 z571p1054 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1056 : Closed data571 1787 16398 z571p1056 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1058 : Closed data571 1787 16398 z571p1058 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1060 : Closed data571 1787 16398 z571p1060 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1062 : Closed data571 1787 16398 z571p1062 := Closed.checked 1 0x7d7e0004210001 (by decide +kernel)
+theorem t571p1064 : Closed data571 1787 16398 z571p1064 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1066 : Closed data571 1787 16398 z571p1066 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1068 : Closed data571 1787 16398 z571p1068 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1070 : Closed data571 1787 16398 z571p1070 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1072 : Closed data571 1787 16398 z571p1072 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1074 : Closed data571 1787 16398 z571p1074 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1076 : Closed data571 1787 16398 z571p1076 := Closed.checked 1 0x67d20004210001 (by decide +kernel)
+theorem t571p1078 : Closed data571 1787 16398 z571p1078 := Closed.checked 1 0x7d700004210001 (by decide +kernel)
+theorem t571p1080 : Closed data571 1787 16398 z571p1080 := Closed.checked 1 0x7d700004210001 (by decide +kernel)
+theorem t571p1082 : Closed data571 1787 16398 z571p1082 := Closed.checked 1 0x7d700004210001 (by decide +kernel)
+#print axioms t571p1082
+end M329

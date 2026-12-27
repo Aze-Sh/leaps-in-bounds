@@ -1,0 +1,71 @@
+import SC329
+import P329x400
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z13p0 : Query := first data13
+def z13p1 : Query := takeCol data13 247 3947 z13p0 42
+def z13p2 : Query := skipCol z13p0 42
+def z13p3 : Query := takeCol data13 247 3947 z13p2 237
+def z13p4 : Query := skipCol z13p2 237
+def z13p5 : Query := takeCol data13 247 3947 z13p4 164
+def z13p6 : Query := skipCol z13p4 164
+def z13p7 : Query := takeCol data13 247 3947 z13p6 242
+def z13p8 : Query := skipCol z13p6 242
+def z13p9 : Query := takeCol data13 247 3947 z13p8 207
+def z13p10 : Query := skipCol z13p8 207
+def z13p11 : Query := takeCol data13 247 3947 z13p10 143
+def z13p12 : Query := skipCol z13p10 143
+def z13p13 : Query := takeCol data13 247 3947 z13p12 200
+def z13p14 : Query := skipCol z13p12 200
+def z13p15 : Query := takeCol data13 247 3947 z13p14 184
+def z13p16 : Query := skipCol z13p14 184
+def z13p17 : Query := takeCol data13 247 3947 z13p16 131
+def z13p18 : Query := skipCol z13p16 131
+def z13p19 : Query := takeCol data13 247 3947 z13p18 177
+def z13p20 : Query := skipCol z13p18 177
+def z13p21 : Query := takeCol data13 247 3947 z13p20 3
+def z13p22 : Query := skipCol z13p20 3
+def z13p23 : Query := takeCol data13 247 3947 z13p22 28
+def z13p24 : Query := skipCol z13p22 28
+def z13p25 : Query := takeCol data13 247 3947 z13p24 30
+def z13p26 : Query := skipCol z13p24 30
+def z13p27 : Query := takeCol data13 247 3947 z13p26 35
+def z13p28 : Query := skipCol z13p26 35
+def z13p29 : Query := takeCol data13 247 3947 z13p28 41
+def z13p30 : Query := skipCol z13p28 41
+def z13p31 : Query := takeCol data13 247 3947 z13p30 29
+def z13p32 : Query := skipCol z13p30 29
+def z13p33 : Query := takeCol data13 247 3947 z13p32 40
+def z13p34 : Query := skipCol z13p32 40
+def z13p35 : Query := takeCol data13 247 3947 z13p34 31
+def z13p36 : Query := skipCol z13p34 31
+def z13p37 : Query := takeCol data13 247 3947 z13p36 34
+def z13p38 : Query := skipCol z13p36 34
+def z13p39 : Query := takeCol data13 247 3947 z13p38 36
+def z13p40 : Query := skipCol z13p38 36
+def z13p41 : Query := takeCol data13 247 3947 z13p40 37
+def z13p42 : Query := skipCol z13p40 37
+def z13p43 : Query := takeCol data13 247 3947 z13p42 39
+def z13p44 : Query := skipCol z13p42 39
+def z13p45 : Query := takeCol data13 247 3947 z13p44 20
+def z13p46 : Query := skipCol z13p44 20
+def z13p47 : Query := takeCol data13 247 3947 z13p46 6
+def z13p48 : Query := skipCol z13p46 6
+def z13p49 : Query := takeCol data13 247 3947 z13p48 19
+def z13p50 : Query := skipCol z13p48 19
+def z13p51 : Query := takeCol data13 247 3947 z13p50 21
+def z13p52 : Query := skipCol z13p50 21
+def z13p53 : Query := takeCol data13 247 3947 z13p52 38
+def z13p54 : Query := skipCol z13p52 38
+def z13p55 : Query := takeCol data13 247 3947 z13p54 27
+def z13p56 : Query := skipCol z13p54 27
+def z13p57 : Query := takeCol data13 247 3947 z13p56 14
+def z13p58 : Query := skipCol z13p56 14
+def z13p59 : Query := takeCol data13 247 3947 z13p58 26
+def z13p60 : Query := skipCol z13p58 26
+def z13p61 : Query := takeCol data13 247 3947 z13p60 23
+def z13p62 : Query := skipCol z13p60 23
+def z13p63 : Query := takeCol data13 247 3947 z13p62 25
+def z13p64 : Query := skipCol z13p62 25
+end M329

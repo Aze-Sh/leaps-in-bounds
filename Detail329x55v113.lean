@@ -1,0 +1,15 @@
+import Context329x55
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t55p4590 : Closed data55 2265 17887 z55p4590 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p4592 : Closed data55 2265 17887 z55p4592 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p4594 : Closed data55 2265 17887 z55p4594 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t55p4595 : Closed data55 2265 17887 z55p4595 := Closed.checked 7 0x20000002a0aec00001000000150575000008000000a82ad800004000000541564000020000002a0aac00001000000150552 (by decide +kernel)
+theorem t55p4597 : Closed data55 2265 17887 z55p4597 := Closed.checked 6 0xecb00010840004000000e015d8ecb00010840004000000e015d4000020000002a0ab276580008420002000000700a86000010000001504b8 (by decide +kernel)
+theorem t55p4599 : Closed data55 2265 17887 z55p4599 := Closed.checked 6 0x78800010840004000000e015d878800010840004000000e015d4000020000002a0ab63c400008420002000000700a86000010000001504dd (by decide +kernel)
+theorem t55p4601 : Closed data55 2265 17887 z55p4601 := Closed.checked 3 0x3d200008420002000000700518000010000001501b2 (by decide +kernel)
+theorem t55p4603 : Closed data55 2265 17887 z55p4603 := Closed.checked 2 0xb8b400084ecb000109dd0000211e200004240001000000a10543 (by decide +kernel)
+theorem t55p4605 : Closed data55 2265 17887 z55p4605 := Closed.checked 2 0x1e9000042100010000003803fe (by decide +kernel)
+#print axioms t55p4605
+end M329

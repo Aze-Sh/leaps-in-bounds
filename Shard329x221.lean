@@ -1,0 +1,99 @@
+import Detail329x221v0
+import Detail329x221v1
+import Detail329x221v2
+import Detail329x221v3
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t221p13 : Closed data221 379 4338 z221p13 := Closed.split 348 t221p14 t221p15
+theorem t221p11 : Closed data221 379 4338 z221p11 := Closed.split 347 t221p12 t221p13
+theorem t221p9 : Closed data221 379 4338 z221p9 := Closed.split 319 t221p10 t221p11
+theorem t221p7 : Closed data221 379 4338 z221p7 := Closed.split 318 t221p8 t221p9
+theorem t221p5 : Closed data221 379 4338 z221p5 := Closed.split 317 t221p6 t221p7
+theorem t221p3 : Closed data221 379 4338 z221p3 := Closed.split 307 t221p4 t221p5
+theorem t221p1 : Closed data221 379 4338 z221p1 := Closed.split 376 t221p2 t221p3
+theorem t221p69 : Closed data221 379 4338 z221p69 := Closed.split 78 t221p70 t221p71
+theorem t221p67 : Closed data221 379 4338 z221p67 := Closed.split 306 t221p68 t221p69
+theorem t221p65 : Closed data221 379 4338 z221p65 := Closed.split 302 t221p66 t221p67
+theorem t221p63 : Closed data221 379 4338 z221p63 := Closed.split 301 t221p64 t221p65
+theorem t221p61 : Closed data221 379 4338 z221p61 := Closed.split 299 t221p62 t221p63
+theorem t221p59 : Closed data221 379 4338 z221p59 := Closed.split 296 t221p60 t221p61
+theorem t221p57 : Closed data221 379 4338 z221p57 := Closed.split 292 t221p58 t221p59
+theorem t221p55 : Closed data221 379 4338 z221p55 := Closed.split 288 t221p56 t221p57
+theorem t221p53 : Closed data221 379 4338 z221p53 := Closed.split 282 t221p54 t221p55
+theorem t221p51 : Closed data221 379 4338 z221p51 := Closed.split 273 t221p52 t221p53
+theorem t221p49 : Closed data221 379 4338 z221p49 := Closed.split 263 t221p50 t221p51
+theorem t221p47 : Closed data221 379 4338 z221p47 := Closed.split 253 t221p48 t221p49
+theorem t221p45 : Closed data221 379 4338 z221p45 := Closed.split 243 t221p46 t221p47
+theorem t221p43 : Closed data221 379 4338 z221p43 := Closed.split 232 t221p44 t221p45
+theorem t221p41 : Closed data221 379 4338 z221p41 := Closed.split 228 t221p42 t221p43
+theorem t221p39 : Closed data221 379 4338 z221p39 := Closed.split 223 t221p40 t221p41
+theorem t221p37 : Closed data221 379 4338 z221p37 := Closed.split 200 t221p38 t221p39
+theorem t221p35 : Closed data221 379 4338 z221p35 := Closed.split 183 t221p36 t221p37
+theorem t221p33 : Closed data221 379 4338 z221p33 := Closed.split 166 t221p34 t221p35
+theorem t221p31 : Closed data221 379 4338 z221p31 := Closed.split 149 t221p32 t221p33
+theorem t221p29 : Closed data221 379 4338 z221p29 := Closed.split 112 t221p30 t221p31
+theorem t221p27 : Closed data221 379 4338 z221p27 := Closed.split 102 t221p28 t221p29
+theorem t221p25 : Closed data221 379 4338 z221p25 := Closed.split 93 t221p26 t221p27
+theorem t221p23 : Closed data221 379 4338 z221p23 := Closed.split 57 t221p24 t221p25
+theorem t221p21 : Closed data221 379 4338 z221p21 := Closed.split 48 t221p22 t221p23
+theorem t221p19 : Closed data221 379 4338 z221p19 := Closed.split 39 t221p20 t221p21
+theorem t221p17 : Closed data221 379 4338 z221p17 := Closed.split 158 t221p18 t221p19
+theorem t221p109 : Closed data221 379 4338 z221p109 := Closed.split 78 t221p110 t221p111
+theorem t221p176 : Closed data221 379 4338 z221p176 := Closed.split 352 t221p177 t221p178
+theorem t221p174 : Closed data221 379 4338 z221p174 := Closed.split 360 t221p175 t221p176
+theorem t221p172 : Closed data221 379 4338 z221p172 := Closed.split 317 t221p173 t221p174
+theorem t221p170 : Closed data221 379 4338 z221p170 := Closed.split 356 t221p171 t221p172
+theorem t221p168 : Closed data221 379 4338 z221p168 := Closed.split 361 t221p169 t221p170
+theorem t221p166 : Closed data221 379 4338 z221p166 := Closed.split 318 t221p167 t221p168
+theorem t221p164 : Closed data221 379 4338 z221p164 := Closed.split 357 t221p165 t221p166
+theorem t221p162 : Closed data221 379 4338 z221p162 := Closed.split 366 t221p163 t221p164
+theorem t221p160 : Closed data221 379 4338 z221p160 := Closed.split 362 t221p161 t221p162
+theorem t221p158 : Closed data221 379 4338 z221p158 := Closed.split 375 t221p159 t221p160
+theorem t221p156 : Closed data221 379 4338 z221p156 := Closed.split 373 t221p157 t221p158
+theorem t221p154 : Closed data221 379 4338 z221p154 := Closed.split 365 t221p155 t221p156
+theorem t221p152 : Closed data221 379 4338 z221p152 := Closed.split 347 t221p153 t221p154
+theorem t221p150 : Closed data221 379 4338 z221p150 := Closed.split 374 t221p151 t221p152
+theorem t221p148 : Closed data221 379 4338 z221p148 := Closed.split 371 t221p149 t221p150
+theorem t221p146 : Closed data221 379 4338 z221p146 := Closed.split 364 t221p147 t221p148
+theorem t221p144 : Closed data221 379 4338 z221p144 := Closed.split 363 t221p145 t221p146
+theorem t221p142 : Closed data221 379 4338 z221p142 := Closed.split 359 t221p143 t221p144
+theorem t221p140 : Closed data221 379 4338 z221p140 := Closed.split 370 t221p141 t221p142
+theorem t221p138 : Closed data221 379 4338 z221p138 := Closed.split 319 t221p139 t221p140
+theorem t221p136 : Closed data221 379 4338 z221p136 := Closed.split 369 t221p137 t221p138
+theorem t221p134 : Closed data221 379 4338 z221p134 := Closed.split 372 t221p135 t221p136
+theorem t221p132 : Closed data221 379 4338 z221p132 := Closed.split 368 t221p133 t221p134
+theorem t221p130 : Closed data221 379 4338 z221p130 := Closed.split 367 t221p131 t221p132
+theorem t221p128 : Closed data221 379 4338 z221p128 := Closed.split 358 t221p129 t221p130
+theorem t221p126 : Closed data221 379 4338 z221p126 := Closed.split 307 t221p127 t221p128
+theorem t221p124 : Closed data221 379 4338 z221p124 := Closed.split 48 t221p125 t221p126
+theorem t221p122 : Closed data221 379 4338 z221p122 := Closed.split 39 t221p123 t221p124
+theorem t221p120 : Closed data221 379 4338 z221p120 := Closed.split 102 t221p121 t221p122
+theorem t221p118 : Closed data221 379 4338 z221p118 := Closed.split 253 t221p119 t221p120
+theorem t221p116 : Closed data221 379 4338 z221p116 := Closed.split 149 t221p117 t221p118
+theorem t221p114 : Closed data221 379 4338 z221p114 := Closed.split 93 t221p115 t221p116
+theorem t221p112 : Closed data221 379 4338 z221p112 := Closed.split 57 t221p113 t221p114
+theorem t221p108 : Closed data221 379 4338 z221p108 := Closed.split 158 t221p109 t221p112
+theorem t221p106 : Closed data221 379 4338 z221p106 := Closed.split 299 t221p107 t221p108
+theorem t221p104 : Closed data221 379 4338 z221p104 := Closed.split 296 t221p105 t221p106
+theorem t221p102 : Closed data221 379 4338 z221p102 := Closed.split 282 t221p103 t221p104
+theorem t221p100 : Closed data221 379 4338 z221p100 := Closed.split 273 t221p101 t221p102
+theorem t221p98 : Closed data221 379 4338 z221p98 := Closed.split 263 t221p99 t221p100
+theorem t221p96 : Closed data221 379 4338 z221p96 := Closed.split 200 t221p97 t221p98
+theorem t221p94 : Closed data221 379 4338 z221p94 := Closed.split 183 t221p95 t221p96
+theorem t221p92 : Closed data221 379 4338 z221p92 := Closed.split 166 t221p93 t221p94
+theorem t221p90 : Closed data221 379 4338 z221p90 := Closed.split 112 t221p91 t221p92
+theorem t221p88 : Closed data221 379 4338 z221p88 := Closed.split 288 t221p89 t221p90
+theorem t221p86 : Closed data221 379 4338 z221p86 := Closed.split 228 t221p87 t221p88
+theorem t221p84 : Closed data221 379 4338 z221p84 := Closed.split 223 t221p85 t221p86
+theorem t221p82 : Closed data221 379 4338 z221p82 := Closed.split 292 t221p83 t221p84
+theorem t221p80 : Closed data221 379 4338 z221p80 := Closed.split 243 t221p81 t221p82
+theorem t221p78 : Closed data221 379 4338 z221p78 := Closed.split 232 t221p79 t221p80
+theorem t221p76 : Closed data221 379 4338 z221p76 := Closed.split 306 t221p77 t221p78
+theorem t221p74 : Closed data221 379 4338 z221p74 := Closed.split 302 t221p75 t221p76
+theorem t221p72 : Closed data221 379 4338 z221p72 := Closed.split 301 t221p73 t221p74
+theorem t221p16 : Closed data221 379 4338 z221p16 := Closed.split 376 t221p17 t221p72
+theorem t221p0 : Closed data221 379 4338 z221p0 := Closed.split 303 t221p1 t221p16
+theorem complete221 : Finished data221 379 4338 := ⟨by decide +kernel, by decide +kernel, t221p0⟩
+#print axioms complete221
+end M329

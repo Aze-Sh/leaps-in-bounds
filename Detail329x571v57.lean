@@ -1,0 +1,16 @@
+import Context329x571
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t571p1760 : Closed data571 1787 16398 z571p1760 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1762 : Closed data571 1787 16398 z571p1762 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1764 : Closed data571 1787 16398 z571p1764 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1766 : Closed data571 1787 16398 z571p1766 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1768 : Closed data571 1787 16398 z571p1768 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1770 : Closed data571 1787 16398 z571p1770 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p1771 : Closed data571 1787 16398 z571p1771 := Closed.checked 8 0x10000001506d57e0200042100010000003803b67e0200042100010000003803b5000008000000a81da000004000000540ecc000020000002a0764000010000001503b1 (by decide +kernel)
+theorem t571p1773 : Closed data571 1787 16398 z571p1773 := Closed.checked 8 0x40000005415e4000020000002a0aee000010000001502d3000008000000a815d0000040000005407ec000020000002a03a200001000000150164 (by decide +kernel)
+theorem t571p1775 : Closed data571 1787 16398 z571p1775 := Closed.checked 7 0x20000002a0d1a00001000000150675000008000000a82d68000040000005407a8000020000002a03d2000010000001501de (by decide +kernel)
+theorem t571p1777 : Closed data571 1787 16398 z571p1777 := Closed.checked 6 0x10000001506d0000008000000a8363800004000000540af4000020000002a0578000010000001502b4 (by decide +kernel)
+#print axioms t571p1777
+end M329

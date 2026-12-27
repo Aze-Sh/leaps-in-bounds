@@ -1,0 +1,3 @@
+Kernel comparison passed for LeapsInBounds.Zarankiewicz.UpperBound 29 3 328
+Checked dependencies of square29Upper328. Axioms [Classical.choice, Quot.sound, propext]
+Direct type and dependency check only

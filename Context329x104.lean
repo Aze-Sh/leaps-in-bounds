@@ -1,0 +1,77 @@
+import SC329
+import P329x435
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z104p0 : Query := first data104
+def z104p1 : Query := takeCol data104 268 3991 z104p0 263
+def z104p2 : Query := skipCol z104p0 263
+def z104p3 : Query := takeCol data104 268 3991 z104p2 154
+def z104p4 : Query := skipCol z104p2 154
+def z104p5 : Query := takeCol data104 268 3991 z104p4 195
+def z104p6 : Query := skipCol z104p4 195
+def z104p7 : Query := takeCol data104 268 3991 z104p6 194
+def z104p8 : Query := skipCol z104p6 194
+def z104p9 : Query := takeCol data104 268 3991 z104p8 115
+def z104p10 : Query := skipCol z104p8 115
+def z104p11 : Query := takeCol data104 268 3991 z104p10 145
+def z104p12 : Query := skipCol z104p10 145
+def z104p13 : Query := takeCol data104 268 3991 z104p12 47
+def z104p14 : Query := skipCol z104p12 47
+def z104p15 : Query := takeCol data104 268 3991 z104p14 98
+def z104p16 : Query := skipCol z104p14 98
+def z104p17 : Query := takeCol data104 268 3991 z104p16 134
+def z104p18 : Query := skipCol z104p16 134
+def z104p19 : Query := takeCol data104 268 3991 z104p18 27
+def z104p20 : Query := skipCol z104p18 27
+def z104p21 : Query := takeCol data104 268 3991 z104p20 52
+def z104p22 : Query := skipCol z104p20 52
+def z104p23 : Query := takeCol data104 268 3991 z104p22 127
+def z104p24 : Query := skipCol z104p22 127
+def z104p25 : Query := takeCol data104 268 3991 z104p24 249
+def z104p26 : Query := skipCol z104p24 249
+def z104p27 : Query := takeCol data104 268 3991 z104p26 254
+def z104p28 : Query := skipCol z104p26 254
+def z104p29 : Query := takeCol data104 268 3991 z104p28 248
+def z104p30 : Query := skipCol z104p28 248
+def z104p31 : Query := takeCol data104 268 3991 z104p30 252
+def z104p32 : Query := skipCol z104p30 252
+def z104p33 : Query := takeCol data104 268 3991 z104p32 259
+def z104p34 : Query := skipCol z104p32 259
+def z104p35 : Query := takeCol data104 268 3991 z104p34 237
+def z104p36 : Query := skipCol z104p34 237
+def z104p37 : Query := takeCol data104 268 3991 z104p36 251
+def z104p38 : Query := skipCol z104p36 251
+def z104p39 : Query := takeCol data104 268 3991 z104p38 258
+def z104p40 : Query := skipCol z104p38 258
+def z104p41 : Query := takeCol data104 268 3991 z104p40 260
+def z104p42 : Query := skipCol z104p40 260
+def z104p43 : Query := takeCol data104 268 3991 z104p42 262
+def z104p44 : Query := skipCol z104p42 262
+def z104p45 : Query := takeCol data104 268 3991 z104p44 197
+def z104p46 : Query := skipCol z104p44 197
+def z104p47 : Query := takeCol data104 268 3991 z104p46 234
+def z104p48 : Query := skipCol z104p46 234
+def z104p49 : Query := takeCol data104 268 3991 z104p48 228
+def z104p50 : Query := skipCol z104p48 228
+def z104p51 : Query := takeCol data104 268 3991 z104p50 253
+def z104p52 : Query := skipCol z104p50 253
+def z104p53 : Query := takeCol data104 268 3991 z104p52 255
+def z104p54 : Query := skipCol z104p52 255
+def z104p55 : Query := takeCol data104 268 3991 z104p54 261
+def z104p56 : Query := skipCol z104p54 261
+def z104p57 : Query := takeCol data104 268 3991 z104p56 235
+def z104p58 : Query := skipCol z104p56 235
+def z104p59 : Query := takeCol data104 268 3991 z104p58 244
+def z104p60 : Query := skipCol z104p58 244
+def z104p61 : Query := takeCol data104 268 3991 z104p60 243
+def z104p62 : Query := skipCol z104p60 243
+def z104p63 : Query := takeCol data104 268 3991 z104p62 245
+def z104p64 : Query := skipCol z104p62 245
+def z104p65 : Query := takeCol data104 268 3991 z104p64 250
+def z104p66 : Query := skipCol z104p64 250
+def z104p67 : Query := takeCol data104 268 3991 z104p66 257
+def z104p68 : Query := skipCol z104p66 257
+def z104p69 : Query := takeCol data104 268 3991 z104p68 233
+def z104p70 : Query := skipCol z104p68 233
+end M329

@@ -1,0 +1,35 @@
+import Context329x289
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t289p2096 : Closed data289 1788 16064 z289p2096 := Closed.checked 1 0x5960004210001 (by decide +kernel)
+theorem t289p2098 : Closed data289 1788 16064 z289p2098 := Closed.checked 1 0x5960004210001 (by decide +kernel)
+theorem t289p2100 : Closed data289 1788 16064 z289p2100 := Closed.checked 1 0x107480010850b00021059c000420b2c000841650001082c90002105300004270001 (by decide +kernel)
+theorem t289p2102 : Closed data289 1788 16064 z289p2102 := Closed.checked 1 0x393871e4298850a059e0b3816682cc05960b2816482c7058c0a6414c0297048807d00af80bb05a00054410001 (by decide +kernel)
+theorem t289p2104 : Closed data289 1788 16064 z289p2104 := Closed.checked 1 0x71e8000842858001082ce000210596000420b28000841648001082980002104880004280001 (by decide +kernel)
+theorem t289p2106 : Closed data289 1788 16064 z289p2106 := Closed.checked 1 0x71e8000842858001082ce000210596000420b28000841648001082980002104880004280001 (by decide +kernel)
+theorem t289p2108 : Closed data289 1788 16064 z289p2108 := Closed.checked 1 0x71e8000842858001082ce000210596000420b28000841648001082980002101760004280001 (by decide +kernel)
+theorem t289p2110 : Closed data289 1788 16064 z289p2110 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t289p2112 : Closed data289 1788 16064 z289p2112 := Closed.checked 1 0x5960004210001 (by decide +kernel)
+theorem t289p2114 : Closed data289 1788 16064 z289p2114 := Closed.checked 1 0x5940004210001 (by decide +kernel)
+theorem t289p2116 : Closed data289 1788 16064 z289p2116 := Closed.checked 1 0x5960004210001 (by decide +kernel)
+theorem t289p2117 : Closed data289 1788 16064 z289p2117 := Closed.checked 8 0x59600042100010000003806e0059c000420b2c000841650001082c90002105300004250001000000c406dc059e000420b2c0008414c8001082440002101760004250001000000c406db059600042100010000003806d9059600042100010000003806d7059e000420b2c0008414c8001082440002101760004250001000000c406c5059600042100010000003806bc (by decide +kernel)
+theorem t289p2120 : Closed data289 1788 16064 z289p2120 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t289p2122 : Closed data289 1788 16064 z289p2122 := Closed.checked 1 0x50b0002105300004220001 (by decide +kernel)
+theorem t289p2124 : Closed data289 1788 16064 z289p2124 := Closed.checked 1 0x67a20004296780008508080010a0e8000213918000426cd4000841630001082980002102be0004290001 (by decide +kernel)
+theorem t289p2126 : Closed data289 1788 16064 z289p2126 := Closed.checked 1 0x5300004210001 (by decide +kernel)
+theorem t289p2128 : Closed data289 1788 16064 z289p2128 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t289p2130 : Closed data289 1788 16064 z289p2130 := Closed.checked 1 0x42ae0004210001 (by decide +kernel)
+theorem t289p2132 : Closed data289 1788 16064 z289p2132 := Closed.checked 1 0x1e1700010a0e8000210a16000421428000841630001082980002102be0004270001 (by decide +kernel)
+theorem t289p2134 : Closed data289 1788 16064 z289p2134 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t289p2136 : Closed data289 1788 16064 z289p2136 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t289p2138 : Closed data289 1788 16064 z289p2138 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t289p2140 : Closed data289 1788 16064 z289p2140 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t289p2142 : Closed data289 1788 16064 z289p2142 := Closed.checked 1 0x50b0002105300004220001 (by decide +kernel)
+theorem t289p2144 : Closed data289 1788 16064 z289p2144 := Closed.checked 1 0x1428000841630001082980002102be0004240001 (by decide +kernel)
+theorem t289p2146 : Closed data289 1788 16064 z289p2146 := Closed.checked 1 0x50b0002105300004220001 (by decide +kernel)
+theorem t289p2148 : Closed data289 1788 16064 z289p2148 := Closed.checked 1 0x50b0002105300004220001 (by decide +kernel)
+theorem t289p2150 : Closed data289 1788 16064 z289p2150 := Closed.checked 1 0x50b0002105300004220001 (by decide +kernel)
+theorem t289p2152 : Closed data289 1788 16064 z289p2152 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t289p2152
+end M329

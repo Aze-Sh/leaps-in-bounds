@@ -1,0 +1,73 @@
+import SC329
+import P329x1092
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z3134p0 : Query := first data3134
+def z3134p1 : Query := takeCol data3134 204 3555 z3134p0 95
+def z3134p2 : Query := takeCol data3134 204 3555 z3134p1 111
+def z3134p3 : Query := skipCol z3134p1 111
+def z3134p4 : Query := takeCol data3134 204 3555 z3134p3 199
+def z3134p5 : Query := skipCol z3134p3 199
+def z3134p6 : Query := skipCol z3134p0 95
+def z3134p7 : Query := takeCol data3134 204 3555 z3134p6 111
+def z3134p8 : Query := takeCol data3134 204 3555 z3134p7 199
+def z3134p9 : Query := skipCol z3134p7 199
+def z3134p10 : Query := skipCol z3134p6 111
+def z3134p11 : Query := takeCol data3134 204 3555 z3134p10 150
+def z3134p12 : Query := skipCol z3134p10 150
+def z3134p13 : Query := takeCol data3134 204 3555 z3134p12 190
+def z3134p14 : Query := skipCol z3134p12 190
+def z3134p15 : Query := takeCol data3134 204 3555 z3134p14 59
+def z3134p16 : Query := skipCol z3134p14 59
+def z3134p17 : Query := takeCol data3134 204 3555 z3134p16 120
+def z3134p18 : Query := skipCol z3134p16 120
+def z3134p19 : Query := takeCol data3134 204 3555 z3134p18 13
+def z3134p20 : Query := skipCol z3134p18 13
+def z3134p21 : Query := takeCol data3134 204 3555 z3134p20 32
+def z3134p22 : Query := skipCol z3134p20 32
+def z3134p23 : Query := takeCol data3134 204 3555 z3134p22 48
+def z3134p24 : Query := skipCol z3134p22 48
+def z3134p25 : Query := takeCol data3134 204 3555 z3134p24 72
+def z3134p26 : Query := skipCol z3134p24 72
+def z3134p27 : Query := takeCol data3134 204 3555 z3134p26 199
+def z3134p28 : Query := takeCol data3134 204 3555 z3134p27 87
+def z3134p29 : Query := skipCol z3134p27 87
+def z3134p30 : Query := takeCol data3134 204 3555 z3134p29 89
+def z3134p31 : Query := skipCol z3134p29 89
+def z3134p32 : Query := skipCol z3134p26 199
+def z3134p33 : Query := takeCol data3134 204 3555 z3134p32 18
+def z3134p34 : Query := skipCol z3134p32 18
+def z3134p35 : Query := takeCol data3134 204 3555 z3134p34 19
+def z3134p36 : Query := skipCol z3134p34 19
+def z3134p37 : Query := takeCol data3134 204 3555 z3134p36 73
+def z3134p38 : Query := skipCol z3134p36 73
+def z3134p39 : Query := takeCol data3134 204 3555 z3134p38 200
+def z3134p40 : Query := skipCol z3134p38 200
+def z3134p41 : Query := takeCol data3134 204 3555 z3134p40 154
+def z3134p42 : Query := skipCol z3134p40 154
+def z3134p43 : Query := takeCol data3134 204 3555 z3134p42 171
+def z3134p44 : Query := skipCol z3134p42 171
+def z3134p45 : Query := takeCol data3134 204 3555 z3134p44 91
+def z3134p46 : Query := skipCol z3134p44 91
+def z3134p47 : Query := takeCol data3134 204 3555 z3134p46 198
+def z3134p48 : Query := skipCol z3134p46 198
+def z3134p49 : Query := takeCol data3134 204 3555 z3134p48 195
+def z3134p50 : Query := skipCol z3134p48 195
+def z3134p51 : Query := takeCol data3134 204 3555 z3134p50 107
+def z3134p52 : Query := skipCol z3134p50 107
+def z3134p53 : Query := takeCol data3134 204 3555 z3134p52 196
+def z3134p54 : Query := skipCol z3134p52 196
+def z3134p55 : Query := takeCol data3134 204 3555 z3134p54 197
+def z3134p56 : Query := skipCol z3134p54 197
+def z3134p57 : Query := takeCol data3134 204 3555 z3134p56 121
+def z3134p58 : Query := skipCol z3134p56 121
+def z3134p59 : Query := takeCol data3134 204 3555 z3134p58 125
+def z3134p60 : Query := skipCol z3134p58 125
+def z3134p61 : Query := takeCol data3134 204 3555 z3134p60 156
+def z3134p62 : Query := skipCol z3134p60 156
+def z3134p63 : Query := takeCol data3134 204 3555 z3134p62 158
+def z3134p64 : Query := skipCol z3134p62 158
+def z3134p65 : Query := takeCol data3134 204 3555 z3134p64 159
+def z3134p66 : Query := skipCol z3134p64 159
+end M329

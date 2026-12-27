@@ -1,0 +1,17 @@
+import Context329x1617
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1617p1986 : Closed data1617 2219 17100 z1617p1986 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1617p1988 : Closed data1617 2219 17100 z1617p1988 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1617p1990 : Closed data1617 2219 17100 z1617p1990 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1617p1992 : Closed data1617 2219 17100 z1617p1992 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1617p1994 : Closed data1617 2219 17100 z1617p1994 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1617p1996 : Closed data1617 2219 17100 z1617p1996 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1617p1997 : Closed data1617 2219 17100 z1617p1997 := Closed.checked 7 0x20000002a0d72000010000001506b8000008000000a833a0000040000005419cc000020000002a0ce400001000000150671 (by decide +kernel)
+theorem t1617p1999 : Closed data1617 2219 17100 z1617p1999 := Closed.checked 6 0x100000015062d000008000000a824a800004000000541210000020000002a01b8000010000001500c9 (by decide +kernel)
+theorem t1617p2001 : Closed data1617 2219 17100 z1617p2001 := Closed.checked 6 0x1000000150611000008000000a824a800004000000541210000020000002a01b8000010000001500c9 (by decide +kernel)
+theorem t1617p2003 : Closed data1617 2219 17100 z1617p2003 := Closed.checked 5 0x8000000a8316800004000000541844000020000002a092a00001000000150484 (by decide +kernel)
+theorem t1617p2005 : Closed data1617 2219 17100 z1617p2005 := Closed.checked 5 0x8000000a8316800004000000541844000020000002a092a00001000000150484 (by decide +kernel)
+#print axioms t1617p2005
+end M329

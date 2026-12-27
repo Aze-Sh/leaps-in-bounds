@@ -1,0 +1,30 @@
+import Context329x289
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t289p74 : Closed data289 1788 16064 z289p74 := Closed.checked 8 0x2b500021053200042200010000005b05993d5c000420ad40008414c800108c0004000001f8145cf570001082b500021053200042300010000007e05152446000424848000848fd000108c0004000001f80b58f570001082b500021053200042300010000007e01f33d5c000420ad40008414c800108c0004000001f807c5f5f80010a2ec000210c2600042300010000007e01e9 (by decide +kernel)
+theorem t289p77 : Closed data289 1788 16064 z289p77 := Closed.checked 1 0x3ebf0002133f00004220001 (by decide +kernel)
+theorem t289p79 : Closed data289 1788 16064 z289p79 := Closed.checked 1 0x3ebf0002133f00004220001 (by decide +kernel)
+theorem t289p81 : Closed data289 1788 16064 z289p81 := Closed.checked 1 0xfafc00084d02000109a020002133f00004240001 (by decide +kernel)
+theorem t289p83 : Closed data289 1788 16064 z289p83 := Closed.checked 1 0xfafc00084d02000109a020002133f00004240001 (by decide +kernel)
+theorem t289p85 : Closed data289 1788 16064 z289p85 := Closed.checked 1 0x7d7e00042faa000084cfc0001099d80002132800004250001 (by decide +kernel)
+theorem t289p87 : Closed data289 1788 16064 z289p87 := Closed.checked 1 0xd0100010bebf0002133f00004268100008415a80010829900021052c0004270001 (by decide +kernel)
+theorem t289p89 : Closed data289 1788 16064 z289p89 := Closed.checked 1 0x3ebf0002133f00004220001 (by decide +kernel)
+theorem t289p91 : Closed data289 1788 16064 z289p91 := Closed.checked 1 0x3ebf0002133f00004220001 (by decide +kernel)
+theorem t289p93 : Closed data289 1788 16064 z289p93 := Closed.checked 1 0xfafc00084d02000109a020002133f00004240001 (by decide +kernel)
+theorem t289p95 : Closed data289 1788 16064 z289p95 := Closed.checked 1 0xfafc00084d02000109a020002133f00004240001 (by decide +kernel)
+theorem t289p97 : Closed data289 1788 16064 z289p97 := Closed.checked 1 0xad400085f5f80010829900021052c0004240001 (by decide +kernel)
+theorem t289p99 : Closed data289 1788 16064 z289p99 := Closed.checked 1 0xfafc00085f5c00010beb2000217d500004240001 (by decide +kernel)
+theorem t289p101 : Closed data289 1788 16064 z289p101 := Closed.checked 1 0xfafc00085f5c00010beb2000217d500004240001 (by decide +kernel)
+theorem t289p103 : Closed data289 1788 16064 z289p103 := Closed.checked 1 0x3ebf000217d500004220001 (by decide +kernel)
+theorem t289p105 : Closed data289 1788 16064 z289p105 := Closed.checked 1 0x3ebf000217d500004220001 (by decide +kernel)
+theorem t289p107 : Closed data289 1788 16064 z289p107 := Closed.checked 1 0x1f5900010bebf000217d5000042fae00008415a80010829900021052c0004270001 (by decide +kernel)
+theorem t289p109 : Closed data289 1788 16064 z289p109 := Closed.checked 1 0xad400085f5f80010829900021052c0004240001 (by decide +kernel)
+theorem t289p111 : Closed data289 1788 16064 z289p111 := Closed.checked 1 0xad400085f5f80010829900021052c0004240001 (by decide +kernel)
+theorem t289p113 : Closed data289 1788 16064 z289p113 := Closed.checked 1 0xad400085f5f80010829900021052c0004240001 (by decide +kernel)
+theorem t289p115 : Closed data289 1788 16064 z289p115 := Closed.checked 1 0x56a00042fafc00084d9c80010829900021052c0004250001 (by decide +kernel)
+theorem t289p117 : Closed data289 1788 16064 z289p117 := Closed.checked 1 0x1b3600021056a00042fafc000841c100010829900021052c0004260001 (by decide +kernel)
+theorem t289p119 : Closed data289 1788 16064 z289p119 := Closed.checked 1 0xad400085f5f80010829900021052c0004240001 (by decide +kernel)
+theorem t289p121 : Closed data289 1788 16064 z289p121 := Closed.checked 1 0x56a00042fafc000841bf80010829900021052c0004250001 (by decide +kernel)
+#print axioms t289p121
+end M329

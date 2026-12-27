@@ -1,0 +1,12 @@
+import Context329x1611
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1611p2255 : Closed data1611 4111 23151 z1611p2255 := Closed.checked 6 0x1000000150ffd000008000000a860800000400000054301c000020000002a179800001000000150930 (by decide +kernel)
+theorem t1611p2258 : Closed data1611 4111 23151 z1611p2258 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1611p2259 : Closed data1611 4111 23151 z1611p2259 := Closed.checked 6 0x10000001504b4000008000000a82580000040000005411d4000020000002a06620000100000015032f (by decide +kernel)
+theorem t1611p2262 : Closed data1611 4111 23151 z1611p2262 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1611p2263 : Closed data1611 4111 23151 z1611p2263 := Closed.checked 6 0x1000000150ffd000008000000a87fa80000400000054301c000020000002a1260000010000001508fd (by decide +kernel)
+theorem t1611p2266 : Closed data1611 4111 23151 z1611p2266 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t1611p2266
+end M329

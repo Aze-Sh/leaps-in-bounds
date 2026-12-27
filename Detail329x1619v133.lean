@@ -1,0 +1,38 @@
+import Context329x1619
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t1619p5820 : Closed data1619 1693 14845 z1619p5820 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5822 : Closed data1619 1693 14845 z1619p5822 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5824 : Closed data1619 1693 14845 z1619p5824 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5826 : Closed data1619 1693 14845 z1619p5826 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5828 : Closed data1619 1693 14845 z1619p5828 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5830 : Closed data1619 1693 14845 z1619p5830 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5832 : Closed data1619 1693 14845 z1619p5832 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5834 : Closed data1619 1693 14845 z1619p5834 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5836 : Closed data1619 1693 14845 z1619p5836 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5838 : Closed data1619 1693 14845 z1619p5838 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5840 : Closed data1619 1693 14845 z1619p5840 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5842 : Closed data1619 1693 14845 z1619p5842 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5844 : Closed data1619 1693 14845 z1619p5844 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5846 : Closed data1619 1693 14845 z1619p5846 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5848 : Closed data1619 1693 14845 z1619p5848 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5850 : Closed data1619 1693 14845 z1619p5850 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5852 : Closed data1619 1693 14845 z1619p5852 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5854 : Closed data1619 1693 14845 z1619p5854 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5856 : Closed data1619 1693 14845 z1619p5856 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5858 : Closed data1619 1693 14845 z1619p5858 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5860 : Closed data1619 1693 14845 z1619p5860 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5861 : Closed data1619 1693 14845 z1619p5861 := Closed.checked 8 0x40000005406b0000020000002a0354000010000001501a8000008000000a80d300000400000054068c000020000002a0344000010000001501a0 (by decide +kernel)
+theorem t1619p5864 : Closed data1619 1693 14845 z1619p5864 := Closed.checked 1 0x3c640004210001 (by decide +kernel)
+theorem t1619p5866 : Closed data1619 1693 14845 z1619p5866 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5868 : Closed data1619 1693 14845 z1619p5868 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5870 : Closed data1619 1693 14845 z1619p5870 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5872 : Closed data1619 1693 14845 z1619p5872 := Closed.checked 1 0x67b00004210001 (by decide +kernel)
+theorem t1619p5874 : Closed data1619 1693 14845 z1619p5874 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5876 : Closed data1619 1693 14845 z1619p5876 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5878 : Closed data1619 1693 14845 z1619p5878 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5880 : Closed data1619 1693 14845 z1619p5880 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t1619p5882 : Closed data1619 1693 14845 z1619p5882 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t1619p5882
+end M329

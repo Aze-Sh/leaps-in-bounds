@@ -1,0 +1,36 @@
+import Context329x210
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t210p810 : Closed data210 895 9703 z210p810 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p812 : Closed data210 895 9703 z210p812 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p814 : Closed data210 895 9703 z210p814 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p816 : Closed data210 895 9703 z210p816 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p818 : Closed data210 895 9703 z210p818 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p820 : Closed data210 895 9703 z210p820 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p822 : Closed data210 895 9703 z210p822 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p824 : Closed data210 895 9703 z210p824 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p826 : Closed data210 895 9703 z210p826 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p828 : Closed data210 895 9703 z210p828 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p830 : Closed data210 895 9703 z210p830 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p832 : Closed data210 895 9703 z210p832 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p834 : Closed data210 895 9703 z210p834 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p836 : Closed data210 895 9703 z210p836 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p838 : Closed data210 895 9703 z210p838 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p840 : Closed data210 895 9703 z210p840 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p841 : Closed data210 895 9703 z210p841 := Closed.checked 12 0x4000000540cd4000020000002a065200001000000150327000008000000a8192800004000000540c90000020000002a064600001000000150322000008000000a817f800004000000540ba4000020000002a05a2000010000001502b3 (by decide +kernel)
+theorem t210p844 : Closed data210 895 9703 z210p844 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p846 : Closed data210 895 9703 z210p846 := Closed.checked 1 0x1fac0002138700004220001 (by decide +kernel)
+theorem t210p848 : Closed data210 895 9703 z210p848 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p850 : Closed data210 895 9703 z210p850 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p852 : Closed data210 895 9703 z210p852 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p854 : Closed data210 895 9703 z210p854 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p856 : Closed data210 895 9703 z210p856 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p858 : Closed data210 895 9703 z210p858 := Closed.checked 1 0x3e7a0004210001 (by decide +kernel)
+theorem t210p860 : Closed data210 895 9703 z210p860 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p862 : Closed data210 895 9703 z210p862 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p864 : Closed data210 895 9703 z210p864 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t210p865 : Closed data210 895 9703 z210p865 := Closed.checked 12 0x4000000540d60000020000002a06ae00001000000150343000008000000a8191000004000000540b50000020000002a058600001000000150291000008000000a8146000004000000540a2c000020000002a050e00001000000150286 (by decide +kernel)
+theorem t210p867 : Closed data210 895 9703 z210p867 := Closed.checked 7 0x20000002a00bc0000100000015005c000008000000a802d800004000000540168000020000002a000e00001000000150006 (by decide +kernel)
+#print axioms t210p867
+end M329

@@ -1,0 +1,35 @@
+import Context329x45
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t45p1316 : Closed data45 1657 14037 z45p1316 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1318 : Closed data45 1657 14037 z45p1318 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1320 : Closed data45 1657 14037 z45p1320 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1322 : Closed data45 1657 14037 z45p1322 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1324 : Closed data45 1657 14037 z45p1324 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1326 : Closed data45 1657 14037 z45p1326 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1328 : Closed data45 1657 14037 z45p1328 := Closed.checked 1 0x4f540004210001 (by decide +kernel)
+theorem t45p1330 : Closed data45 1657 14037 z45p1330 := Closed.checked 1 0x4f540004210001 (by decide +kernel)
+theorem t45p1332 : Closed data45 1657 14037 z45p1332 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1334 : Closed data45 1657 14037 z45p1334 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1336 : Closed data45 1657 14037 z45p1336 := Closed.checked 1 0x4f540004210001 (by decide +kernel)
+theorem t45p1337 : Closed data45 1657 14037 z45p1337 := Closed.checked 9 0x8000000a8102000004000000540678000020000002a01b09ea800084200020000007001ae9ea800084200020000007001ac9ea800084200020000007001a8d51800084200020000007001a6000010000001500d2 (by decide +kernel)
+theorem t45p1340 : Closed data45 1657 14037 z45p1340 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1342 : Closed data45 1657 14037 z45p1342 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1344 : Closed data45 1657 14037 z45p1344 := Closed.checked 1 0x2f3f0002129600004220001 (by decide +kernel)
+theorem t45p1346 : Closed data45 1657 14037 z45p1346 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1348 : Closed data45 1657 14037 z45p1348 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1350 : Closed data45 1657 14037 z45p1350 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1352 : Closed data45 1657 14037 z45p1352 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1354 : Closed data45 1657 14037 z45p1354 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1356 : Closed data45 1657 14037 z45p1356 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1358 : Closed data45 1657 14037 z45p1358 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1360 : Closed data45 1657 14037 z45p1360 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1362 : Closed data45 1657 14037 z45p1362 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1364 : Closed data45 1657 14037 z45p1364 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1366 : Closed data45 1657 14037 z45p1366 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1368 : Closed data45 1657 14037 z45p1368 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1370 : Closed data45 1657 14037 z45p1370 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t45p1372 : Closed data45 1657 14037 z45p1372 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t45p1372
+end M329

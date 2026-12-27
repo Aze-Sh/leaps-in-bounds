@@ -1,0 +1,10 @@
+import SC329
+import P329x1169
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+def z2640p0 : Query := first data2640
+theorem t2640p0 : Closed data2640 47 0 z2640p0 := Closed.checked 1 0x1580270046004c007800c0016002800200020038000c00000140020002400280110802e0052009400a8011001a0058009000e0002006400d8018002e0020003800600340048200b4016002a0050009801200220042007c00e801e00400030230000 (by decide +kernel)
+theorem complete2640 : Finished data2640 47 0 := ⟨by decide +kernel, by decide +kernel, t2640p0⟩
+#print axioms complete2640
+end M329

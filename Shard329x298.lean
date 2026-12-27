@@ -1,0 +1,92 @@
+import Detail329x298v0
+import Detail329x298v1
+import Detail329x298v2
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t298p35 : Closed data298 470 6859 z298p35 := Closed.split 16 t298p36 t298p37
+theorem t298p33 : Closed data298 470 6859 z298p33 := Closed.split 289 t298p34 t298p35
+theorem t298p31 : Closed data298 470 6859 z298p31 := Closed.split 457 t298p32 t298p33
+theorem t298p43 : Closed data298 470 6859 z298p43 := Closed.split 31 t298p44 t298p45
+theorem t298p41 : Closed data298 470 6859 z298p41 := Closed.split 70 t298p42 t298p43
+theorem t298p39 : Closed data298 470 6859 z298p39 := Closed.split 448 t298p40 t298p41
+theorem t298p164 : Closed data298 470 6859 z298p164 := Closed.split 14 t298p165 t298p166
+theorem t298p162 : Closed data298 470 6859 z298p162 := Closed.split 5 t298p163 t298p164
+theorem t298p160 : Closed data298 470 6859 z298p160 := Closed.split 417 t298p161 t298p162
+theorem t298p158 : Closed data298 470 6859 z298p158 := Closed.split 361 t298p159 t298p160
+theorem t298p156 : Closed data298 470 6859 z298p156 := Closed.split 377 t298p157 t298p158
+theorem t298p154 : Closed data298 470 6859 z298p154 := Closed.split 336 t298p155 t298p156
+theorem t298p152 : Closed data298 470 6859 z298p152 := Closed.split 31 t298p153 t298p154
+theorem t298p150 : Closed data298 470 6859 z298p150 := Closed.split 16 t298p151 t298p152
+theorem t298p148 : Closed data298 470 6859 z298p148 := Closed.split 430 t298p149 t298p150
+theorem t298p146 : Closed data298 470 6859 z298p146 := Closed.split 374 t298p147 t298p148
+theorem t298p144 : Closed data298 470 6859 z298p144 := Closed.split 236 t298p145 t298p146
+theorem t298p142 : Closed data298 470 6859 z298p142 := Closed.split 152 t298p143 t298p144
+theorem t298p140 : Closed data298 470 6859 z298p140 := Closed.split 375 t298p141 t298p142
+theorem t298p138 : Closed data298 470 6859 z298p138 := Closed.split 337 t298p139 t298p140
+theorem t298p136 : Closed data298 470 6859 z298p136 := Closed.split 33 t298p137 t298p138
+theorem t298p134 : Closed data298 470 6859 z298p134 := Closed.split 15 t298p135 t298p136
+theorem t298p132 : Closed data298 470 6859 z298p132 := Closed.split 418 t298p133 t298p134
+theorem t298p130 : Closed data298 470 6859 z298p130 := Closed.split 462 t298p131 t298p132
+theorem t298p128 : Closed data298 470 6859 z298p128 := Closed.split 365 t298p129 t298p130
+theorem t298p126 : Closed data298 470 6859 z298p126 := Closed.split 333 t298p127 t298p128
+theorem t298p124 : Closed data298 470 6859 z298p124 := Closed.split 287 t298p125 t298p126
+theorem t298p122 : Closed data298 470 6859 z298p122 := Closed.split 68 t298p123 t298p124
+theorem t298p120 : Closed data298 470 6859 z298p120 := Closed.split 414 t298p121 t298p122
+theorem t298p118 : Closed data298 470 6859 z298p118 := Closed.split 357 t298p119 t298p120
+theorem t298p116 : Closed data298 470 6859 z298p116 := Closed.split 289 t298p117 t298p118
+theorem t298p114 : Closed data298 470 6859 z298p114 := Closed.split 70 t298p115 t298p116
+theorem t298p112 : Closed data298 470 6859 z298p112 := Closed.split 457 t298p113 t298p114
+theorem t298p110 : Closed data298 470 6859 z298p110 := Closed.split 448 t298p111 t298p112
+theorem t298p108 : Closed data298 470 6859 z298p108 := Closed.split 388 t298p109 t298p110
+theorem t298p106 : Closed data298 470 6859 z298p106 := Closed.split 184 t298p107 t298p108
+theorem t298p104 : Closed data298 470 6859 z298p104 := Closed.split 455 t298p105 t298p106
+theorem t298p102 : Closed data298 470 6859 z298p102 := Closed.split 446 t298p103 t298p104
+theorem t298p100 : Closed data298 470 6859 z298p100 := Closed.split 453 t298p101 t298p102
+theorem t298p98 : Closed data298 470 6859 z298p98 := Closed.split 440 t298p99 t298p100
+theorem t298p96 : Closed data298 470 6859 z298p96 := Closed.split 456 t298p97 t298p98
+theorem t298p94 : Closed data298 470 6859 z298p94 := Closed.split 454 t298p95 t298p96
+theorem t298p92 : Closed data298 470 6859 z298p92 := Closed.split 445 t298p93 t298p94
+theorem t298p90 : Closed data298 470 6859 z298p90 := Closed.split 444 t298p91 t298p92
+theorem t298p88 : Closed data298 470 6859 z298p88 := Closed.split 286 t298p89 t298p90
+theorem t298p86 : Closed data298 470 6859 z298p86 := Closed.split 69 t298p87 t298p88
+theorem t298p84 : Closed data298 470 6859 z298p84 := Closed.split 381 t298p85 t298p86
+theorem t298p82 : Closed data298 470 6859 z298p82 := Closed.split 191 t298p83 t298p84
+theorem t298p80 : Closed data298 470 6859 z298p80 := Closed.split 409 t298p81 t298p82
+theorem t298p78 : Closed data298 470 6859 z298p78 := Closed.split 347 t298p79 t298p80
+theorem t298p76 : Closed data298 470 6859 z298p76 := Closed.split 441 t298p77 t298p78
+theorem t298p74 : Closed data298 470 6859 z298p74 := Closed.split 411 t298p75 t298p76
+theorem t298p72 : Closed data298 470 6859 z298p72 := Closed.split 348 t298p73 t298p74
+theorem t298p70 : Closed data298 470 6859 z298p70 := Closed.split 412 t298p71 t298p72
+theorem t298p68 : Closed data298 470 6859 z298p68 := Closed.split 349 t298p69 t298p70
+theorem t298p66 : Closed data298 470 6859 z298p66 := Closed.split 410 t298p67 t298p68
+theorem t298p64 : Closed data298 470 6859 z298p64 := Closed.split 346 t298p65 t298p66
+theorem t298p62 : Closed data298 470 6859 z298p62 := Closed.split 288 t298p63 t298p64
+theorem t298p60 : Closed data298 470 6859 z298p60 := Closed.split 67 t298p61 t298p62
+theorem t298p58 : Closed data298 470 6859 z298p58 := Closed.split 439 t298p59 t298p60
+theorem t298p56 : Closed data298 470 6859 z298p56 := Closed.split 38 t298p57 t298p58
+theorem t298p54 : Closed data298 470 6859 z298p54 := Closed.split 447 t298p55 t298p56
+theorem t298p52 : Closed data298 470 6859 z298p52 := Closed.split 443 t298p53 t298p54
+theorem t298p50 : Closed data298 470 6859 z298p50 := Closed.split 442 t298p51 t298p52
+theorem t298p48 : Closed data298 470 6859 z298p48 := Closed.split 36 t298p49 t298p50
+theorem t298p46 : Closed data298 470 6859 z298p46 := Closed.split 29 t298p47 t298p48
+theorem t298p38 : Closed data298 470 6859 z298p38 := Closed.split 461 t298p39 t298p46
+theorem t298p30 : Closed data298 470 6859 z298p30 := Closed.split 37 t298p31 t298p38
+theorem t298p28 : Closed data298 470 6859 z298p28 := Closed.split 327 t298p29 t298p30
+theorem t298p26 : Closed data298 470 6859 z298p26 := Closed.split 259 t298p27 t298p28
+theorem t298p24 : Closed data298 470 6859 z298p24 := Closed.split 179 t298p25 t298p26
+theorem t298p22 : Closed data298 470 6859 z298p22 := Closed.split 96 t298p23 t298p24
+theorem t298p20 : Closed data298 470 6859 z298p20 := Closed.split 284 t298p21 t298p22
+theorem t298p18 : Closed data298 470 6859 z298p18 := Closed.split 137 t298p19 t298p20
+theorem t298p16 : Closed data298 470 6859 z298p16 := Closed.split 309 t298p17 t298p18
+theorem t298p14 : Closed data298 470 6859 z298p14 := Closed.split 108 t298p15 t298p16
+theorem t298p12 : Closed data298 470 6859 z298p12 := Closed.split 255 t298p13 t298p14
+theorem t298p10 : Closed data298 470 6859 z298p10 := Closed.split 175 t298p11 t298p12
+theorem t298p8 : Closed data298 470 6859 z298p8 := Closed.split 319 t298p9 t298p10
+theorem t298p6 : Closed data298 470 6859 z298p6 := Closed.split 101 t298p7 t298p8
+theorem t298p4 : Closed data298 470 6859 z298p4 := Closed.split 459 t298p5 t298p6
+theorem t298p2 : Closed data298 470 6859 z298p2 := Closed.split 235 t298p3 t298p4
+theorem t298p0 : Closed data298 470 6859 z298p0 := Closed.split 151 t298p1 t298p2
+theorem complete298 : Finished data298 470 6859 := ⟨by decide +kernel, by decide +kernel, t298p0⟩
+#print axioms complete298
+end M329

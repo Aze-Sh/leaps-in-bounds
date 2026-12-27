@@ -1,0 +1,18 @@
+import Context329x661
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t661p1801 : Closed data661 2041 16129 z661p1801 := Closed.checked 6 0x10000001504bd000008000000a825d0000040000005412cc000020000002a0952000010000001504a1 (by decide +kernel)
+theorem t661p1803 : Closed data661 2041 16129 z661p1803 := Closed.checked 5 0x8000000a8322000004000000541134000020000002a088c000010000001502f5 (by decide +kernel)
+theorem t661p1804 : Closed data661 2041 16129 z661p1804 := Closed.checked 6 0x7c10dd6199032a8642097612e025884a7089c1134226044b0894112422404470888110c17f02f30220005821000000000000004000000541f0c000020000002a0ccc0000013e094200000000008000000a8322000004000000541134000020000002a088c000010000001502f50000012904cd (by decide +kernel)
+theorem t661p1808 : Closed data661 2041 16129 z661p1808 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1810 : Closed data661 2041 16129 z661p1810 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1812 : Closed data661 2041 16129 z661p1812 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1814 : Closed data661 2041 16129 z661p1814 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1816 : Closed data661 2041 16129 z661p1816 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1818 : Closed data661 2041 16129 z661p1818 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1820 : Closed data661 2041 16129 z661p1820 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1822 : Closed data661 2041 16129 z661p1822 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t661p1823 : Closed data661 2041 16129 z661p1823 := Closed.checked 8 0x20000002a0cae00001000000150644000008000000a822800000400000054113c000020000002a089c9d24000842000200000070089a0000100000015044c (by decide +kernel)
+#print axioms t661p1823
+end M329

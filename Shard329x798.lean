@@ -1,0 +1,105 @@
+import Detail329x798v0
+import Detail329x798v1
+import Detail329x798v2
+import Detail329x798v3
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t798p11 : Closed data798 342 7046 z798p11 := Closed.split 229 t798p12 t798p13
+theorem t798p9 : Closed data798 342 7046 z798p9 := Closed.split 300 t798p10 t798p11
+theorem t798p7 : Closed data798 342 7046 z798p7 := Closed.split 299 t798p8 t798p9
+theorem t798p5 : Closed data798 342 7046 z798p5 := Closed.split 287 t798p6 t798p7
+theorem t798p3 : Closed data798 342 7046 z798p3 := Closed.split 312 t798p4 t798p5
+theorem t798p1 : Closed data798 342 7046 z798p1 := Closed.split 207 t798p2 t798p3
+theorem t798p19 : Closed data798 342 7046 z798p19 := Closed.split 312 t798p20 t798p21
+theorem t798p17 : Closed data798 342 7046 z798p17 := Closed.split 174 t798p18 t798p19
+theorem t798p15 : Closed data798 342 7046 z798p15 := Closed.split 230 t798p16 t798p17
+theorem t798p35 : Closed data798 342 7046 z798p35 := Closed.split 193 t798p36 t798p37
+theorem t798p33 : Closed data798 342 7046 z798p33 := Closed.split 330 t798p34 t798p35
+theorem t798p31 : Closed data798 342 7046 z798p31 := Closed.split 256 t798p32 t798p33
+theorem t798p29 : Closed data798 342 7046 z798p29 := Closed.split 82 t798p30 t798p31
+theorem t798p188 : Closed data798 342 7046 z798p188 := Closed.split 311 t798p189 t798p190
+theorem t798p186 : Closed data798 342 7046 z798p186 := Closed.split 279 t798p187 t798p188
+theorem t798p184 : Closed data798 342 7046 z798p184 := Closed.split 223 t798p185 t798p186
+theorem t798p182 : Closed data798 342 7046 z798p182 := Closed.split 221 t798p183 t798p184
+theorem t798p180 : Closed data798 342 7046 z798p180 := Closed.split 147 t798p181 t798p182
+theorem t798p178 : Closed data798 342 7046 z798p178 := Closed.split 101 t798p179 t798p180
+theorem t798p176 : Closed data798 342 7046 z798p176 := Closed.split 323 t798p177 t798p178
+theorem t798p174 : Closed data798 342 7046 z798p174 := Closed.split 278 t798p175 t798p176
+theorem t798p172 : Closed data798 342 7046 z798p172 := Closed.split 120 t798p173 t798p174
+theorem t798p170 : Closed data798 342 7046 z798p170 := Closed.split 47 t798p171 t798p172
+theorem t798p168 : Closed data798 342 7046 z798p168 := Closed.split 96 t798p169 t798p170
+theorem t798p166 : Closed data798 342 7046 z798p166 := Closed.split 84 t798p167 t798p168
+theorem t798p164 : Closed data798 342 7046 z798p164 := Closed.split 290 t798p165 t798p166
+theorem t798p162 : Closed data798 342 7046 z798p162 := Closed.split 10 t798p163 t798p164
+theorem t798p160 : Closed data798 342 7046 z798p160 := Closed.split 291 t798p161 t798p162
+theorem t798p158 : Closed data798 342 7046 z798p158 := Closed.split 334 t798p159 t798p160
+theorem t798p156 : Closed data798 342 7046 z798p156 := Closed.split 298 t798p157 t798p158
+theorem t798p154 : Closed data798 342 7046 z798p154 := Closed.split 36 t798p155 t798p156
+theorem t798p152 : Closed data798 342 7046 z798p152 := Closed.split 317 t798p153 t798p154
+theorem t798p150 : Closed data798 342 7046 z798p150 := Closed.split 195 t798p151 t798p152
+theorem t798p148 : Closed data798 342 7046 z798p148 := Closed.split 31 t798p149 t798p150
+theorem t798p146 : Closed data798 342 7046 z798p146 := Closed.split 336 t798p147 t798p148
+theorem t798p144 : Closed data798 342 7046 z798p144 := Closed.split 196 t798p145 t798p146
+theorem t798p142 : Closed data798 342 7046 z798p142 := Closed.split 35 t798p143 t798p144
+theorem t798p140 : Closed data798 342 7046 z798p140 := Closed.split 282 t798p141 t798p142
+theorem t798p138 : Closed data798 342 7046 z798p138 := Closed.split 88 t798p139 t798p140
+theorem t798p136 : Closed data798 342 7046 z798p136 := Closed.split 340 t798p137 t798p138
+theorem t798p134 : Closed data798 342 7046 z798p134 := Closed.split 333 t798p135 t798p136
+theorem t798p132 : Closed data798 342 7046 z798p132 := Closed.split 293 t798p133 t798p134
+theorem t798p130 : Closed data798 342 7046 z798p130 := Closed.split 167 t798p131 t798p132
+theorem t798p128 : Closed data798 342 7046 z798p128 := Closed.split 21 t798p129 t798p130
+theorem t798p126 : Closed data798 342 7046 z798p126 := Closed.split 91 t798p127 t798p128
+theorem t798p124 : Closed data798 342 7046 z798p124 := Closed.split 33 t798p125 t798p126
+theorem t798p122 : Closed data798 342 7046 z798p122 := Closed.split 197 t798p123 t798p124
+theorem t798p120 : Closed data798 342 7046 z798p120 := Closed.split 93 t798p121 t798p122
+theorem t798p118 : Closed data798 342 7046 z798p118 := Closed.split 301 t798p119 t798p120
+theorem t798p116 : Closed data798 342 7046 z798p116 := Closed.split 79 t798p117 t798p118
+theorem t798p114 : Closed data798 342 7046 z798p114 := Closed.split 19 t798p115 t798p116
+theorem t798p112 : Closed data798 342 7046 z798p112 := Closed.split 322 t798p113 t798p114
+theorem t798p110 : Closed data798 342 7046 z798p110 := Closed.split 106 t798p111 t798p112
+theorem t798p108 : Closed data798 342 7046 z798p108 := Closed.split 316 t798p109 t798p110
+theorem t798p106 : Closed data798 342 7046 z798p106 := Closed.split 94 t798p107 t798p108
+theorem t798p104 : Closed data798 342 7046 z798p104 := Closed.split 85 t798p105 t798p106
+theorem t798p102 : Closed data798 342 7046 z798p102 := Closed.split 294 t798p103 t798p104
+theorem t798p100 : Closed data798 342 7046 z798p100 := Closed.split 281 t798p101 t798p102
+theorem t798p98 : Closed data798 342 7046 z798p98 := Closed.split 32 t798p99 t798p100
+theorem t798p96 : Closed data798 342 7046 z798p96 := Closed.split 275 t798p97 t798p98
+theorem t798p94 : Closed data798 342 7046 z798p94 := Closed.split 4 t798p95 t798p96
+theorem t798p92 : Closed data798 342 7046 z798p92 := Closed.split 318 t798p93 t798p94
+theorem t798p90 : Closed data798 342 7046 z798p90 := Closed.split 285 t798p91 t798p92
+theorem t798p88 : Closed data798 342 7046 z798p88 := Closed.split 92 t798p89 t798p90
+theorem t798p86 : Closed data798 342 7046 z798p86 := Closed.split 148 t798p87 t798p88
+theorem t798p84 : Closed data798 342 7046 z798p84 := Closed.split 89 t798p85 t798p86
+theorem t798p82 : Closed data798 342 7046 z798p82 := Closed.split 86 t798p83 t798p84
+theorem t798p80 : Closed data798 342 7046 z798p80 := Closed.split 90 t798p81 t798p82
+theorem t798p78 : Closed data798 342 7046 z798p78 := Closed.split 87 t798p79 t798p80
+theorem t798p76 : Closed data798 342 7046 z798p76 := Closed.split 24 t798p77 t798p78
+theorem t798p74 : Closed data798 342 7046 z798p74 := Closed.split 230 t798p75 t798p76
+theorem t798p72 : Closed data798 342 7046 z798p72 := Closed.split 118 t798p73 t798p74
+theorem t798p70 : Closed data798 342 7046 z798p70 := Closed.split 193 t798p71 t798p72
+theorem t798p68 : Closed data798 342 7046 z798p68 := Closed.split 61 t798p69 t798p70
+theorem t798p66 : Closed data798 342 7046 z798p66 := Closed.split 82 t798p67 t798p68
+theorem t798p64 : Closed data798 342 7046 z798p64 := Closed.split 288 t798p65 t798p66
+theorem t798p62 : Closed data798 342 7046 z798p62 := Closed.split 48 t798p63 t798p64
+theorem t798p60 : Closed data798 342 7046 z798p60 := Closed.split 286 t798p61 t798p62
+theorem t798p58 : Closed data798 342 7046 z798p58 := Closed.split 310 t798p59 t798p60
+theorem t798p56 : Closed data798 342 7046 z798p56 := Closed.split 296 t798p57 t798p58
+theorem t798p54 : Closed data798 342 7046 z798p54 := Closed.split 108 t798p55 t798p56
+theorem t798p52 : Closed data798 342 7046 z798p52 := Closed.split 330 t798p53 t798p54
+theorem t798p50 : Closed data798 342 7046 z798p50 := Closed.split 295 t798p51 t798p52
+theorem t798p48 : Closed data798 342 7046 z798p48 := Closed.split 331 t798p49 t798p50
+theorem t798p46 : Closed data798 342 7046 z798p46 := Closed.split 289 t798p47 t798p48
+theorem t798p44 : Closed data798 342 7046 z798p44 := Closed.split 312 t798p45 t798p46
+theorem t798p42 : Closed data798 342 7046 z798p42 := Closed.split 300 t798p43 t798p44
+theorem t798p40 : Closed data798 342 7046 z798p40 := Closed.split 299 t798p41 t798p42
+theorem t798p38 : Closed data798 342 7046 z798p38 := Closed.split 332 t798p39 t798p40
+theorem t798p28 : Closed data798 342 7046 z798p28 := Closed.split 287 t798p29 t798p38
+theorem t798p26 : Closed data798 342 7046 z798p26 := Closed.split 46 t798p27 t798p28
+theorem t798p24 : Closed data798 342 7046 z798p24 := Closed.split 265 t798p25 t798p26
+theorem t798p22 : Closed data798 342 7046 z798p22 := Closed.split 207 t798p23 t798p24
+theorem t798p14 : Closed data798 342 7046 z798p14 := Closed.split 126 t798p15 t798p22
+theorem t798p0 : Closed data798 342 7046 z798p0 := Closed.split 95 t798p1 t798p14
+theorem complete798 : Finished data798 342 7046 := ⟨by decide +kernel, by decide +kernel, t798p0⟩
+#print axioms complete798
+end M329

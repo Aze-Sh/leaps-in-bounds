@@ -1,0 +1,22 @@
+import Context329x571
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t571p2857 : Closed data571 1787 16398 z571p2857 := Closed.checked 7 0x20000002a0cb000001000000150657000008000000a832b0000040000005418f8000020000002a0ab0000010000001501b1 (by decide +kernel)
+theorem t571p2859 : Closed data571 1787 16398 z571p2859 := Closed.checked 6 0x10000001506dd000008000000a836b800004000000541990000020000002a0cc200001000000150296 (by decide +kernel)
+theorem t571p2861 : Closed data571 1787 16398 z571p2861 := Closed.checked 3 0x10000001506d078fe00042100010000003802b4 (by decide +kernel)
+theorem t571p2862 : Closed data571 1787 16398 z571p2862 := Closed.checked 5 0x36d86d80da81b3834586620cbe195832a86540ad015582aa85540a4a148c29103d807ae0f581e183c207820efc1df03bd075e0eb41d0039b07320e581ca039207200e141c2038306e40dc41b7836e06b80d301a50349068c0b6016b82d605a40b4416682cc058a0b1016082b8056e0ac815882a205420a50144827904f009d40fe01fb03f207e00fb81f603ea07c40f801ef03cc07940f201e303be07780ee01d803ae07400e781c90390071c0d781ac033406640c20183030405f00bd816302c405840ab00b000260018002806d084000000000000010000001505270000005a039700000000004000000541a34000020000002a03bc0000013e0dae0000078fe000426e600008440002000000b6069c00001000000150348000000e506bb (by decide +kernel)
+theorem t571p2866 : Closed data571 1787 16398 z571p2866 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2868 : Closed data571 1787 16398 z571p2868 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2870 : Closed data571 1787 16398 z571p2870 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2872 : Closed data571 1787 16398 z571p2872 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2874 : Closed data571 1787 16398 z571p2874 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2876 : Closed data571 1787 16398 z571p2876 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2878 : Closed data571 1787 16398 z571p2878 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2880 : Closed data571 1787 16398 z571p2880 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2882 : Closed data571 1787 16398 z571p2882 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2884 : Closed data571 1787 16398 z571p2884 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2886 : Closed data571 1787 16398 z571p2886 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t571p2888 : Closed data571 1787 16398 z571p2888 := Closed.checked 1 0x1 (by decide +kernel)
+#print axioms t571p2888
+end M329

@@ -1,0 +1,30 @@
+import Context329x38
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t38p592 : Closed data38 1976 16362 z38p592 := Closed.checked 1 0xf3c000211d220004220001 (by decide +kernel)
+theorem t38p594 : Closed data38 1976 16362 z38p594 := Closed.checked 1 0xf3c000211df6000423ae000084748800108e90000211d1e0004260001 (by decide +kernel)
+theorem t38p596 : Closed data38 1976 16362 z38p596 := Closed.checked 1 0xf3c000211d220004220001 (by decide +kernel)
+theorem t38p598 : Closed data38 1976 16362 z38p598 := Closed.checked 1 0xefb000211d70000423a4400084748000108e8f0002160240004260001 (by decide +kernel)
+theorem t38p600 : Closed data38 1976 16362 z38p600 := Closed.checked 1 0x1e62000423bfc0008477e000108ef90002118a40004250001 (by decide +kernel)
+theorem t38p602 : Closed data38 1976 16362 z38p602 := Closed.checked 1 0x799000108eff000211dfa000423bc00008475c800108e910002118a80004270001 (by decide +kernel)
+theorem t38p604 : Closed data38 1976 16362 z38p604 := Closed.checked 1 0x1df6000423ae000084748800108e90000211d1e0004250001 (by decide +kernel)
+theorem t38p605 : Closed data38 1976 16362 z38p605 := Closed.checked 8 0x79e000108e9100021100008000002d82728f3c000211d2200042c0480008460002000000fc09c23cf00008479c000108efb000211de0000423ae000084748800108e90000211d1e00042800010000012d04d91e7a000423cf000084799000108eff000211dfa000423bc00008475c800108e910002118a800042900010000015004d61e7a3cf079c8f381e643cc477f8efe1dfa3bf077d8efa1df23bc076e8eb91d703ad87488e901d1e3150629092b1e000064410001000001a004951e643bfc77f0efd1df83bec77d0ef91de03b7475c8eb81d6c3a447480e8f18a824ac78000131040004000005180fe8799000108eff000211dfa000423bc00008475c800108e910002118a800042700010000010a03f9 (by decide +kernel)
+theorem t38p608 : Closed data38 1976 16362 z38p608 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+theorem t38p610 : Closed data38 1976 16362 z38p610 := Closed.checked 1 0x1df6000423ae000084748800108e90000211d1e0004250001 (by decide +kernel)
+theorem t38p612 : Closed data38 1976 16362 z38p612 := Closed.checked 1 0x1dfe000423bf400084778000108eb9000211d220004250001 (by decide +kernel)
+theorem t38p614 : Closed data38 1976 16362 z38p614 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+theorem t38p616 : Closed data38 1976 16362 z38p616 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+theorem t38p618 : Closed data38 1976 16362 z38p618 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+theorem t38p620 : Closed data38 1976 16362 z38p620 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+theorem t38p622 : Closed data38 1976 16362 z38p622 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t38p624 : Closed data38 1976 16362 z38p624 := Closed.checked 1 0x1dfe000423bf400084778000108eb9000211d220004250001 (by decide +kernel)
+theorem t38p626 : Closed data38 1976 16362 z38p626 := Closed.checked 1 0x1df6000423ae000084748800108e90000211d1e0004250001 (by decide +kernel)
+theorem t38p628 : Closed data38 1976 16362 z38p628 := Closed.checked 1 0x1dfe000423bf400084778000108eb9000211d220004250001 (by decide +kernel)
+theorem t38p630 : Closed data38 1976 16362 z38p630 := Closed.checked 1 0x1dfe3bf877e8efc1df63be877c8ef01dba3ae475c0eb61d223a40747892b1e000044410001 (by decide +kernel)
+theorem t38p632 : Closed data38 1976 16362 z38p632 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+theorem t38p634 : Closed data38 1976 16362 z38p634 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+theorem t38p636 : Closed data38 1976 16362 z38p636 := Closed.checked 1 0x79c000108efd000211df6000423ae000084748800108e90000211d1e0004270001 (by decide +kernel)
+theorem t38p638 : Closed data38 1976 16362 z38p638 := Closed.checked 1 0x1d220004210001 (by decide +kernel)
+#print axioms t38p638
+end M329

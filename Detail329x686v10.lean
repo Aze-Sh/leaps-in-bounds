@@ -1,0 +1,21 @@
+import Context329x686
+namespace M329
+set_option maxHeartbeats 600000000
+set_option maxRecDepth 180000
+theorem t686p383 : Closed data686 1324 12542 z686p383 := Closed.checked 10 0x20000002a0782000010000001503c0000008000000a81dd800004000000540e00000020000002a039e000010000001501bd000008000000a80de073000021080008000001c00dc20a2000210e6000042200010000005b01b7 (by decide +kernel)
+theorem t686p386 : Closed data686 1324 12542 z686p386 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t686p388 : Closed data686 1324 12542 z686p388 := Closed.checked 1 0x41440004210001 (by decide +kernel)
+theorem t686p390 : Closed data686 1324 12542 z686p390 := Closed.checked 1 0x41440004210001 (by decide +kernel)
+theorem t686p392 : Closed data686 1324 12542 z686p392 := Closed.checked 1 0x20a60002141440004220001 (by decide +kernel)
+theorem t686p394 : Closed data686 1324 12542 z686p394 := Closed.checked 1 0x610a0004210001 (by decide +kernel)
+theorem t686p396 : Closed data686 1324 12542 z686p396 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t686p398 : Closed data686 1324 12542 z686p398 := Closed.checked 1 0x30850002160ee0004220001 (by decide +kernel)
+theorem t686p400 : Closed data686 1324 12542 z686p400 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t686p401 : Closed data686 1324 12542 z686p401 := Closed.checked 10 0x20000002a037a000010000001501bc000008000000a80dc20a200021080008000001c00db8000040000005406d9051000109b1900021100008000002d80da8000040000005406d0000020000002a0366000010000001501b2 (by decide +kernel)
+theorem t686p404 : Closed data686 1324 12542 z686p404 := Closed.checked 1 0x151880010a0a20002141000004230001 (by decide +kernel)
+theorem t686p406 : Closed data686 1324 12542 z686p406 := Closed.checked 1 0x1 (by decide +kernel)
+theorem t686p407 : Closed data686 1324 12542 z686p407 := Closed.checked 10 0x10000001503c1000008000000a81e0000004000000540eec000020000002a0700000010000001501cf000008000000a80de8000040000005406f0000020000002a036c000010000001501b2 (by decide +kernel)
+theorem t686p410 : Closed data686 1324 12542 z686p410 := Closed.checked 1 0x1b3e000210e5e0004220001 (by decide +kernel)
+theorem t686p412 : Closed data686 1324 12542 z686p412 := Closed.checked 1 0x1b3e000210e5e0004220001 (by decide +kernel)
+#print axioms t686p412
+end M329
